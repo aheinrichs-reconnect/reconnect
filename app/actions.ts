@@ -7,7 +7,11 @@ import { findLesson, getCourse } from "@/lib/courses";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin, createSupabaseServer } from "@/lib/supabase/server";
 
-const siteUrl = () => process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+const siteUrl = () =>
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : "http://localhost:3000");
 
 export async function completeLesson(courseSlug: string, lessonSlug: string) {
   const user = await getCurrentUser();
