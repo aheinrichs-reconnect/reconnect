@@ -30,3 +30,9 @@ alter table public.course_access enable row level security;
 
 create policy "Voir ses formations" on public.course_access
   for select using (auth.uid() = user_id);
+
+-- Droits explicites (les nouveaux projets Supabase n'exposent plus les tables automatiquement)
+grant select, insert, update, delete on public.course_access to service_role;
+grant select on public.course_access to authenticated;
+grant select, insert, update, delete on public.lesson_progress to service_role, authenticated;
+notify pgrst, 'reload schema';

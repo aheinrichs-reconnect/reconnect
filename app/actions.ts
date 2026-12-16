@@ -138,7 +138,5 @@ export async function setStudentCourses(_: FormState, formData: FormData): Promi
 }
 
 function accessError(message: string) {
-  return /course_access|schema cache|does not exist/i.test(message)
-    ? "La table course_access n'existe pas encore dans Supabase : exécutez le SQL (SQL Editor)."
-    : `Enregistrement impossible : ${message}`;
+  return `Enregistrement impossible (Supabase) : ${message}`;
 }

@@ -19,10 +19,10 @@ export default async function AdminPage() {
     : ((await createSupabaseAdmin().auth.admin.listUsers({ perPage: 1000 })).data?.users ?? []);
   const courses = getCourses().map((c) => ({ slug: c.slug, title: c.title }));
   const access = new Map<string, Set<string>>();
-  let accessTableMissing = false;
+  let accessError = "";
   if (!isDemoMode) {
     const { data, error } = await createSupabaseAdmin().from("course_access").select("user_id, course_slug");
-    accessTableMissing = !!error;
+    accessError = error?.message ?? "";
     for (const row of data ?? []) {
       if (!access.has(row.user_id)) access.set(row.user_id, new Set());
       access.get(row.user_id)!.add(row.course_slug);
@@ -39,11 +39,8 @@ export default async function AdminPage() {
           Invitez un élève par e-mail : il reçoit un lien pour se connecter et n&apos;accède qu&apos;aux formations cochées.
         </p>
         <InviteForm courses={courses} />
-        {accessTableMissing && (
-          <p className="alert">
-            La table course_access n&apos;existe pas encore dans Supabase : les formations cochées ne peuvent pas être
-            enregistrées. Exécutez le SQL dans Supabase (SQL Editor), puis rechargez cette page.
-          </p>
+        {accessError && (
+          <p className="alert">Lecture des accès impossible (Supabase) : {accessError}</p>
         )}
         {isDemoMode ? (
           <p className="notice">Mode démo : la liste des élèves apparaîtra une fois Supabase configuré.</p>
