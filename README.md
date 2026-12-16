@@ -55,7 +55,17 @@ Texte à gauche
    `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email` (connexion). Traduire les textes en français.
 6. Créer le premier compte (le vôtre) : **Authentication → Users → Invite user**.
 
-### 2. Vercel (hébergement)
+### 2a. Infomaniak (hébergement choisi)
+
+Prérequis : un hébergement Web Infomaniak avec Node.js ([guide Infomaniak](https://www.infomaniak.com/fr/support/faq/2537/creer-un-site-nodejs-chez-infomaniak)).
+
+1. Manager Infomaniak → Hébergement Web → **Ajouter un site Node.js** (version Node 20 ou plus), sur un sous-domaine, par exemple `formations.heinrichs.coach`.
+2. Récupérer le code dans le dossier du site (SSH : `git clone https://github.com/aheinrichs-reconnect/reconnect .`).
+3. Créer un fichier `.env.local` avec les variables de `.env.example`.
+4. Dans la configuration du site Node.js : commande de build `npm ci && npm run build`, commande de démarrage `npm start` (Next.js écoute le port fourni par la variable `PORT`).
+5. Mise à jour après un changement : `git pull && npm ci && npm run build`, puis redémarrer le site depuis le Manager.
+
+### 2b. Vercel (alternative)
 
 1. Importer le dépôt GitHub `reconnect` sur [vercel.com](https://vercel.com).
 2. Renseigner les variables de `.env.example` (*Project Settings → Environment Variables*). `ADMIN_EMAILS` = votre adresse.
