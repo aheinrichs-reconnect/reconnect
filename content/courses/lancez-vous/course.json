@@ -1,0 +1,114 @@
+{
+  "slug": "lancez-vous",
+  "title": "Lancez-vous",
+  "subtitle": "Les 4 fondations pour lancer votre activité",
+  "description": "Clarifier votre vision, définir votre niche, créer une offre irrésistible, générer des rendez-vous qualifiés et les convertir en clients.",
+  "cover": "/courses/lancez-vous/images/7462d9f07-LancezVous.png",
+  "chapters": [
+    {
+      "title": "Bienvenue",
+      "lessons": [
+        {
+          "slug": "bienvenue",
+          "title": "Bienvenue",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Introduction : le bon mindset",
+      "lessons": [
+        {
+          "slug": "introduction-avoir-le-bon-mindset",
+          "title": "Introduction - Avoir le bon mindset",
+          "type": "text"
+        },
+        {
+          "slug": "fiche-de-travail-1-pourquoi",
+          "title": "Fiche de travail #1 - Pourquoi",
+          "type": "pdf",
+          "pdf": "/courses/lancez-vous/pdfs/fiche-1.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Définir sa niche",
+      "lessons": [
+        {
+          "slug": "votre-niche-de-clients",
+          "title": "Votre niche de clients",
+          "type": "text"
+        },
+        {
+          "slug": "fiche-de-travail-2-qui",
+          "title": "Fiche de travail #2 - Qui",
+          "type": "pdf",
+          "pdf": "/courses/lancez-vous/pdfs/fiche-2.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Créer une offre irrésistible",
+      "lessons": [
+        {
+          "slug": "creer-votre-offre",
+          "title": "Créer votre offre",
+          "type": "text"
+        },
+        {
+          "slug": "fiche-de-travail-3",
+          "title": "Fiche de travail #3",
+          "type": "pdf",
+          "pdf": "/courses/lancez-vous/pdfs/fiche-3.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Générer des rendez-vous qualifiés",
+      "lessons": [
+        {
+          "slug": "generer-des-rendez-vous",
+          "title": "Générer des rendez-vous",
+          "type": "text"
+        },
+        {
+          "slug": "fiche-de-travail-4-ou",
+          "title": "Fiche de travail #4 - Où",
+          "type": "pdf",
+          "pdf": "/courses/lancez-vous/pdfs/fiche-4.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Convertir les rendez-vous en clients",
+      "lessons": [
+        {
+          "slug": "convertir-des-rendez-vous",
+          "title": "Convertir des rendez-vous",
+          "type": "text"
+        },
+        {
+          "slug": "fiche-de-travail-5-quand",
+          "title": "Fiche de travail #5 - Quand",
+          "type": "pdf",
+          "pdf": "/courses/lancez-vous/pdfs/fiche-5.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "lessons": [
+        {
+          "slug": "plan-d-action",
+          "title": "Plan d'action",
+          "type": "text"
+        },
+        {
+          "slug": "felicitations-pour-votre-parcours",
+          "title": "Félicitations pour votre parcours !",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

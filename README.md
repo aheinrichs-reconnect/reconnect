@@ -1,0 +1,66 @@
+# RECONNECT · Plateforme de formations
+
+Site privé qui réunit les formations RECONNECT d'Alexandre Heinrichs. Les élèves se connectent par lien e-mail, sur invitation, sans paiement.
+
+- **Next.js 15** (App Router), aux couleurs de la charte RECONNECT (Anton + Poppins, palette brun / or / crème).
+- **Supabase** pour les comptes élèves et la progression.
+- **Contenu dans le dépôt** : chaque formation est un dossier `content/courses/<formation>/`.
+
+## Lancer en local
+
+```bash
+npm install
+npm run dev
+```
+
+Sans variables Supabase, le site tourne en **mode démo** : pas de connexion, progression non enregistrée. Pratique pour relire les cours.
+
+## Ajouter ou modifier une formation
+
+```
+content/courses/lancez-vous/
+  course.json        titre, description, chapitres et leçons dans l'ordre
+  lessons/*.md       une leçon texte par fichier (Markdown)
+public/courses/lancez-vous/
+  images/            images des leçons
+  pdfs/              fiches de travail
+```
+
+Dans `course.json`, une leçon est soit `{"type": "text", "slug": "..."}` (le texte est dans `lessons/<slug>.md`), soit `{"type": "pdf", "pdf": "/courses/.../fiche.pdf"}`.
+
+Deux blocs de mise en page en plus du Markdown :
+
+```
+:::split
+Texte à gauche
+:::image
+![](/courses/lancez-vous/images/illustration.png)
+:::
+
+:::row
+![](/a.png) ![](/b.png)
+:::
+```
+
+## Mise en ligne
+
+### 1. Supabase (comptes élèves)
+
+1. Créer un projet sur [supabase.com](https://supabase.com) (région Europe, Zurich ou Francfort).
+2. **SQL Editor** : exécuter `supabase/schema.sql`.
+3. **Authentication → Sign In / Providers** : garder *Email*, désactiver *Allow new users to sign up* (accès sur invitation uniquement).
+4. **Authentication → URL Configuration** : *Site URL* = adresse du site, et ajouter `https://<adresse>/auth/confirm` dans *Redirect URLs*.
+5. **Authentication → Emails** : dans les modèles *Invite user* et *Magic Link*, remplacer le lien par
+   `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=invite` (invitation) et
+   `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email` (connexion). Traduire les textes en français.
+6. Créer le premier compte (le vôtre) : **Authentication → Users → Invite user**.
+
+### 2. Vercel (hébergement)
+
+1. Importer le dépôt GitHub `reconnect` sur [vercel.com](https://vercel.com).
+2. Renseigner les variables de `.env.example` (*Project Settings → Environment Variables*). `ADMIN_EMAILS` = votre adresse.
+3. Déployer. Le nom de domaine se branche plus tard dans *Project Settings → Domains*.
+
+## Administration
+
+`/admin` (réservé aux adresses de `ADMIN_EMAILS`) : inviter un élève par e-mail, voir sa dernière connexion, retirer son accès.
