@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Anton, Poppins } from "next/font/google";
+import EmailLinkForwarder from "@/components/EmailLinkForwarder";
 import "./globals.css";
 
 const anton = Anton({ weight: "400", subsets: ["latin"], variable: "--font-anton" });
@@ -22,7 +23,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fr" className={`${anton.variable} ${poppins.variable}`}>
-      <body>{children}</body>
+      <body>
+        <EmailLinkForwarder />
+        {children}
+      </body>
     </html>
   );
 }
