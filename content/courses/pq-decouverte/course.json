@@ -1,0 +1,254 @@
+{
+  "slug": "pq-decouverte",
+  "title": "Intelligence Positive (PQ)",
+  "subtitle": "Programme découverte",
+  "description": "Comprendre et maîtriser vos saboteurs, renforcer la voix du Sage et développer votre fitness mental au quotidien.",
+  "cover": "/courses/pq-decouverte/images/c1aa7a9d2-1697986915469.png",
+  "chapters": [
+    {
+      "title": "Bienvenue dans la formation découverte",
+      "lessons": [
+        {
+          "slug": "message-de-bienvenue",
+          "title": "Message de bienvenue",
+          "type": "text"
+        },
+        {
+          "slug": "les-objectifs-du-programme",
+          "title": "Les objectifs du programme",
+          "type": "text"
+        },
+        {
+          "slug": "les-benefices-du-programme",
+          "title": "Les bénéfices du Programme",
+          "type": "text"
+        },
+        {
+          "slug": "la-structure-du-programme",
+          "title": "La structure du Programme",
+          "type": "text"
+        },
+        {
+          "slug": "en-quoi-le-programme-pq-est-il-different",
+          "title": "En quoi le programme PQ est-il différent ?",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Les fondations du programme",
+      "lessons": [
+        {
+          "slug": "les-origines-de-la-demarche",
+          "title": "Les origines de la démarche",
+          "type": "text"
+        },
+        {
+          "slug": "les-axes-principaux-du-programme",
+          "title": "Les axes principaux du programme",
+          "type": "text"
+        },
+        {
+          "slug": "la-methodologie-en-pratique",
+          "title": "La méthodologie en pratique",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 1 : Introduction",
+      "lessons": [
+        {
+          "slug": "decouverte-de-l-intelligence-positive-pq-la-cle-de-la-resili",
+          "title": "1. Découverte de l'Intelligence Positive (PQ) - La Clé de la Résilience Mentale",
+          "type": "text"
+        },
+        {
+          "slug": "historique-et-origines-de-l-intelligence-positive-pq",
+          "title": "2. Historique et Origines de l'Intelligence Positive (PQ)",
+          "type": "text"
+        },
+        {
+          "slug": "les-bienfaits-de-l-intelligence-positive-pq-sur-la-sante-men",
+          "title": "3. Les Bienfaits de l'Intelligence Positive (PQ) sur la Santé Mentale et Physique",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 2 : Les Saboteurs",
+      "lessons": [
+        {
+          "slug": "definition-et-role-des-saboteurs-en-intelligence-positive-pq",
+          "title": "1. Définition et Rôle des Saboteurs en Intelligence Positive (PQ)",
+          "type": "text"
+        },
+        {
+          "slug": "les-saboteurs-et-leurs-caracteristiques",
+          "title": "2. Les Saboteurs et Leurs Caractéristiques",
+          "type": "text"
+        },
+        {
+          "slug": "exercices-simples-pour-identifier-ses-saboteurs-dominants",
+          "title": "3. Exercices Simples pour Identifier ses Saboteurs Dominants",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 3 : Le Sage",
+      "lessons": [
+        {
+          "slug": "presentation-du-concept-de-sage",
+          "title": "1. Présentation du Concept de Sage",
+          "type": "text"
+        },
+        {
+          "slug": "differenciation-entre-le-sage-et-les-saboteurs",
+          "title": "2. Différenciation entre le Sage et les Saboteurs",
+          "type": "text"
+        },
+        {
+          "slug": "techniques-simples-pour-eveiller-et-renforcer-la-voix-du-sag",
+          "title": "3. Techniques simples pour éveiller et renforcer la voix du Sage",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 4 : Techniques de fitness mental",
+      "lessons": [
+        {
+          "slug": "introduction-aux-techniques-de-fitness-mental",
+          "title": "Introduction aux Techniques de Fitness Mental",
+          "type": "text"
+        },
+        {
+          "slug": "exercices-pratiques-de-meditation-et-pleine-conscience",
+          "title": "2. Exercices Pratiques de Méditation et Pleine Conscience",
+          "type": "text"
+        },
+        {
+          "slug": "outils-et-techniques-pour-combattre-les-saboteurs-et-renforc",
+          "title": "3. Outils et Techniques pour Combattre les Saboteurs et Renforcer le Sage au Quotidien",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 5 : Mise en application",
+      "lessons": [
+        {
+          "slug": "etudes-de-cas-comment-l-intelligence-positive-pq-peut-transf",
+          "title": "1. Études de Cas - Comment l'Intelligence Positive (PQ) Peut Transformer des Situations du Quotidien",
+          "type": "text"
+        },
+        {
+          "slug": "conseils-pour-integrer-l-intelligence-positive-pq-dans-sa-ro",
+          "title": "2. Conseils pour Intégrer l'Intelligence Positive (PQ) dans sa Routine Quotidienne",
+          "type": "text"
+        },
+        {
+          "slug": "deux-sessions-de-coaching-intensives",
+          "title": "3. Deux Sessions de Coaching Intensives",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 6 : Évaluation et réflexion",
+      "lessons": [
+        {
+          "slug": "evaluation-de-vos-progres-en-intelligence-positive",
+          "title": "1. Évaluation de Vos Progrès en Intelligence Positive",
+          "type": "text"
+        },
+        {
+          "slug": "questionnaire-d-evaluation-de-l-intelligence-positive-pq",
+          "title": "Questionnaire d'Évaluation de l'Intelligence Positive (PQ)",
+          "type": "text"
+        },
+        {
+          "slug": "espaces-de-discussion-pour-partager-ses-experiences-et-ses-d",
+          "title": "3. Espaces de discussion pour partager ses expériences et ses défis",
+          "type": "text"
+        },
+        {
+          "slug": "planification-des-prochaines-etapes-poursuivre-son-voyage-en",
+          "title": "4. Planification des Prochaines Étapes - Poursuivre son Voyage en Intelligence Positive",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "La science derrière l'Intelligence Positive",
+      "lessons": [
+        {
+          "slug": "base-sur-la-recherche-scientifique",
+          "title": "Basé sur la recherche scientifique",
+          "type": "text"
+        },
+        {
+          "slug": "a-propos-du-programme-positive-intelligence-pq",
+          "title": "A propos du programme \"Positive Intelligence (PQ)\"",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Aromathérapie & Intelligence Positive (optionnel)",
+      "lessons": [
+        {
+          "slug": "introduction-aux-huiles-essentielles",
+          "title": "1. Introduction aux Huiles Essentielles",
+          "type": "text"
+        },
+        {
+          "slug": "explorer-les-huiles-essentielles-fondamentales-en-relation-a",
+          "title": "2. Explorer les Huiles Essentielles Fondamentales en relation avec l'Intelligence Positive (PQ)",
+          "type": "text"
+        },
+        {
+          "slug": "harmonie-emotionnelle-avec-doterra-decouvrir-les-melanges-si",
+          "title": "3. Harmonie Émotionnelle avec doTERRA : Découvrir les Mélanges Signatures",
+          "type": "text"
+        },
+        {
+          "slug": "3-1-le-kit-emotionnel-de-doterra",
+          "title": "3.1 Le Kit Émotionnel de doTERRA",
+          "type": "text"
+        },
+        {
+          "slug": "utiliser-les-huiles-essentielles-pour-neutraliser-les-sabote",
+          "title": "4. Utiliser les Huiles Essentielles pour Neutraliser les Saboteurs",
+          "type": "text"
+        },
+        {
+          "slug": "huiles-essentielles-pour-amplifier-la-voix-interieure-positi",
+          "title": "5. Huiles Essentielles pour Amplifier la Voix Intérieure Positive (Sage)",
+          "type": "text"
+        },
+        {
+          "slug": "conclusion-et-guide-d-acquisition-des-huiles-essentielles",
+          "title": "6. Conclusion et Guide d'Acquisition des Huiles Essentielles",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Conclusion et prochaines étapes",
+      "lessons": [
+        {
+          "slug": "conclusion",
+          "title": "1. Conclusion",
+          "type": "text"
+        },
+        {
+          "slug": "prochaines-etapes",
+          "title": "2. Prochaines étapes",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

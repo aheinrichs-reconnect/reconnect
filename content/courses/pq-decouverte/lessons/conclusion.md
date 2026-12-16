@@ -1,0 +1,9 @@
+Le voyage vers la découverte de soi et l'amélioration personnelle est infini, riche en apprentissages et en opportunités de croissance. Au cœur de ce parcours se trouve l'Intelligence Positive, une approche innovante qui vise à transformer notre perception des défis, à renforcer notre résilience face à l'adversité et à enrichir notre expérience quotidienne de joie et de satisfaction.
+
+Le Programme Découverte a été soigneusement conçu pour vous initier aux concepts clés de la PQ, tout en vous fournissant des outils pratiques et des techniques éprouvées pour mettre en œuvre ces principes dans votre vie quotidienne. Chaque module a été construit avec l'intention de vous guider pas à pas, de la compréhension des bases à l'application concrète de la PQ dans diverses situations.
+
+Les bénéfices de ce programme dépassent largement les sessions d'apprentissage. En adoptant l'Intelligence Positive, vous gagnerez non seulement en clarté et en confiance face aux défis, mais vous cultiverez également des relations plus profondes, une meilleure santé mentale et une joie authentique. Plus que de simples techniques, la PQ offre une perspective transformative, une nouvelle lentille à travers laquelle voir le monde.
+
+Alors que nous concluons ce programme, considérez ceci comme le début de votre aventure avec l'Intelligence Positive. Chaque jour offre de nouvelles occasions de pratiquer, d'apprendre et de grandir. Et n'oubliez pas, ce n'est pas une quête solitaire. La communauté PQ est là pour vous soutenir, partager des expériences et célébrer chaque victoire, grande ou petite.
+
+Nous vous remercions sincèrement de nous avoir choisis comme compagnons de route dans cette aventure transformative. Nous espérons que vous continuerez à explorer, à questionner et à évoluer avec l'Intelligence Positive, et nous nous réjouissons à l'idée de voir l'impact positif que vous aurez sur votre vie et celle des autres.
