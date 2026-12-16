@@ -1,10 +1,16 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
-import { isDemoMode, supabaseAnonKey, supabaseUrl } from "@/lib/supabase/config";
+import { isDemoMode, isMisconfigured, supabaseAnonKey, supabaseUrl } from "@/lib/supabase/config";
 
 const PUBLIC_PATHS = ["/connexion", "/auth"];
 
 export async function middleware(request: NextRequest) {
+  if (isMisconfigured) {
+    return new NextResponse("Site en cours de configuration.", {
+      status: 503,
+      headers: { "content-type": "text/plain; charset=utf-8" },
+    });
+  }
   if (isDemoMode) return NextResponse.next();
 
   let response = NextResponse.next({ request });

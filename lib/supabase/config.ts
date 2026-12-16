@@ -1,5 +1,11 @@
 export const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL ?? "";
 export const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY ?? "";
 
-/** Sans Supabase configuré, le site tourne en mode démo : pas de connexion, pas de progression enregistrée. */
-export const isDemoMode = !supabaseUrl || !supabaseAnonKey;
+export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseAnonKey);
+
+/**
+ * Sans Supabase, le site tourne en mode démo (pas de connexion, progression non enregistrée),
+ * sauf en production : là, il refuse de servir les cours plutôt que de les rendre publics.
+ */
+export const isDemoMode = !isSupabaseConfigured && process.env.VERCEL_ENV !== "production";
+export const isMisconfigured = !isSupabaseConfigured && !isDemoMode;
