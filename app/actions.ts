@@ -2,8 +2,9 @@
 
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
+import { canAccessCourse } from "@/lib/access";
 import { getCurrentUser, isAdmin } from "@/lib/auth";
-import { findLesson, getCourse } from "@/lib/courses";
+import { findLesson, getCourse, getCourses } from "@/lib/courses";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin, createSupabaseServer } from "@/lib/supabase/server";
 
@@ -19,6 +20,7 @@ export async function completeLesson(courseSlug: string, lessonSlug: string) {
   const course = getCourse(courseSlug);
   const found = course && findLesson(course, lessonSlug);
   if (!course || !found) redirect("/");
+  if (!(await canAccessCourse(user, courseSlug))) redirect("/");
 
   if (!isDemoMode) {
     const supabase = await createSupabaseServer();
@@ -87,10 +89,14 @@ export async function inviteStudent(_: FormState, formData: FormData): Promise<F
   if (isDemoMode) return { error: "Mode démo : configurez Supabase pour inviter des élèves." };
 
   const admin = createSupabaseAdmin();
-  const { error } = await admin.auth.admin.inviteUserByEmail(email, {
+  const { data, error } = await admin.auth.admin.inviteUserByEmail(email, {
     redirectTo: `${siteUrl()}/auth/lien`,
   });
   if (error) return { error: `Invitation impossible : ${error.message}` };
+  const courses = validCourseSlugs(formData.getAll("courses"));
+  if (data.user && courses.length) {
+    await admin.from("course_access").upsert(courses.map((course_slug) => ({ user_id: data.user.id, course_slug })));
+  }
   revalidatePath("/admin");
   return { ok: `Invitation envoyée à ${email}.` };
 }
@@ -101,5 +107,25 @@ export async function removeStudent(formData: FormData) {
   const id = String(formData.get("id") ?? "");
   if (!id || id === user?.id) return;
   await createSupabaseAdmin().auth.admin.deleteUser(id);
+  revalidatePath("/admin");
+}
+
+function validCourseSlugs(values: FormDataEntryValue[]): string[] {
+  const known = new Set(getCourses().map((c) => c.slug));
+  return [...new Set(values.map(String))].filter((slug) => known.has(slug));
+}
+
+/** Enregistre la liste complète des formations ouvertes à un élève. */
+export async function setStudentCourses(formData: FormData) {
+  const user = await getCurrentUser();
+  if (!isAdmin(user) || isDemoMode) return;
+  const id = String(formData.get("id") ?? "");
+  if (!id) return;
+  const courses = validCourseSlugs(formData.getAll("courses"));
+  const admin = createSupabaseAdmin();
+  await admin.from("course_access").delete().eq("user_id", id);
+  if (courses.length) {
+    await admin.from("course_access").insert(courses.map((course_slug) => ({ user_id: id, course_slug })));
+  }
   revalidatePath("/admin");
 }

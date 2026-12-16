@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import CourseSidebar from "@/components/CourseSidebar";
 import Header from "@/components/Header";
+import { canAccessCourse } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { flatLessons, getCourse } from "@/lib/courses";
 import { getCompletedLessons } from "@/lib/progress";
@@ -23,6 +24,7 @@ export default async function CoursePage({
   const user = await requireUser();
   const course = getCourse((await params).course);
   if (!course) notFound();
+  if (!(await canAccessCourse(user, course.slug))) notFound();
   const { termine } = await searchParams;
   const done = await getCompletedLessons(course.slug);
   const lessons = flatLessons(course);

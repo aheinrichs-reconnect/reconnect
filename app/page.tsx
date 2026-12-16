@@ -1,14 +1,16 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import ProgressBar from "@/components/ProgressBar";
+import { canAccessCourse } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { flatLessons, getCourses } from "@/lib/courses";
 import { getCompletedLessons } from "@/lib/progress";
 
 export default async function Home() {
   const user = await requireUser();
+  const allowed = await Promise.all(getCourses().map(async (c) => ((await canAccessCourse(user, c.slug)) ? c : null)));
   const courses = await Promise.all(
-    getCourses().map(async (course) => {
+    allowed.filter((c) => c !== null).map(async (course) => {
       const lessons = flatLessons(course);
       const done = await getCompletedLessons(course.slug);
       const next = lessons.find((l) => !done.has(l.slug)) ?? lessons[0];
@@ -25,6 +27,11 @@ export default async function Home() {
         <p className="hero-tagline">Choisir sa prochaine étape. Pas la subir.</p>
       </section>
       <main className="container">
+        {courses.length === 0 && (
+          <p className="notice">
+            Aucune formation ne vous est encore ouverte. Alexandre vous donnera accès très bientôt.
+          </p>
+        )}
         <div className="course-grid">
           {courses.map(({ course, total, done, next }) => (
             <article key={course.slug} className="course-card">

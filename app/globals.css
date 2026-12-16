@@ -250,3 +250,14 @@ a { color: var(--brun); }
 }
 
 .form .link-button.secondary-link { align-self: flex-start; text-align: left; margin-top: 4px; color: var(--brun); }
+
+/* Accès aux formations */
+.invite-form .inline-form { display: flex; gap: 12px; }
+.course-access { display: flex; flex-direction: column; gap: 6px; border: 0; padding: 0; margin: 0; }
+.course-access legend { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--mu); margin-bottom: 6px; }
+.access-option { display: flex; align-items: center; gap: 8px; font-size: 14px; cursor: pointer; }
+.access-option input { accent-color: #976A4E; width: 16px; height: 16px; }
+.students td { vertical-align: top; }
+.course-access .link-button { align-self: flex-start; margin-top: 4px; }
+.form .access-option input { padding: 0; }
+.form .access-option { font-weight: 400; }

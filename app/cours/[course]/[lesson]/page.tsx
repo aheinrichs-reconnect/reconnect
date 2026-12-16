@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { completeLesson } from "@/app/actions";
 import CourseSidebar from "@/components/CourseSidebar";
 import Header from "@/components/Header";
+import { canAccessCourse } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
 import { findLesson, getCourse, getLessonMarkdown } from "@/lib/courses";
 import { renderLesson } from "@/lib/markdown";
@@ -24,6 +25,7 @@ export default async function LessonPage({ params }: { params: Params }) {
   const course = getCourse(courseSlug);
   const found = course && findLesson(course, lessonSlug);
   if (!course || !found) notFound();
+  if (!(await canAccessCourse(user, course.slug))) notFound();
 
   const { lesson, previous, next, index, total } = found;
   const done = await getCompletedLessons(course.slug);

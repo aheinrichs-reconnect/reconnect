@@ -17,3 +17,16 @@ create policy "Enregistrer sa progression" on public.lesson_progress
 
 create policy "Effacer sa progression" on public.lesson_progress
   for delete using (auth.uid() = user_id);
+
+-- Accès aux formations : une ligne par élève et par formation ouverte.
+create table if not exists public.course_access (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  course_slug text not null,
+  granted_at timestamptz not null default now(),
+  primary key (user_id, course_slug)
+);
+
+alter table public.course_access enable row level security;
+
+create policy "Voir ses formations" on public.course_access
+  for select using (auth.uid() = user_id);
