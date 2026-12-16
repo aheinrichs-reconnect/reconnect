@@ -261,3 +261,4 @@ a { color: var(--brun); }
 .course-access .link-button { align-self: flex-start; margin-top: 4px; }
 .form .access-option input { padding: 0; }
 .form .access-option { font-weight: 400; }
+.saved { font-size: 13px; color: var(--teal); }

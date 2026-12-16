@@ -1,11 +1,12 @@
 import { redirect } from "next/navigation";
-import { removeStudent, setStudentCourses } from "@/app/actions";
+import { removeStudent } from "@/app/actions";
 import Header from "@/components/Header";
 import { isAdmin, requireUser } from "@/lib/auth";
 import { getCourses } from "@/lib/courses";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import InviteForm from "./InviteForm";
+import StudentCoursesForm from "./StudentCoursesForm";
 
 export const metadata = { title: "Élèves" };
 
@@ -18,8 +19,10 @@ export default async function AdminPage() {
     : ((await createSupabaseAdmin().auth.admin.listUsers({ perPage: 1000 })).data?.users ?? []);
   const courses = getCourses().map((c) => ({ slug: c.slug, title: c.title }));
   const access = new Map<string, Set<string>>();
+  let accessTableMissing = false;
   if (!isDemoMode) {
-    const { data } = await createSupabaseAdmin().from("course_access").select("user_id, course_slug");
+    const { data, error } = await createSupabaseAdmin().from("course_access").select("user_id, course_slug");
+    accessTableMissing = !!error;
     for (const row of data ?? []) {
       if (!access.has(row.user_id)) access.set(row.user_id, new Set());
       access.get(row.user_id)!.add(row.course_slug);
@@ -36,6 +39,12 @@ export default async function AdminPage() {
           Invitez un élève par e-mail : il reçoit un lien pour se connecter et n&apos;accède qu&apos;aux formations cochées.
         </p>
         <InviteForm courses={courses} />
+        {accessTableMissing && (
+          <p className="alert">
+            La table course_access n&apos;existe pas encore dans Supabase : les formations cochées ne peuvent pas être
+            enregistrées. Exécutez le SQL dans Supabase (SQL Editor), puis rechargez cette page.
+          </p>
+        )}
         {isDemoMode ? (
           <p className="notice">Mode démo : la liste des élèves apparaîtra une fois Supabase configuré.</p>
         ) : (
@@ -59,16 +68,12 @@ export default async function AdminPage() {
                     {s.id === user.id ? (
                       <span className="muted">Toutes (admin)</span>
                     ) : (
-                      <form action={setStudentCourses} className="course-access">
-                        <input type="hidden" name="id" value={s.id} />
-                        {courses.map((c) => (
-                          <label key={c.slug} className="access-option">
-                            <input type="checkbox" name="courses" value={c.slug} defaultChecked={access.get(s.id)?.has(c.slug)} />
-                            {c.title}
-                          </label>
-                        ))}
-                        <button className="link-button" type="submit">Enregistrer</button>
-                      </form>
+                      <StudentCoursesForm
+                        key={[...(access.get(s.id) ?? [])].sort().join(",")}
+                        id={s.id}
+                        courses={courses}
+                        granted={[...(access.get(s.id) ?? [])]}
+                      />
                     )}
                   </td>
                   <td>

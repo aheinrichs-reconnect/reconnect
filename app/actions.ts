@@ -95,7 +95,10 @@ export async function inviteStudent(_: FormState, formData: FormData): Promise<F
   if (error) return { error: `Invitation impossible : ${error.message}` };
   const courses = validCourseSlugs(formData.getAll("courses"));
   if (data.user && courses.length) {
-    await admin.from("course_access").upsert(courses.map((course_slug) => ({ user_id: data.user.id, course_slug })));
+    const { error: accessErr } = await admin
+      .from("course_access")
+      .upsert(courses.map((course_slug) => ({ user_id: data.user.id, course_slug })));
+    if (accessErr) return { error: `Invitation envoyée à ${email}, mais formations non enregistrées. ${accessError(accessErr.message)}` };
   }
   revalidatePath("/admin");
   return { ok: `Invitation envoyée à ${email}.` };
@@ -116,16 +119,26 @@ function validCourseSlugs(values: FormDataEntryValue[]): string[] {
 }
 
 /** Enregistre la liste complète des formations ouvertes à un élève. */
-export async function setStudentCourses(formData: FormData) {
+export async function setStudentCourses(_: FormState, formData: FormData): Promise<FormState> {
   const user = await getCurrentUser();
-  if (!isAdmin(user) || isDemoMode) return;
+  if (!isAdmin(user)) return { error: "Accès réservé." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase." };
   const id = String(formData.get("id") ?? "");
-  if (!id) return;
+  if (!id) return { error: "Élève introuvable." };
   const courses = validCourseSlugs(formData.getAll("courses"));
   const admin = createSupabaseAdmin();
-  await admin.from("course_access").delete().eq("user_id", id);
+  const del = await admin.from("course_access").delete().eq("user_id", id);
+  if (del.error) return { error: accessError(del.error.message) };
   if (courses.length) {
-    await admin.from("course_access").insert(courses.map((course_slug) => ({ user_id: id, course_slug })));
+    const ins = await admin.from("course_access").insert(courses.map((course_slug) => ({ user_id: id, course_slug })));
+    if (ins.error) return { error: accessError(ins.error.message) };
   }
   revalidatePath("/admin");
+  return { ok: "Enregistré." };
+}
+
+function accessError(message: string) {
+  return /course_access|schema cache|does not exist/i.test(message)
+    ? "La table course_access n'existe pas encore dans Supabase : exécutez le SQL (SQL Editor)."
+    : `Enregistrement impossible : ${message}`;
 }
