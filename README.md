@@ -49,11 +49,12 @@ Texte à gauche
 1. Créer un projet sur [supabase.com](https://supabase.com) (région Europe, Zurich ou Francfort).
 2. **SQL Editor** : exécuter `supabase/schema.sql`.
 3. **Authentication → Sign In / Providers** : garder *Email*, désactiver *Allow new users to sign up* (accès sur invitation uniquement).
-4. **Authentication → URL Configuration** : *Site URL* = adresse du site, et ajouter `https://<adresse>/auth/confirm` dans *Redirect URLs*.
-5. **Authentication → Emails** : dans les modèles *Invite user* et *Magic Link*, remplacer le lien par
-   `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=invite` (invitation) et
-   `{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email` (connexion). Traduire les textes en français.
-6. Créer le premier compte (le vôtre) : **Authentication → Users → Invite user**.
+4. **Authentication → URL Configuration** : *Site URL* = adresse du site, et ajouter `https://<adresse>/auth/lien` dans *Redirect URLs*.
+5. **SMTP** (obligatoire pour écrire à des élèves : l'envoi par défaut de Supabase ne va qu'aux membres de l'équipe) : *Authentication → Emails → Set up SMTP* avec la boîte Infomaniak (`mail.infomaniak.com`, port 465).
+6. *(Facultatif, une fois le SMTP en place)* **Authentication → Emails** : dans les modèles *Invite user* et *Magic Link*, remplacer le lien par
+   `{{ .SiteURL }}/auth/lien?token_hash={{ .TokenHash }}&type=invite` (invitation) et
+   `{{ .SiteURL }}/auth/lien?token_hash={{ .TokenHash }}&type=email` (connexion). Traduire les textes en français. Les liens par défaut fonctionnent aussi.
+7. Créer le premier compte (le vôtre) : **Authentication → Users → Invite user**.
 
 ### 2a. Infomaniak (hébergement choisi)
 

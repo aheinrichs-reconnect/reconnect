@@ -38,7 +38,7 @@ export async function sendLoginLink(_: FormState, formData: FormData): Promise<F
   const { error } = await supabase.auth.signInWithOtp({
     email,
     // Accès sur invitation uniquement : pas de création de compte ici.
-    options: { shouldCreateUser: false, emailRedirectTo: `${siteUrl()}/auth/confirm` },
+    options: { shouldCreateUser: false, emailRedirectTo: `${siteUrl()}/auth/lien` },
   });
   // Même message que l'adresse soit connue ou non, pour ne pas révéler la liste des élèves.
   if (error && error.status !== 400 && error.status !== 422) {
@@ -56,7 +56,7 @@ export async function inviteStudent(_: FormState, formData: FormData): Promise<F
 
   const admin = createSupabaseAdmin();
   const { error } = await admin.auth.admin.inviteUserByEmail(email, {
-    redirectTo: `${siteUrl()}/auth/confirm`,
+    redirectTo: `${siteUrl()}/auth/lien`,
   });
   if (error) return { error: `Invitation impossible : ${error.message}` };
   revalidatePath("/admin");
