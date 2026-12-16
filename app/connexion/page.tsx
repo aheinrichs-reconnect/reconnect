@@ -21,7 +21,7 @@ export default async function LoginPage({
         <p className="label">Espace élèves</p>
         <h1>Connexion</h1>
         <p className="muted">
-          Saisissez l&apos;adresse e-mail avec laquelle vous avez été invité. Vous recevrez un lien de connexion.
+          Connectez-vous avec votre e-mail et votre mot de passe, ou recevez un lien de connexion par e-mail.
         </p>
         {erreur && <p className="alert">Ce lien n&apos;est plus valable. Demandez-en un nouveau ci-dessous.</p>}
         <LoginForm />

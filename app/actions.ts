@@ -33,7 +33,35 @@ export async function completeLesson(courseSlug: string, lessonSlug: string) {
 
 export type FormState = { ok?: string; error?: string };
 
-export async function sendLoginLink(_: FormState, formData: FormData): Promise<FormState> {
+export async function login(state: FormState, formData: FormData): Promise<FormState> {
+  const password = String(formData.get("password") ?? "");
+  // Sans mot de passe saisi, on envoie un lien de connexion.
+  if (formData.get("mode") === "password" && password) {
+    const email = String(formData.get("email") ?? "").trim().toLowerCase();
+    if (isDemoMode) return { ok: "Mode démo : aucune connexion n'est nécessaire." };
+    const supabase = await createSupabaseServer();
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    if (error) return { error: "E-mail ou mot de passe incorrect." };
+    redirect("/");
+  }
+  return sendLoginLink(state, formData);
+}
+
+export async function setPassword(_: FormState, formData: FormData): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!user) redirect("/connexion");
+  const password = String(formData.get("password") ?? "");
+  const confirm = String(formData.get("confirm") ?? "");
+  if (password.length < 8) return { error: "Le mot de passe doit contenir au moins 8 caractères." };
+  if (password !== confirm) return { error: "Les deux mots de passe ne correspondent pas." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase pour définir un mot de passe." };
+  const supabase = await createSupabaseServer();
+  const { error } = await supabase.auth.updateUser({ password });
+  if (error) return { error: `Impossible d'enregistrer le mot de passe : ${error.message}` };
+  return { ok: "Mot de passe enregistré. Vous pouvez maintenant vous connecter avec votre e-mail et ce mot de passe." };
+}
+
+async function sendLoginLink(_: FormState, formData: FormData): Promise<FormState> {
   const email = String(formData.get("email") ?? "").trim().toLowerCase();
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: "Adresse e-mail invalide." };
   if (isDemoMode) return { ok: "Mode démo : aucune connexion n'est nécessaire." };

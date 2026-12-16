@@ -248,3 +248,5 @@ a { color: var(--brun); }
   .site-header { padding: 0 20px; }
   .site-nav { gap: 16px; }
 }
+
+.form .link-button.secondary-link { align-self: flex-start; text-align: left; margin-top: 4px; color: var(--brun); }
