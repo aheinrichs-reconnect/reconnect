@@ -49,6 +49,11 @@ export default async function Home() {
         <div className="course-grid">
           {courses.map(({ course, total, done, next, status, open }) => (
             <article key={course.slug} className={`course-card${open ? "" : " locked"}`}>
+              {(status === "preview" || (admin && status === "draft")) && (
+                <span className={`cover-badge ${status}`}>
+                  {COURSE_STATUSES.find((s) => s.value === status)?.label}
+                </span>
+              )}
               {course.cover && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={course.cover} alt="" className="course-cover" />
@@ -56,11 +61,6 @@ export default async function Home() {
               <div className="course-card-body">
                 <p className="label">
                   {course.chapters.length} chapitres · {total} leçons
-                  {admin && status !== "published" && (
-                    <span className={`status-badge ${status}`}>
-                      {COURSE_STATUSES.find((s) => s.value === status)?.label}
-                    </span>
-                  )}
                 </p>
                 <h2>{course.title}</h2>
                 <p className="muted">{course.subtitle}</p>
@@ -76,7 +76,7 @@ export default async function Home() {
                 </div>
                   </>
                 ) : (
-                  <p className="status-badge preview">Bientôt disponible</p>
+                  <p className="muted">Bientôt disponible</p>
                 )}
               </div>
             </article>
