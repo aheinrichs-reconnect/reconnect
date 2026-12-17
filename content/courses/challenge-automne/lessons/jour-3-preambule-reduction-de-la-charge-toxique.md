@@ -1,0 +1,9 @@
+![](/courses/challenge-automne/images/img12.jpg)
+
+Dans notre quotidien, nous sommes souvent exposés à une multitude de produits synthétiques, qu’il s’agisse des aliments transformés, des produits d’entretien ménager ou des cosmétiques. Bien que ces substances puissent sembler pratiques et efficaces, elles suscitent des préoccupations croissantes quant à leurs effets sur notre santé et notre environnement. De nombreux produits chimiques utilisés dans ces formulations peuvent entraîner des réactions allergiques, des perturbations hormonales et, à long terme, des effets néfastes sur notre bien-être général.
+
+La prise de conscience des risques associés à ces produits est le premier pas vers un mode de vie plus sain. En apprenant à identifier les ingrédients nocifs et en comprenant l'impact de notre consommation sur notre santé et la planète, nous pouvons faire des choix plus éclairés. Il est essentiel de se tourner vers des alternatives naturelles, qui sont non seulement plus respectueuses de notre corps, mais également bénéfiques pour notre environnement.
+
+Ce challenge de 30 jours vous invite à explorer des méthodes pratiques pour réduire votre exposition aux produits synthétiques. Au fil des semaines, vous découvrirez comment intégrer des habitudes simples, telles que la préparation de repas faits maison, l'utilisation de produits d'entretien écologiques et le choix de cosmétiques naturels. En outre, nous aborderons des astuces pour mieux comprendre les étiquettes et pour privilégier des marques engagées dans la durabilité.
+
+En adoptant ces pratiques, non seulement vous améliorerez votre santé, mais vous contribuerez également à un avenir plus durable pour les générations à venir. Ensemble, transformons notre quotidien en un espace plus sain, où nous faisons des choix conscients pour nous-mêmes et pour notre planète. Prêt à relever le défi ? Engageons-nous sur ce chemin vers une vie plus épanouissante !

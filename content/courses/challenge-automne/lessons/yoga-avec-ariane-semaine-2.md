@@ -1,0 +1,13 @@
+## 30 JOURS DÉFI YOGA
+
+## Semaine 2
+
+- **Jour 8 - Yin Yoga et philosophie** Aujourd'hui, on va un peu parler philosophie du Yoga, tout en pratiquant une petite séance de Yin pour la mobilité du bassin et la stabilité mentale! [https://youtu.be/wTLH-yrZt-E](https://youtu.be/wTLH-yrZt-E)
+- **Jour 9 - Ouverture du Coeur, Ahimsa** Aujourd'hui, nous allons aborder notre premier Yama : Ahimsa, la non-violence. Pour mettre en lumière ce principe, je vous propose une séance d'ouverture du cœur et des épaules! [https://youtu.be/JqibBh0VDg8](https://youtu.be/JqibBh0VDg8)
+- **Jour 10 - Etre vrai et authentique, Satya** Aujourd'hui, pour notre défi 30 jours de Yoga à la maison avec Ariane, nous allons parler de Satya, la vérité. A travers différentes asanas et une méditation accompagnée d'un mantra (japa mantra), nous allons essayer de comprendre ce que c'est que d'être vrai avec soi-même et avec les autres! [https://youtu.be/0oKtjHFPRNo](https://youtu.be/0oKtjHFPRNo)
+- **Jour 11 - Le contrôle du prana, de l'énergie - Bramacharya** Aujourd'hui, jour 11 du défi 30 jours de Yoga avec Ariane! Nous allons travailler Kapalabhati, un pranayama (exercice respiratoire) assez intense qui permet de concentrer son énergie vers la méditation! [https://youtu.be/5QwfAtNX4xw](https://youtu.be/5QwfAtNX4xw)
+- **Jour 12 - Cultiver la confiance en soi et la créativité, Asteya** Bienvenue à notre 12e jour du Défi 30 Jours de Yoga à la maison avec Ariane! Aujourd'hui, nous aborderons Asteya, le fait de ne pas voler. Souvent, lorsqu'on s'empare de quelque chose qui n'est pas à nous, c'est parce que nous manquons de confiance en nous, nous nous sentons vides, nous nous sentons incapables de créativité. [https://youtu.be/Fv72aVDTgoY](https://youtu.be/Fv72aVDTgoY)
+- **Jour 13 - Yoga hors du tapis, Aparigraha** Aujourd'hui, je vous propose une séance un peu particulière! Une séance pour se reconnecter à la nature. Et vous verrez dans cette vidéo, pourquoi c'est si important! [https://youtu.be/3S1vAZg797M](https://youtu.be/3S1vAZg797M)
+- **Jour 14 - Dépollution du mental et ménage intérieur, Saucha la pureté** Aujourd'hui, nous allons pratiquer saucha, la pureté. Nous allons dépolluer notre mental de ses idées noires, de ses jugements, de tout ce dont il n'a pas besoin pour aller de l'avant et faire un grand ménage extérieur, et intérieur! [https://youtu.be/spfN3AO-GWM](https://youtu.be/spfN3AO-GWM)
+
+Cours de Yoga online par Ariane, professeur de Yoga certifiée par la Yoga Alliance depuis Mars 2012. Elle est également diplômée en tant que professeur de Yin Yoga et de Yoga Intéroceptif depuis 2014, de Yoga prénatal depuis 2016 et de Yoga Thérapie au Féminin depuis 2017.

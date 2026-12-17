@@ -1,0 +1,477 @@
+{
+  "slug": "challenge-automne",
+  "title": "Challenge d'automne",
+  "subtitle": "30 jours de détox et de bien-être",
+  "description": "Une semaine de préparation puis quatre semaines de challenge : alimentation, exercice physique, gestion du stress et du sommeil, réduction des produits toxiques, avec des défis yoga, sport et méditation.",
+  "cover": "/courses/challenge-automne/images/img01.jpg",
+  "chapters": [
+    {
+      "title": "Bienvenue dans le challenge",
+      "lessons": [
+        {
+          "slug": "bienvenue-dans-le-programme",
+          "title": "👋 Bienvenue dans le programme !",
+          "type": "text"
+        },
+        {
+          "slug": "bienvenue-dans-le-challenge-detox",
+          "title": "Bienvenue dans le challenge détox",
+          "type": "text"
+        },
+        {
+          "slug": "preambule-important",
+          "title": "❗️Préambule important",
+          "type": "text"
+        },
+        {
+          "slug": "decharge-de-responsabilite-en-matiere-de-sante",
+          "title": "Décharge de responsabilité en matière de santé",
+          "type": "text"
+        },
+        {
+          "slug": "partagez-avec-nous-une-courte-presentation-et-vos-objectifs-pour-ce-programme",
+          "title": "Partagez avec nous une courte présentation et vos objectifs pour ce programme ? 🤩",
+          "type": "text"
+        },
+        {
+          "slug": "decouvrez-nos-defis",
+          "title": "🏅 Découvrez nos défis !",
+          "type": "text"
+        },
+        {
+          "slug": "une-semaine-pour-bien-se-preparer",
+          "title": "ℹ️ Une semaine pour bien se préparer 😀",
+          "type": "text"
+        },
+        {
+          "slug": "planifiez-votre-seance-de-coaching-individuelle",
+          "title": "Planifiez votre séance de coaching individuelle",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Semaine de préparation",
+      "lessons": [
+        {
+          "slug": "jour-1-bienvenue-dans-la-semaine-de-preparation",
+          "title": "Jour 1 - Bienvenue dans la semaine de préparation",
+          "type": "text"
+        },
+        {
+          "slug": "jour-1-le-programme",
+          "title": "Jour 1 - Le programme",
+          "type": "text"
+        },
+        {
+          "slug": "jour-1-questionnaire-personnel",
+          "title": "Jour 1 - Questionnaire personnel",
+          "type": "text"
+        },
+        {
+          "slug": "jour-1-questionnaire-personnel-a-telecharger",
+          "title": "Jour 1 - Questionnaire personnel à télécharger",
+          "type": "pdf",
+          "pdf": "/courses/challenge-automne/pdfs/questionnaire-personnel.pdf"
+        },
+        {
+          "slug": "jour-2-presentation-de-positive-intelligence",
+          "title": "Jour 2 - Présentation de Positive Intelligence",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-preambule-nutrition",
+          "title": "Jour 2 - Préambule Nutrition",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-questionnaire-nutrition-ou-je-me-situe-dans-mon-alimentation",
+          "title": "Jour 2 - Questionnaire nutrition - Où je me situe dans mon alimentation ?",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-preambule-exercice-physique",
+          "title": "Jour 3 - Préambule exercice physique",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-preambule-gestion-du-stress-et-sommeil",
+          "title": "Jour 3 - Préambule gestion du stress et sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-preambule-reduction-de-la-charge-toxique",
+          "title": "Jour 3 - Préambule réduction de la charge toxique",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-comment-tirer-le-maximum-de-benefices-de-votre-detox",
+          "title": "Jour 3 - Comment tirer le maximum de bénéfices de votre détox",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-questions-frequentes-sur-cette-detox",
+          "title": "Jour 4 - Questions fréquentes sur cette détox",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-resultats-permanents",
+          "title": "Jour 4 - Résultats permanents",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-conseils-pour-bien-se-preparer",
+          "title": "Jour 4 - Conseils pour bien se préparer",
+          "type": "text"
+        },
+        {
+          "slug": "jour-5-la-journee-type",
+          "title": "Jour 5 - La journée type",
+          "type": "text"
+        },
+        {
+          "slug": "jour-5-tableau-detox",
+          "title": "Jour 5 - Tableau détox",
+          "type": "pdf",
+          "pdf": "/courses/challenge-automne/pdfs/tableau-detox.pdf"
+        },
+        {
+          "slug": "jour-5-vingt-astuces-pour-reussir-ce-mois-de-detox",
+          "title": "Jour 5 - Vingt astuces pour réussir ce mois de détox",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-les-bases-de-l-alimentation-et-les-complements-alimentaires",
+          "title": "Jour 6 - Les bases de l'alimentation et les compléments alimentaires",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-quelques-bases-alimentaires",
+          "title": "Jour 6 - Quelques bases alimentaires",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-idees-de-petit-dejeuner",
+          "title": "Jour 7 - Idées de petit déjeuner",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-le-premier-jour",
+          "title": "Jour 7 - Le premier jour",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-alors-vous-etes-pret-a-demarrer-ces-30-jours-de-challenge-3-2-1",
+          "title": "Jour 7 - Alors vous êtes prêt à démarrer ces 30 jours de challenge ? 3, 2, 1 ...",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Challenge - Semaine 1",
+      "lessons": [
+        {
+          "slug": "zoom-call-du-groupe-semaine-1",
+          "title": "Zoom call du groupe - semaine 1",
+          "type": "text"
+        },
+        {
+          "slug": "jour-1-alimentation-comment-composer-son-assiette",
+          "title": "Jour 1 - Alimentation - Comment composer son assiette ?",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-pourquoi-l-exercices-physique-est-il-si-important",
+          "title": "Jour 2 - Pourquoi l’exercices physique est -il si important ?",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-la-gestion-du-stress-et-du-sommeil",
+          "title": "Jour 3 - La gestion du stress et du sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-qu-est-ce-que-la-meditation",
+          "title": "Jour 3 - Qu'est-ce que la méditation ? 🧎🏻‍♀️",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-atelier-positive-intelligence",
+          "title": "Jour 3 - Atelier \"Positive Intelligence\"",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-un-eclairage-sur-les-perturbateurs-endocriniens",
+          "title": "Jour 4 - Un éclairage sur les perturbateurs endocriniens",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-avez-vous-deja-lu-une-etiquette",
+          "title": "Jour 4 - Avez-vous déjà lu une étiquette ?",
+          "type": "text"
+        },
+        {
+          "slug": "jour-5-soins-avises-et-prevention",
+          "title": "Jour 5 - Soins avisés et prévention",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-samedi-c-est-le-week-end",
+          "title": "Jour 6 - Samedi : C'est le week-end !!! ☀️ 👍",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-bon-dimanche",
+          "title": "Jour 7 - Bon dimanche !",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-bonus-yoga",
+          "title": "Jour 7 - Bonus Yoga !",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Challenge - Semaine 2",
+      "lessons": [
+        {
+          "slug": "jour-1-regles-d-or-pour-une-alimentation-saine",
+          "title": "Jour 1 - Règles d’or pour une alimentation saine",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-pratiquer-du-sport-et-perdre-du-poids-sans-contrainte",
+          "title": "Jour 2 - Pratiquer du sport et perdre du poids… sans contrainte !!!",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-des-habitudes-saines-face-au-stress",
+          "title": "Jour 3 - Des habitudes saines face au stress",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-reduction-des-toxiques-les-cosmetiques-diy",
+          "title": "Jour 4 - Réduction des toxiques – Les Cosmétiques DIY",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-bonus-ingredients-naturels",
+          "title": "🎁 Jour 4 - Bonus : Ingrédients naturels",
+          "type": "pdf",
+          "pdf": "/courses/challenge-automne/pdfs/ingredients-naturels.pdf"
+        },
+        {
+          "slug": "jour-5-le-systeme-immunitaire-au-travers-de-vos-intestins",
+          "title": "Jour 5 - Le système immunitaire au travers de vos intestins",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-samedi-c-est-le-week-end-2",
+          "title": "Jour 6 - Samedi : C'est le week-end !!! ☀️ 👍",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-bonus-yoga",
+          "title": "Jour 6 - Bonus Yoga !",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Challenge - Semaine 3",
+      "lessons": [
+        {
+          "slug": "jour-1-mettez-de-la-creativite-dans-vos-assiettes-pour-vous-aider-a-embellir-vos",
+          "title": "Jour 1 - Mettez de la créativité dans vos assiettes pour vous aider à embellir vos créations…",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-les-4-etapes-majeur-de-l-entrainement",
+          "title": "Jour 2 - Les 4 étapes majeur de l’entrainement.",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-l-intelligence-emotionnelle-et-les-huiles-essentielles",
+          "title": "Jour 3 - L'intelligence émotionnelle et les huiles essentielles",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-bonus-yoga",
+          "title": "Jour 3 - Bonus Yoga !",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-certains-disent-que-jeter-c-est-gaspiller",
+          "title": "Jour 4 - Certains disent que jeter c’est gaspiller",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-economie-circulaire",
+          "title": "Jour 4 - Economie circulaire",
+          "type": "text"
+        },
+        {
+          "slug": "jour-5-la-pharmacie-au-naturel-10-huiles-et-melanges-pour-toute-la-famille",
+          "title": "Jour 5 - La pharmacie au naturel : 10 huiles et mélanges pour toute la famille",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-samedi-c-est-le-week-end-3",
+          "title": "Jour 6 - Samedi : C'est le week-end !!! ☀️ 👍",
+          "type": "text"
+        },
+        {
+          "slug": "jour-6-bonus-yoga-2",
+          "title": "Jour 6 - Bonus Yoga !",
+          "type": "text"
+        },
+        {
+          "slug": "jour-7-bon-dimanche-2",
+          "title": "Jour 7 - Bon dimanche !",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Challenge - Semaine 4",
+      "lessons": [
+        {
+          "slug": "jour-1-apprenez-a-manger-en-conscience",
+          "title": "Jour 1 - Apprenez à manger en conscience",
+          "type": "text"
+        },
+        {
+          "slug": "jour-1-l-incroyable-efficacite-du-ddr-prime",
+          "title": "Jour 1 - L'incroyable efficacité du DDR Prime",
+          "type": "text"
+        },
+        {
+          "slug": "jour-2-les-valeurs-ajoutees-du-renforcement-musculaire-et-de-la-mobilite",
+          "title": "Jour 2 - Les valeurs ajoutées du renforcement musculaire et de la mobilité :",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-les-meilleures-huiles-essentielles-pour-la-gestion-des-emotions-du-stress",
+          "title": "Jour 3 - Les meilleures huiles essentielles pour la gestion des émotions, du stress et du sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "jour-3-bonus-yoga-2",
+          "title": "Jour 3 - Bonus Yoga !",
+          "type": "text"
+        },
+        {
+          "slug": "jour-4-produits-menagers-a-faire-vous-meme",
+          "title": "Jour 4 - Produits ménagers à faire vous-même",
+          "type": "text"
+        },
+        {
+          "slug": "jour-5-la-routine-des-habitudes-saines-du-dr-hill",
+          "title": "Jour 5 - La routine des habitudes saines du Dr. Hill",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Nos défis - Semaine 1",
+      "lessons": [
+        {
+          "slug": "decouvrez-nos-defis-2",
+          "title": "🏅 Découvrez nos défis !",
+          "type": "text"
+        },
+        {
+          "slug": "yoga-avec-ariane-semaine-1",
+          "title": "Yoga avec Ariane - semaine 1",
+          "type": "text"
+        },
+        {
+          "slug": "sport-avec-mathieu-semaine-1",
+          "title": "Sport avec Mathieu - semaine 1",
+          "type": "text"
+        },
+        {
+          "slug": "meditation-avec-ariane-semaine-1",
+          "title": "Méditation avec Ariane - Semaine 1",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Nos défis - Semaine 2",
+      "lessons": [
+        {
+          "slug": "decouvrez-nos-defis-3",
+          "title": "🏅 Découvrez nos défis !",
+          "type": "text"
+        },
+        {
+          "slug": "yoga-avec-ariane-semaine-2",
+          "title": "Yoga avec Ariane - Semaine 2",
+          "type": "text"
+        },
+        {
+          "slug": "meditation-avec-ariane-semaine-2",
+          "title": "Méditation avec Ariane - Semaine 2",
+          "type": "text"
+        },
+        {
+          "slug": "sport-avec-mathieu-semaine-2",
+          "title": "Sport avec Mathieu - Semaine 2",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Nos défis - Semaine 3",
+      "lessons": [
+        {
+          "slug": "decouvrez-nos-defis-4",
+          "title": "🏅 Découvrez nos défis !",
+          "type": "text"
+        },
+        {
+          "slug": "sport-avec-mathieu-semaine-3",
+          "title": "Sport avec Mathieu - Semaine 3",
+          "type": "text"
+        },
+        {
+          "slug": "yoga-avec-ariane-semaine-3",
+          "title": "Yoga avec Ariane - Semaine 3",
+          "type": "text"
+        },
+        {
+          "slug": "meditation-avec-ariane-semaine-3",
+          "title": "Méditation avec Ariane - Semaine 3",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Nos défis - Semaine 4",
+      "lessons": [
+        {
+          "slug": "decouvrez-nos-defis-5",
+          "title": "🏅 Découvrez nos défis !",
+          "type": "text"
+        },
+        {
+          "slug": "sport-avec-mathieu-semaine-4",
+          "title": "Sport avec Mathieu - Semaine 4",
+          "type": "text"
+        },
+        {
+          "slug": "yoga-avec-ariane-semaine-4",
+          "title": "Yoga avec Ariane - Semaine 4",
+          "type": "text"
+        },
+        {
+          "slug": "meditation-avec-ariane-semaine-4",
+          "title": "Méditation avec Ariane - Semaine 4",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+## 30 Jours de défi yoga
+
+## Semaine 4
+
+- **Jour 22 - La posture, Asana** Séance 22 du défi 30 jours de Yoga à la maison avec Ariane! Aujourd'hui, nous abordons une étape supplémentaire dans notre parcours avec Patanjali : âsana, la posture. Pour Patanjali, cette posture doit être sukah (bienheureuse, aisée) et sthira (immobile). C'est ce que nous allons essayer d'explorer ici! [https://youtu.be/xpSe9j7BCkk](https://youtu.be/xpSe9j7BCkk)
+- **Jour 23 - Hip hip hip hourra!** Pour le 23e jour du défi 30 jours de Yoga avec Ariane, je vous ai prévu un petit jeu de mot! En anglais, "hip" signifie la hanche! Nous allons donc travailler l'ouverture des hanches aujourd'hui, entre autre! Belle pratique! [https://youtu.be/MsOyVeCLonc](https://youtu.be/MsOyVeCLonc)
+- **Jour 24 - Pratyahara, le retrait des sens vers l'intérieur** Aujourd'hui, encore du Yoga avec Ariane! Jour 24, nous allons pratiquer Pratyahara, le retrait des sens vers l'intérieur. On ferme les yeux et on écoute ce qui se passe en nous! [https://youtu.be/i2QwcyiEjwo](https://youtu.be/i2QwcyiEjwo)
+- **Jour 25 - Relâcher les tensions musculaires** Jour 25 du Défi 30 jours de Yoga avec Ariane! Vous pratiquez depuis presque un mois tous les jours! Alors aujourd'hui, on se fait du bien avec une pratique douce pour s'étirer et relâcher les tensions musculaires! [https://youtu.be/FsDX84Q5VGk](https://youtu.be/FsDX84Q5VGk)
+- **Jour 26 - Dhâranâ, la concentration** Défi Yoga Jour 26! Yay! Aujourd'hui, nous abordons l'avant dernière étape vers le samadhi : dhâranâ, la concentration sur un objet interne ou externe. J'ai donc choisi de pratiquer avec vous la méditation Trataka avec une bougie! [https://youtu.be/mG8xFJXRhSI](https://youtu.be/mG8xFJXRhSI)
+- **Jour 27 - La Danse du Guerrier** On approche de la fin de notre défi Yoga avec Ariane! Mais si vous êtes arrivés au jour 27, c'est que vous avez en vous la force du guerrier! C'est donc le bon moment de pratiquer la danse du guerrier! Belle pratique! [https://youtu.be/F0xMbyIlx2A](https://youtu.be/F0xMbyIlx2A)
+- **Jour 28 - Ca vaut bien un gros câlin yogique** Vous en êtes au 28e jour du Défi 30 jours de Yoga avec Ariane! Ca vaut bien un gros câlin yogique : une séance de yoga régénérant toute douce! [https://youtu.be/SESoJvKx0UA](https://youtu.be/SESoJvKx0UA)
+- **Jour 29 - Yoga Mix - Dhyana, l'absorption** Pour la pratique de l'avant dernier jour du Défi 30 jours de Yoga avec Ariane, je vous propose un mix des séances que nous avons faites lors de ces 30 derniers jours! Laissez-vous porter! [https://youtu.be/p34UmKw3XjM](https://youtu.be/p34UmKw3XjM)
+- **Jour 30 - Dancing Banana et Samadhi!** Et voici le dernier défi avec Ariane. Vous l'avez fait! Le défi 30 jours de Yoga à la maison est terminé! Bien joué! Ça mérite bien une dancing banana non? [https://youtu.be/FaZ--h0WCFo](https://youtu.be/FaZ--h0WCFo)
+
+Cours de Yoga online par Ariane, professeur de Yoga certifiée par la Yoga Alliance depuis Mars 2012. Elle est également diplômée en tant que professeur de Yin Yoga et de Yoga Intéroceptif depuis 2014, de Yoga prénatal depuis 2016 et de Yoga Thérapie au Féminin depuis 2017.
