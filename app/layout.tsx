@@ -1,3 +1,4 @@
+import SiteFooter from "@/components/SiteFooter";
 import type { Metadata } from "next";
 import { Anton, Poppins } from "next/font/google";
 import EmailLinkForwarder from "@/components/EmailLinkForwarder";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <EmailLinkForwarder />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );
