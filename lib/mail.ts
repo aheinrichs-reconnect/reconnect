@@ -1,25 +1,35 @@
 import nodemailer from "nodemailer";
 
+const DEFAULT_HOST = "smtp.gmail.com";
+const DEFAULT_PORT = 465;
+const DEFAULT_USER = "alexandre@heinrichs.coach";
+
+const isHost = (v?: string) => !!v && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/i.test(v.trim());
+const isEmail = (v?: string) => !!v && /^[^\s@"'`]+@[^\s@"'`]+\.[^\s@"'`]+$/.test(v.trim());
+
 /**
- * Envoi d'e-mails de notification à l'admin via SMTP (ex. Gmail : smtp.gmail.com, 465,
- * adresse Gmail + mot de passe d'application). Sans configuration, rien n'est envoyé.
+ * Réglages SMTP. Seul SMTP_PASS (mot de passe d'application Gmail) est obligatoire :
+ * hôte, port, expéditeur et destinataire ont des valeurs par défaut, et une valeur
+ * invalide saisie dans Vercel est ignorée.
  */
-/** Variables SMTP manquantes (vide si tout est configuré). */
+function mailConfig() {
+  const host = isHost(process.env.SMTP_HOST) ? process.env.SMTP_HOST!.trim() : DEFAULT_HOST;
+  const portNum = Number(process.env.SMTP_PORT?.trim());
+  const port = [25, 465, 587, 2525].includes(portNum) ? portNum : DEFAULT_PORT;
+  const user = isEmail(process.env.SMTP_USER) ? process.env.SMTP_USER!.trim() : DEFAULT_USER;
+  const pass = (process.env.SMTP_PASS ?? "").replace(/\s+/g, "");
+  const to = isEmail(process.env.NOTIFY_EMAIL) ? process.env.NOTIFY_EMAIL!.trim() : user;
+  return { host, port, user, pass, to };
+}
+
+/** Réglages manquants (vide si tout est prêt). */
 export function missingMailConfig(): string[] {
-  const missing = ["SMTP_HOST", "SMTP_USER", "SMTP_PASS"].filter((k) => !process.env[k]?.trim());
-  if (!process.env.NOTIFY_EMAIL?.trim() && !process.env.ADMIN_EMAILS?.includes("@")) missing.push("NOTIFY_EMAIL");
-  return missing;
+  return mailConfig().pass ? [] : ["SMTP_PASS"];
 }
 
 export async function notifyAdmin(subject: string, text: string, replyTo?: string): Promise<void> {
-  const host = process.env.SMTP_HOST?.trim();
-  const user = process.env.SMTP_USER?.trim();
-  const pass = process.env.SMTP_PASS?.replace(/\s+/g, "");
-  const to =
-    process.env.NOTIFY_EMAIL?.trim() ||
-    (process.env.ADMIN_EMAILS ?? "").split(/[\s,;]+/).map((e) => e.replace(/["'`]/g, "")).find((e) => e.includes("@"));
-  if (!host || !user || !pass || !to) return;
-  const port = Number(process.env.SMTP_PORT || 465);
+  const { host, port, user, pass, to } = mailConfig();
+  if (!pass) return;
   const transporter = nodemailer.createTransport({ host, port, secure: port === 465, auth: { user, pass } });
   await transporter.sendMail({ from: `RECONNECT <${user}>`, to, subject, text, replyTo });
 }
