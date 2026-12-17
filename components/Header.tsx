@@ -15,6 +15,9 @@ export default function Header({ user }: { user: CurrentUser | null }) {
           <Link href="/">Mes formations</Link>
           {isAdmin(user) && <Link href="/admin">Élèves</Link>}
           {!user.demo && <Link href="/compte">Mon compte</Link>}
+          {!user.demo && user.email && (
+            <span className="user-email" title="Connecté avec cette adresse">{user.email}</span>
+          )}
           {user.demo ? (
             <span className="demo-badge">Mode démo</span>
           ) : (

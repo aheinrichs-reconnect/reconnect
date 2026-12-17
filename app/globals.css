@@ -289,3 +289,7 @@ p.status-badge { margin: 16px 0 0; padding: 6px 12px; font-size: 11px; }
 .interest-dialog .card-actions { margin-top: 8px; }
 .interest-dialog .card-actions .cta { margin-top: 0; }
 .request-message { white-space: pre-wrap; }
+
+/* Adresse de la personne connectée, discrète dans l'en-tête */
+.user-email { font-size: 12px; color: rgba(247, 243, 238, 0.5); max-width: 220px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+@media (max-width: 720px) { .user-email { display: none; } }
