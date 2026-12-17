@@ -24,10 +24,14 @@ export async function completeLesson(courseSlug: string, lessonSlug: string) {
   if (!(await canAccessCourse(user, courseSlug))) redirect("/");
 
   if (!isDemoMode) {
-    const supabase = await createSupabaseServer();
-    await supabase
+    // Écriture côté serveur (clé service) : l'élève est déjà vérifié ci-dessus.
+    const { error } = await createSupabaseAdmin()
       .from("lesson_progress")
-      .upsert({ user_id: user.id, course_slug: courseSlug, lesson_slug: lessonSlug });
+      .upsert(
+        { user_id: user.id, course_slug: courseSlug, lesson_slug: lessonSlug },
+        { onConflict: "user_id,course_slug,lesson_slug", ignoreDuplicates: true },
+      );
+    if (error) console.error("Progression non enregistrée :", error.message);
     revalidatePath(`/cours/${courseSlug}`, "layout");
   }
 
