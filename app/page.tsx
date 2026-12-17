@@ -38,8 +38,7 @@ export default async function Home() {
       <Header user={user} />
       <section className="hero">
         <p className="label">Programme RECONNECT</p>
-        <h1>{user.firstName ? `Bonjour ${user.firstName}` : "Vos formations"}</h1>
-        <p className="hero-tagline">Choisir sa prochaine étape. Pas la subir.</p>
+        <h1>{user.firstName ? `Vos formations, ${user.firstName}` : "Vos formations"}</h1>
       </section>
       <main className="container">
         {courses.filter((c) => c.open).length === 0 && !admin && (
