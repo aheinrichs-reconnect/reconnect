@@ -146,7 +146,7 @@ a { color: var(--brun); }
 .chapter { border-top: 1px solid var(--border); }
 .chapter-head {
   display: flex; justify-content: space-between; gap: 12px;
-  padding: 14px 24px 6px;
+  padding: 14px 24px;
   font-size: 14px; font-weight: 600; line-height: 1.4;
   border-left: 4px solid var(--accent);
 }
@@ -296,3 +296,11 @@ p.status-badge { margin: 16px 0 0; padding: 6px 12px; font-size: 11px; }
 .name-form input { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--border); background: #fff; color: var(--noir); width: 120px; }
 .name-form .alert { flex-basis: 100%; }
 .embed-frame { width: 100%; height: 720px; border: 1px solid var(--border); background: #fff; }
+
+/* Chapitres repliables */
+summary.chapter-head { cursor: pointer; list-style: none; user-select: none; }
+summary.chapter-head::-webkit-details-marker { display: none; }
+.chapter-name { flex: 1; }
+.chapter-toggle { display: inline-block; width: 10px; color: var(--accent, var(--brun)); font-size: 18px; line-height: 1; transition: transform 0.15s; }
+details.chapter[open] > summary .chapter-toggle { transform: rotate(90deg); }
+summary.chapter-head:hover .chapter-name { color: var(--brun); }

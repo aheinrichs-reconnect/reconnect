@@ -22,12 +22,20 @@ export default function CourseSidebar({
       <nav>
         {course.chapters.map((chapter, i) => {
           const chapterDone = chapter.lessons.filter((l) => done.has(l.slug)).length;
+          // Ouvert : le chapitre de la leçon en cours (ou le premier sur la page du programme).
+          const open = current ? chapter.lessons.some((l) => l.slug === current) : i === 0;
           return (
-            <div key={chapter.title} className="chapter" style={{ "--accent": chapterColor(i) } as React.CSSProperties}>
-              <div className="chapter-head">
-                <span>{chapter.title}</span>
+            <details
+              key={chapter.title}
+              className="chapter"
+              open={open}
+              style={{ "--accent": chapterColor(i) } as React.CSSProperties}
+            >
+              <summary className="chapter-head">
+                <span className="chapter-toggle" aria-hidden>›</span>
+                <span className="chapter-name">{chapter.title}</span>
                 <span className="chapter-count">{chapterDone} / {chapter.lessons.length}</span>
-              </div>
+              </summary>
               <ul>
                 {chapter.lessons.map((lesson) => (
                   <li key={lesson.slug}>
@@ -47,7 +55,7 @@ export default function CourseSidebar({
                   </li>
                 ))}
               </ul>
-            </div>
+            </details>
           );
         })}
       </nav>
