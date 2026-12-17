@@ -7,6 +7,8 @@ import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import InviteForm from "./InviteForm";
 import StudentCoursesForm from "./StudentCoursesForm";
+import CourseStatusForm from "./CourseStatusForm";
+import { COURSE_STATUSES, getCourseStatuses } from "@/lib/access";
 
 export const metadata = { title: "Élèves" };
 
@@ -19,6 +21,7 @@ export default async function AdminPage() {
     : ((await createSupabaseAdmin().auth.admin.listUsers({ perPage: 1000 })).data?.users ?? []);
   const courses = getCourses().map((c) => ({ slug: c.slug, title: c.title }));
   const access = new Map<string, Set<string>>();
+  const statuses = await getCourseStatuses();
   let accessError = "";
   if (!isDemoMode) {
     const { data, error } = await createSupabaseAdmin().from("course_access").select("user_id, course_slug");
@@ -35,6 +38,29 @@ export default async function AdminPage() {
       <main className="container narrow">
         <p className="label">Administration</p>
         <h1>Élèves</h1>
+        <h2 className="admin-section">Formations</h2>
+        <p className="muted">
+          Publié : visible et accessible aux élèves qui y ont accès. Preview : visible par tous les élèves, sans
+          accès. Draft : visible uniquement par vous.
+        </p>
+        <table className="students">
+          <tbody>
+            {courses.map((c) => (
+              <tr key={c.slug}>
+                <td>{c.title}</td>
+                <td>
+                  <CourseStatusForm
+                    key={statuses.get(c.slug)}
+                    slug={c.slug}
+                    status={statuses.get(c.slug) ?? "published"}
+                    options={COURSE_STATUSES}
+                  />
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <h2 className="admin-section">Inviter un élève</h2>
         <p className="muted">
           Invitez un élève par e-mail : il reçoit un lien pour se connecter et n&apos;accède qu&apos;aux formations cochées.
         </p>

@@ -262,3 +262,14 @@ a { color: var(--brun); }
 .form .access-option input { padding: 0; }
 .form .access-option { font-weight: 400; }
 .saved { font-size: 13px; color: var(--teal); }
+
+/* Statuts des formations */
+.admin-section { font-size: 28px; margin-top: 56px; }
+.status-form { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.status-form select { font: inherit; padding: 8px 12px; border: 1px solid var(--border); background: #fff; color: var(--noir); }
+.status-form .alert { flex-basis: 100%; }
+.status-badge { display: inline-block; margin-left: 10px; padding: 2px 8px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; border: 1px solid currentColor; }
+.status-badge.preview { color: var(--teal); }
+.status-badge.draft { color: var(--terracotta); }
+p.status-badge { margin: 16px 0 0; padding: 6px 12px; font-size: 11px; }
+.course-card.locked .course-cover { filter: grayscale(0.6); opacity: 0.7; }

@@ -140,3 +140,21 @@ export async function setStudentCourses(_: FormState, formData: FormData): Promi
 function accessError(message: string) {
   return `Enregistrement impossible (Supabase) : ${message}`;
 }
+
+/** Change le statut d'une formation : publiée, preview ou draft. */
+export async function setCourseStatus(_: FormState, formData: FormData): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!isAdmin(user)) return { error: "Accès réservé." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase." };
+  const slug = String(formData.get("slug") ?? "");
+  const status = String(formData.get("status") ?? "");
+  if (!validCourseSlugs([slug]).length || !["published", "preview", "draft"].includes(status)) {
+    return { error: "Valeur invalide." };
+  }
+  const { error } = await createSupabaseAdmin()
+    .from("course_status")
+    .upsert({ course_slug: slug, status, updated_at: new Date().toISOString() });
+  if (error) return { error: `Enregistrement impossible (Supabase) : ${error.message}` };
+  revalidatePath("/", "layout");
+  return { ok: "Enregistré." };
+}

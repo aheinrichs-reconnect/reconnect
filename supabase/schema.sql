@@ -36,3 +36,16 @@ grant select, insert, update, delete on public.course_access to service_role;
 grant select on public.course_access to authenticated;
 grant select, insert, update, delete on public.lesson_progress to service_role, authenticated;
 notify pgrst, 'reload schema';
+
+-- Statut des formations : published (publié), preview, draft. Sans ligne : publiée.
+create table if not exists public.course_status (
+  course_slug text primary key,
+  status text not null default 'published' check (status in ('published', 'preview', 'draft')),
+  updated_at timestamptz not null default now()
+);
+alter table public.course_status enable row level security;
+create policy "Lire les statuts" on public.course_status
+  for select to authenticated using (true);
+grant select, insert, update, delete on public.course_status to service_role;
+grant select on public.course_status to authenticated;
+notify pgrst, 'reload schema';
