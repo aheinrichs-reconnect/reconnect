@@ -4,6 +4,13 @@ import nodemailer from "nodemailer";
  * Envoi d'e-mails de notification à l'admin via SMTP (ex. Gmail : smtp.gmail.com, 465,
  * adresse Gmail + mot de passe d'application). Sans configuration, rien n'est envoyé.
  */
+/** Variables SMTP manquantes (vide si tout est configuré). */
+export function missingMailConfig(): string[] {
+  const missing = ["SMTP_HOST", "SMTP_USER", "SMTP_PASS"].filter((k) => !process.env[k]?.trim());
+  if (!process.env.NOTIFY_EMAIL?.trim() && !process.env.ADMIN_EMAILS?.includes("@")) missing.push("NOTIFY_EMAIL");
+  return missing;
+}
+
 export async function notifyAdmin(subject: string, text: string, replyTo?: string): Promise<void> {
   const host = process.env.SMTP_HOST?.trim();
   const user = process.env.SMTP_USER?.trim();

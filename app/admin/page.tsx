@@ -8,6 +8,7 @@ import { createSupabaseAdmin } from "@/lib/supabase/server";
 import InviteForm from "./InviteForm";
 import StudentCoursesForm from "./StudentCoursesForm";
 import CourseStatusForm from "./CourseStatusForm";
+import TestEmailButton from "./TestEmailButton";
 import { COURSE_STATUSES, getCourseStatuses } from "@/lib/access";
 
 export const metadata = { title: "Élèves" };
@@ -70,6 +71,7 @@ export default async function AdminPage() {
           </tbody>
         </table>
         <h2 className="admin-section">Demandes d&apos;information</h2>
+        <TestEmailButton />
         {requests.length === 0 ? (
           <p className="muted">Aucune demande pour l&apos;instant.</p>
         ) : (

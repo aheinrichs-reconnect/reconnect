@@ -5,7 +5,7 @@ import { redirect } from "next/navigation";
 import { canAccessCourse } from "@/lib/access";
 import { getCurrentUser, isAdmin } from "@/lib/auth";
 import { findLesson, getCourse, getCourses } from "@/lib/courses";
-import { notifyAdmin } from "@/lib/mail";
+import { missingMailConfig, notifyAdmin } from "@/lib/mail";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin, createSupabaseServer } from "@/lib/supabase/server";
 
@@ -188,4 +188,18 @@ export async function requestCourseInfo(_: FormState, formData: FormData): Promi
   }
   revalidatePath("/admin");
   return { ok: "Merci ! Votre demande a bien été envoyée. Alexandre vous recontactera." };
+}
+
+/** Envoie un e-mail de test à l'admin et renvoie le résultat exact. */
+export async function sendTestEmail(_: FormState): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!isAdmin(user)) return { error: "Accès réservé." };
+  const missing = missingMailConfig();
+  if (missing.length) return { error: `Variables manquantes dans Vercel : ${missing.join(", ")} (puis Redeploy).` };
+  try {
+    await notifyAdmin("Test RECONNECT", "Les notifications e-mail fonctionnent.");
+    return { ok: "E-mail de test envoyé. Vérifiez votre boîte (et les spams)." };
+  } catch (e) {
+    return { error: `Envoi impossible : ${e instanceof Error ? e.message : String(e)}` };
+  }
 }
