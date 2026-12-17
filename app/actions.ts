@@ -5,6 +5,7 @@ import { redirect } from "next/navigation";
 import { canAccessCourse } from "@/lib/access";
 import { getCurrentUser, isAdmin } from "@/lib/auth";
 import { findLesson, getCourse, getCourses } from "@/lib/courses";
+import { notifyAdmin } from "@/lib/mail";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin, createSupabaseServer } from "@/lib/supabase/server";
 
@@ -171,6 +172,16 @@ export async function requestCourseInfo(_: FormState, formData: FormData): Promi
     .from("course_interest")
     .insert({ user_id: user.id, email: user.email, course_slug: slug, message });
   if (error) return { error: `Envoi impossible (Supabase) : ${error.message}` };
+  const title = getCourse(slug)?.title ?? slug;
+  try {
+    await notifyAdmin(
+      `Demande d'information : ${title}`,
+      `${user.email} s'intéresse à la formation « ${title} ».\n\nMessage :\n${message || "(aucun message)"}\n\nToutes les demandes : ${siteUrl()}/admin`,
+      user.email,
+    );
+  } catch (e) {
+    console.error("Notification e-mail impossible", e);
+  }
   revalidatePath("/admin");
   return { ok: "Merci ! Votre demande a bien été envoyée. Alexandre vous recontactera." };
 }
