@@ -9,6 +9,7 @@ import InviteForm from "./InviteForm";
 import StudentCoursesForm from "./StudentCoursesForm";
 import CourseStatusForm from "./CourseStatusForm";
 import TestEmailButton from "./TestEmailButton";
+import StudentNameForm from "./StudentNameForm";
 import { COURSE_STATUSES, getCourseStatuses } from "@/lib/access";
 
 export const metadata = { title: "Élèves" };
@@ -121,9 +122,11 @@ export default async function AdminPage() {
               {students.map((s) => (
                 <tr key={s.id}>
                   <td>
-                    {[s.user_metadata?.first_name, s.user_metadata?.last_name].filter(Boolean).join(" ") && (
-                      <strong>{[s.user_metadata?.first_name, s.user_metadata?.last_name].filter(Boolean).join(" ")}<br /></strong>
-                    )}
+                    <StudentNameForm
+                      id={s.id}
+                      firstName={String(s.user_metadata?.first_name ?? "")}
+                      lastName={String(s.user_metadata?.last_name ?? "")}
+                    />
                     {s.email}
                   </td>
                   <td>{new Date(s.created_at).toLocaleDateString("fr-CH")}</td>

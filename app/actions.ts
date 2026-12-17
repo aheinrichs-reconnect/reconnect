@@ -220,3 +220,23 @@ export async function updateProfile(_: FormState, formData: FormData): Promise<F
   revalidatePath("/", "layout");
   return { ok: "Enregistré." };
 }
+
+/** L'admin modifie le prénom et le nom d'un élève. */
+export async function setStudentName(_: FormState, formData: FormData): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!isAdmin(user)) return { error: "Accès réservé." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase." };
+  const id = String(formData.get("id") ?? "");
+  if (!id) return { error: "Élève introuvable." };
+  const first_name = String(formData.get("first_name") ?? "").trim().slice(0, 80);
+  const last_name = String(formData.get("last_name") ?? "").trim().slice(0, 80);
+  const admin = createSupabaseAdmin();
+  const { data: existing, error: getError } = await admin.auth.admin.getUserById(id);
+  if (getError) return { error: `Élève introuvable : ${getError.message}` };
+  const { error } = await admin.auth.admin.updateUserById(id, {
+    user_metadata: { ...(existing.user?.user_metadata ?? {}), first_name, last_name },
+  });
+  if (error) return { error: `Enregistrement impossible : ${error.message}` };
+  revalidatePath("/", "layout");
+  return { ok: "Enregistré." };
+}
