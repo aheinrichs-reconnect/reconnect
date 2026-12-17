@@ -2,14 +2,26 @@ import { redirect } from "next/navigation";
 import { isDemoMode } from "./supabase/config";
 import { createSupabaseServer } from "./supabase/server";
 
-export type CurrentUser = { id: string; email: string; demo: boolean };
+export type CurrentUser = { id: string; email: string; firstName: string; lastName: string; demo: boolean };
+
+/** Prénom + nom, ou l'e-mail à défaut. */
+export function displayName(user: CurrentUser): string {
+  return [user.firstName, user.lastName].filter(Boolean).join(" ") || user.email;
+}
 
 export async function getCurrentUser(): Promise<CurrentUser | null> {
-  if (isDemoMode) return { id: "demo", email: "demo@reconnect", demo: true };
+  if (isDemoMode) return { id: "demo", email: "demo@reconnect", firstName: "", lastName: "", demo: true };
   const supabase = await createSupabaseServer();
   const { data } = await supabase.auth.getUser();
   if (!data.user) return null;
-  return { id: data.user.id, email: data.user.email ?? "", demo: false };
+  const meta = data.user.user_metadata ?? {};
+  return {
+    id: data.user.id,
+    email: data.user.email ?? "",
+    firstName: String(meta.first_name ?? "").trim(),
+    lastName: String(meta.last_name ?? "").trim(),
+    demo: false,
+  };
 }
 
 export async function requireUser(): Promise<CurrentUser> {

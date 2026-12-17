@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { CurrentUser } from "@/lib/auth";
-import { isAdmin } from "@/lib/auth";
+import { displayName, isAdmin } from "@/lib/auth";
 
 export default function Header({ user }: { user: CurrentUser | null }) {
   return (
@@ -16,7 +16,7 @@ export default function Header({ user }: { user: CurrentUser | null }) {
           {isAdmin(user) && <Link href="/admin">Élèves</Link>}
           {!user.demo && <Link href="/compte">Mon compte</Link>}
           {!user.demo && user.email && (
-            <span className="user-email" title="Connecté avec cette adresse">{user.email}</span>
+            <span className="user-email" title={user.email}>{displayName(user)}</span>
           )}
           {user.demo ? (
             <span className="demo-badge">Mode démo</span>

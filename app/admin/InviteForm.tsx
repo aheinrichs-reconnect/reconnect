@@ -10,6 +10,12 @@ export default function InviteForm({ courses }: { courses: Course[] }) {
   return (
     <form action={action} className="form invite-form">
       <div className="inline-form">
+        <label htmlFor="first_name" className="sr-only">Prénom</label>
+        <input id="first_name" name="first_name" placeholder="Prénom" />
+        <label htmlFor="last_name" className="sr-only">Nom</label>
+        <input id="last_name" name="last_name" placeholder="Nom" />
+      </div>
+      <div className="inline-form">
         <label htmlFor="email" className="sr-only">E-mail de l&apos;élève</label>
         <input id="email" name="email" type="email" placeholder="email@exemple.ch" required />
         <button className="cta" type="submit" disabled={pending}>{pending ? "Envoi…" : "Inviter"}</button>

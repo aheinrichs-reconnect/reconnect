@@ -110,7 +110,7 @@ export default async function AdminPage() {
           <table className="students">
             <thead>
               <tr>
-                <th>E-mail</th>
+                <th>Élève</th>
                 <th>Invité le</th>
                 <th>Dernière connexion</th>
                 <th>Formations</th>
@@ -120,7 +120,12 @@ export default async function AdminPage() {
             <tbody>
               {students.map((s) => (
                 <tr key={s.id}>
-                  <td>{s.email}</td>
+                  <td>
+                    {[s.user_metadata?.first_name, s.user_metadata?.last_name].filter(Boolean).join(" ") && (
+                      <strong>{[s.user_metadata?.first_name, s.user_metadata?.last_name].filter(Boolean).join(" ")}<br /></strong>
+                    )}
+                    {s.email}
+                  </td>
                   <td>{new Date(s.created_at).toLocaleDateString("fr-CH")}</td>
                   <td>{s.last_sign_in_at ? new Date(s.last_sign_in_at).toLocaleDateString("fr-CH") : "Jamais"}</td>
                   <td>

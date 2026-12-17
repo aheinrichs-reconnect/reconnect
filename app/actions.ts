@@ -94,8 +94,11 @@ export async function inviteStudent(_: FormState, formData: FormData): Promise<F
   if (isDemoMode) return { error: "Mode démo : configurez Supabase pour inviter des élèves." };
 
   const admin = createSupabaseAdmin();
+  const firstName = String(formData.get("first_name") ?? "").trim().slice(0, 80);
+  const lastName = String(formData.get("last_name") ?? "").trim().slice(0, 80);
   const { data, error } = await admin.auth.admin.inviteUserByEmail(email, {
     redirectTo: `${siteUrl()}/auth/lien`,
+    data: { first_name: firstName, last_name: lastName },
   });
   if (error) return { error: `Invitation impossible : ${error.message}` };
   const courses = validCourseSlugs(formData.getAll("courses"));
@@ -202,4 +205,18 @@ export async function sendTestEmail(_: FormState): Promise<FormState> {
   } catch (e) {
     return { error: `Envoi impossible : ${e instanceof Error ? e.message : String(e)}` };
   }
+}
+
+/** Prénom et nom de la personne connectée (métadonnées Supabase). */
+export async function updateProfile(_: FormState, formData: FormData): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!user) return { error: "Veuillez vous reconnecter." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase." };
+  const first_name = String(formData.get("first_name") ?? "").trim().slice(0, 80);
+  const last_name = String(formData.get("last_name") ?? "").trim().slice(0, 80);
+  const supabase = await createSupabaseServer();
+  const { error } = await supabase.auth.updateUser({ data: { first_name, last_name } });
+  if (error) return { error: `Enregistrement impossible : ${error.message}` };
+  revalidatePath("/", "layout");
+  return { ok: "Enregistré." };
 }
