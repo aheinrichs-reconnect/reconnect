@@ -1,0 +1,154 @@
+{
+  "slug": "21-day-discipline-challenge",
+  "title": "21 Day Discipline Challenge",
+  "subtitle": "21 days to build discipline",
+  "description": "One simple action per day, for as little as 10 minutes, to build lasting habits: sleep, hydration, exercise, gratitude, mindfulness, focus and more.",
+  "cover": "/courses/21-day-discipline-challenge/images/challengers.jpg",
+  "chapters": [
+    {
+      "title": "Introduction",
+      "lessons": [
+        {
+          "slug": "welcome",
+          "title": "Welcome to the 21-Day Discipline Challenge!",
+          "type": "text"
+        },
+        {
+          "slug": "what-s-one-thing-you-d-like-to-get-from-the-challenge",
+          "title": "What's one thing you'd like to get from the challenge?",
+          "type": "text"
+        },
+        {
+          "slug": "challenge-rules",
+          "title": "Challenge Rules",
+          "type": "text"
+        },
+        {
+          "slug": "accountability-group",
+          "title": "Accountability group",
+          "type": "text"
+        },
+        {
+          "slug": "get-to-know-our-challengers",
+          "title": "We want to get to know our Challengers!",
+          "type": "text"
+        },
+        {
+          "slug": "introduce-yourself",
+          "title": "Introduce yourself",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Challenge",
+      "lessons": [
+        {
+          "slug": "day-1",
+          "title": "Day 1 - Wake up at the same time every day",
+          "type": "text"
+        },
+        {
+          "slug": "day-2",
+          "title": "Day 2 - Drink a glass of water first thing in the morning",
+          "type": "text"
+        },
+        {
+          "slug": "day-3",
+          "title": "Day 3 - Exercise for at least 30 minutes",
+          "type": "text"
+        },
+        {
+          "slug": "day-4",
+          "title": "Day 4 - Write down three things you're grateful for",
+          "type": "text"
+        },
+        {
+          "slug": "day-5",
+          "title": "Day 5 - Practice mindfulness for 10 minutes",
+          "type": "text"
+        },
+        {
+          "slug": "day-6",
+          "title": "Day 6 - Plan and prepare your meals for the day",
+          "type": "text"
+        },
+        {
+          "slug": "day-7",
+          "title": "Day 7 - Declutter and organize one area of your home",
+          "type": "text"
+        },
+        {
+          "slug": "day-8",
+          "title": "Day 8 - Complete a task that you've been procrastinating on",
+          "type": "text"
+        },
+        {
+          "slug": "day-9",
+          "title": "Day 9 - Cut out one unhealthy habit (e.g. smoking, excessive screen time)",
+          "type": "text"
+        },
+        {
+          "slug": "day-10",
+          "title": "Day 10 - Make your bed as soon as you get up",
+          "type": "text"
+        },
+        {
+          "slug": "day-11",
+          "title": "Day 11 - Meditate for 10 minutes",
+          "type": "text"
+        },
+        {
+          "slug": "day-12",
+          "title": "Day 12 - Spend quality time with loved ones",
+          "type": "text"
+        },
+        {
+          "slug": "day-13",
+          "title": "Day 13 - Set goals for the week and make a plan to achieve them",
+          "type": "text"
+        },
+        {
+          "slug": "day-14",
+          "title": "Day 14 - Read for 30 minutes",
+          "type": "text"
+        },
+        {
+          "slug": "day-15",
+          "title": "Day 15 - Practice deep breathing for 5 minutes",
+          "type": "text"
+        },
+        {
+          "slug": "day-16",
+          "title": "Day 16 - Take a break from social media",
+          "type": "text"
+        },
+        {
+          "slug": "day-17",
+          "title": "Day 17 - Volunteer or help someone in need",
+          "type": "text"
+        },
+        {
+          "slug": "day-18",
+          "title": "Day 18 - Practice a new skill or hobby",
+          "type": "text"
+        },
+        {
+          "slug": "day-19",
+          "title": "Day 19 - Go to bed at the same time every night",
+          "type": "text"
+        },
+        {
+          "slug": "day-20",
+          "title": "Day 20 - Reflect on your progress and celebrate your achievements",
+          "type": "text"
+        },
+        {
+          "slug": "day-21",
+          "title": "Day 21 - Review your 21-day discipline challenge and set new goals",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
