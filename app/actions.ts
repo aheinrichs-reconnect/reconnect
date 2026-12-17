@@ -158,3 +158,19 @@ export async function setCourseStatus(_: FormState, formData: FormData): Promise
   revalidatePath("/", "layout");
   return { ok: "Enregistré." };
 }
+
+/** Un élève demande des informations sur une formation en preview. */
+export async function requestCourseInfo(_: FormState, formData: FormData): Promise<FormState> {
+  const user = await getCurrentUser();
+  if (!user) return { error: "Veuillez vous reconnecter." };
+  const slug = String(formData.get("slug") ?? "");
+  if (!validCourseSlugs([slug]).length) return { error: "Formation introuvable." };
+  const message = String(formData.get("message") ?? "").trim().slice(0, 2000);
+  if (isDemoMode) return { ok: "Mode démo : demande non enregistrée." };
+  const { error } = await createSupabaseAdmin()
+    .from("course_interest")
+    .insert({ user_id: user.id, email: user.email, course_slug: slug, message });
+  if (error) return { error: `Envoi impossible (Supabase) : ${error.message}` };
+  revalidatePath("/admin");
+  return { ok: "Merci ! Votre demande a bien été envoyée. Alexandre vous recontactera." };
+}

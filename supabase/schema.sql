@@ -49,3 +49,16 @@ create policy "Lire les statuts" on public.course_status
 grant select, insert, update, delete on public.course_status to service_role;
 grant select on public.course_status to authenticated;
 notify pgrst, 'reload schema';
+
+-- Demandes d'information des élèves sur les formations en preview
+create table if not exists public.course_interest (
+  id bigint generated always as identity primary key,
+  user_id uuid references auth.users (id) on delete set null,
+  email text not null,
+  course_slug text not null,
+  message text not null default '',
+  created_at timestamptz not null default now()
+);
+alter table public.course_interest enable row level security;
+grant select, insert, update, delete on public.course_interest to service_role;
+notify pgrst, 'reload schema';

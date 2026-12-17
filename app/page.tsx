@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Header from "@/components/Header";
+import InterestButton from "@/components/InterestButton";
 import ProgressBar from "@/components/ProgressBar";
 import { COURSE_STATUSES, getAllowedCourseSlugs, getCourseStatuses } from "@/lib/access";
 import { isAdmin, requireUser } from "@/lib/auth";
@@ -76,7 +77,7 @@ export default async function Home() {
                 </div>
                   </>
                 ) : (
-                  <p className="muted">Bientôt disponible</p>
+                  <InterestButton slug={course.slug} title={course.title} />
                 )}
               </div>
             </article>

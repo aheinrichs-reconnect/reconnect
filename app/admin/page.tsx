@@ -22,6 +22,15 @@ export default async function AdminPage() {
   const courses = getCourses().map((c) => ({ slug: c.slug, title: c.title }));
   const access = new Map<string, Set<string>>();
   const statuses = await getCourseStatuses();
+  const requests = isDemoMode
+    ? []
+    : ((
+        await createSupabaseAdmin()
+          .from("course_interest")
+          .select("id, email, course_slug, message, created_at")
+          .order("created_at", { ascending: false })
+          .limit(50)
+      ).data ?? []);
   let accessError = "";
   if (!isDemoMode) {
     const { data, error } = await createSupabaseAdmin().from("course_access").select("user_id, course_slug");
@@ -60,6 +69,31 @@ export default async function AdminPage() {
             ))}
           </tbody>
         </table>
+        <h2 className="admin-section">Demandes d&apos;information</h2>
+        {requests.length === 0 ? (
+          <p className="muted">Aucune demande pour l&apos;instant.</p>
+        ) : (
+          <table className="students">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Élève</th>
+                <th>Formation</th>
+                <th>Message</th>
+              </tr>
+            </thead>
+            <tbody>
+              {requests.map((r) => (
+                <tr key={r.id}>
+                  <td>{new Date(r.created_at).toLocaleDateString("fr-CH")}</td>
+                  <td><a href={`mailto:${r.email}`}>{r.email}</a></td>
+                  <td>{courses.find((c) => c.slug === r.course_slug)?.title ?? r.course_slug}</td>
+                  <td className="request-message">{r.message || "—"}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
         <h2 className="admin-section">Inviter un élève</h2>
         <p className="muted">
           Invitez un élève par e-mail : il reçoit un lien pour se connecter et n&apos;accède qu&apos;aux formations cochées.

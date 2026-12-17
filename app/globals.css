@@ -279,3 +279,13 @@ p.status-badge { margin: 16px 0 0; padding: 6px 12px; font-size: 11px; }
   color: #fff; background: var(--teal);
 }
 .cover-badge.draft { background: var(--terracotta); }
+
+/* Demande d'information (formations en preview) */
+.interest-dialog { border: 0; padding: 40px; max-width: 560px; width: calc(100% - 32px); background: var(--creme, #f7f3ee); color: var(--noir); }
+.interest-dialog::backdrop { background: rgba(28, 17, 8, 0.6); }
+.interest-dialog h2 { font-size: 32px; margin: 0 0 8px; }
+.form textarea { font: inherit; font-weight: 400; padding: 14px 16px; border: 1px solid var(--border); background: #fff; color: var(--noir); resize: vertical; }
+.form textarea:focus { outline: 2px solid var(--or); outline-offset: 1px; }
+.interest-dialog .card-actions { margin-top: 8px; }
+.interest-dialog .card-actions .cta { margin-top: 0; }
+.request-message { white-space: pre-wrap; }
