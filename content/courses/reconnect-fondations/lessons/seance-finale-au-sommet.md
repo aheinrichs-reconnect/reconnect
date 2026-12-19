@@ -1,6 +1,6 @@
-Un nouveau panorama s'ouvre à vous. Il est temps d'envisager la suite de votre parcours.
+Vous avez terminé les 8 séances. Il est temps d'envisager la suite de votre parcours.
 
-#### Le chemin parcouru
+#### Ce que vous avez accompli
 
 Vous avez déjà franchi une étape essentielle.
 
@@ -9,10 +9,10 @@ Vous avez déjà franchi une étape essentielle.
 3. **Activer le Sage.** Vous avez expérimenté les 5 super-pouvoirs : Empathie, Exploration, Innovation, Navigation et Activation.
 4. **Créer du mouvement.** Vous passez plus facilement à l'action avec clarté et confiance.
 
-#### Le nouveau panorama
+#### Ce qui s'ouvre à vous
 
 :::split
-Depuis ce sommet, vous pouvez maintenant voir plus loin :
+Avec ces nouveaux réflexes, vous avez maintenant :
 
 - plus de choix ;
 - plus d'impact ;
@@ -42,12 +42,12 @@ Explorez ce qui veut maintenant plus d'attention dans votre vie.
 
 #### Pistes pour la suite
 
-Plusieurs chemins sont possibles.
+Plusieurs suites sont possibles.
 
 - **Approfondir la pratique** : intégrer plus profondément les outils RECONNECT dans votre quotidien et renforcer vos nouveaux réflexes.
 - **Explorer un nouveau chapitre** : clarifier et préparer une transition (professionnelle, personnelle, retraite, retour après une absence…).
 - **Travailler en collectif** : partager et mettre en pratique avec une équipe ou un groupe de pairs.
-- **Vivre une expérience** : rando-coaching, journée au vert ou retraite immersive (Villars, Bintan…) pour prendre de la hauteur et accélérer votre chemin.
+- **Vivre une expérience** : rando-coaching, journée au vert ou retraite immersive (Villars, Bintan…) pour prendre de la hauteur et accélérer votre progression.
 
 #### RECONNECT Mastery : le prochain niveau
 
@@ -61,7 +61,7 @@ Pour aller plus loin :
 - un accompagnement sur mesure pour vos défis actuels ;
 - un soutien continu pour maintenir votre élan sur le long terme.
 
-> Le sommet n'est pas une fin, mais le début d'un nouveau chemin.
+> La fin de ce parcours n'est pas une fin, mais le début d'une nouvelle étape.
 
 #### Mes prochains pas
 

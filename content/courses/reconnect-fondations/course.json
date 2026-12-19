@@ -15,7 +15,7 @@
     {
       "title": "Séance 1 - Point de départ",
       "lessons": [
-        { "slug": "seance-1-le-programme", "title": "Le chemin RECONNECT Fondations", "type": "text" },
+        { "slug": "seance-1-le-programme", "title": "Le programme RECONNECT Fondations", "type": "text" },
         { "slug": "seance-1-fiche-pratique", "title": "Fiche pratique - Observer mon brouillard", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-1-fiche-pratique.pdf" }
       ]
     },
@@ -69,10 +69,10 @@
       ]
     },
     {
-      "title": "Séance finale - Au sommet",
+      "title": "Séance finale",
       "lessons": [
-        { "slug": "seance-finale-au-sommet", "title": "Nous avons atteint le col", "type": "text" },
-        { "slug": "fiche-finale-au-sommet", "title": "Fiche finale - Au sommet", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf" }
+        { "slug": "seance-finale-au-sommet", "title": "Le parcours accompli", "type": "text" },
+        { "slug": "fiche-finale-au-sommet", "title": "Fiche finale", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf" }
       ]
     },
     {

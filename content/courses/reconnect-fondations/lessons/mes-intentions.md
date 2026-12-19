@@ -1,4 +1,4 @@
-Avant de vous mettre en route, prenez quelques minutes pour poser vos intentions. Une intention n'est pas un objectif à atteindre à tout prix : c'est une direction, une boussole qui vous rappelle pourquoi vous avez choisi ce chemin.
+Avant de commencer, prenez quelques minutes pour poser vos intentions. Une intention n'est pas un objectif à atteindre à tout prix : c'est une direction, une boussole qui vous rappelle pourquoi vous avez choisi ce parcours.
 
 #### Pourquoi poser une intention ?
 
