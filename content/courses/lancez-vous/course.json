@@ -27,7 +27,11 @@
           "slug": "fiche-de-travail-1-pourquoi",
           "title": "Fiche de travail #1 - Pourquoi",
           "type": "pdf",
-          "pdf": "/courses/lancez-vous/pdfs/fiche-1.pdf"
+          "pdf": "/courses/lancez-vous/pdfs/fiche-1.pdf",
+          "preview": [
+            "/courses/lancez-vous/pdfs/fiche-1/page-1.jpg",
+            "/courses/lancez-vous/pdfs/fiche-1/page-2.jpg"
+          ]
         }
       ]
     },
@@ -43,7 +47,11 @@
           "slug": "fiche-de-travail-2-qui",
           "title": "Fiche de travail #2 - Qui",
           "type": "pdf",
-          "pdf": "/courses/lancez-vous/pdfs/fiche-2.pdf"
+          "pdf": "/courses/lancez-vous/pdfs/fiche-2.pdf",
+          "preview": [
+            "/courses/lancez-vous/pdfs/fiche-2/page-1.jpg",
+            "/courses/lancez-vous/pdfs/fiche-2/page-2.jpg"
+          ]
         }
       ]
     },
@@ -59,7 +67,12 @@
           "slug": "fiche-de-travail-3",
           "title": "Fiche de travail #3",
           "type": "pdf",
-          "pdf": "/courses/lancez-vous/pdfs/fiche-3.pdf"
+          "pdf": "/courses/lancez-vous/pdfs/fiche-3.pdf",
+          "preview": [
+            "/courses/lancez-vous/pdfs/fiche-3/page-1.jpg",
+            "/courses/lancez-vous/pdfs/fiche-3/page-2.jpg",
+            "/courses/lancez-vous/pdfs/fiche-3/page-3.jpg"
+          ]
         }
       ]
     },
@@ -75,7 +88,13 @@
           "slug": "fiche-de-travail-4-ou",
           "title": "Fiche de travail #4 - Où",
           "type": "pdf",
-          "pdf": "/courses/lancez-vous/pdfs/fiche-4.pdf"
+          "pdf": "/courses/lancez-vous/pdfs/fiche-4.pdf",
+          "preview": [
+            "/courses/lancez-vous/pdfs/fiche-4/page-1.jpg",
+            "/courses/lancez-vous/pdfs/fiche-4/page-2.jpg",
+            "/courses/lancez-vous/pdfs/fiche-4/page-3.jpg",
+            "/courses/lancez-vous/pdfs/fiche-4/page-4.jpg"
+          ]
         }
       ]
     },
@@ -91,7 +110,10 @@
           "slug": "fiche-de-travail-5-quand",
           "title": "Fiche de travail #5 - Quand",
           "type": "pdf",
-          "pdf": "/courses/lancez-vous/pdfs/fiche-5.pdf"
+          "pdf": "/courses/lancez-vous/pdfs/fiche-5.pdf",
+          "preview": [
+            "/courses/lancez-vous/pdfs/fiche-5/page-1.jpg"
+          ]
         }
       ]
     },

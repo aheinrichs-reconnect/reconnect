@@ -3,7 +3,7 @@ import path from "node:path";
 
 export type Lesson =
   | { slug: string; title: string; type: "text" }
-  | { slug: string; title: string; type: "pdf"; pdf: string };
+  | { slug: string; title: string; type: "pdf"; pdf: string; preview?: string[] };
 
 export type Chapter = { title: string; lessons: Lesson[] };
 

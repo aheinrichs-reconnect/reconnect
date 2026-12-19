@@ -72,7 +72,15 @@
           "slug": "jour-1-questionnaire-personnel-a-telecharger",
           "title": "Jour 1 - Questionnaire personnel à télécharger",
           "type": "pdf",
-          "pdf": "/courses/challenge-automne/pdfs/questionnaire-personnel.pdf"
+          "pdf": "/courses/challenge-automne/pdfs/questionnaire-personnel.pdf",
+          "preview": [
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-1.jpg",
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-2.jpg",
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-3.jpg",
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-4.jpg",
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-5.jpg",
+            "/courses/challenge-automne/pdfs/questionnaire-personnel/page-6.jpg"
+          ]
         },
         {
           "slug": "jour-2-presentation-de-positive-intelligence",
@@ -133,7 +141,10 @@
           "slug": "jour-5-tableau-detox",
           "title": "Jour 5 - Tableau détox",
           "type": "pdf",
-          "pdf": "/courses/challenge-automne/pdfs/tableau-detox.pdf"
+          "pdf": "/courses/challenge-automne/pdfs/tableau-detox.pdf",
+          "preview": [
+            "/courses/challenge-automne/pdfs/tableau-detox/page-1.jpg"
+          ]
         },
         {
           "slug": "jour-5-vingt-astuces-pour-reussir-ce-mois-de-detox",
@@ -259,7 +270,13 @@
           "slug": "jour-4-bonus-ingredients-naturels",
           "title": "🎁 Jour 4 - Bonus : Ingrédients naturels",
           "type": "pdf",
-          "pdf": "/courses/challenge-automne/pdfs/ingredients-naturels.pdf"
+          "pdf": "/courses/challenge-automne/pdfs/ingredients-naturels.pdf",
+          "preview": [
+            "/courses/challenge-automne/pdfs/ingredients-naturels/page-1.jpg",
+            "/courses/challenge-automne/pdfs/ingredients-naturels/page-2.jpg",
+            "/courses/challenge-automne/pdfs/ingredients-naturels/page-3.jpg",
+            "/courses/challenge-automne/pdfs/ingredients-naturels/page-4.jpg"
+          ]
         },
         {
           "slug": "jour-5-le-systeme-immunitaire-au-travers-de-vos-intestins",

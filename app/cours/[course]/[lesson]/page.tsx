@@ -52,8 +52,24 @@ export default async function LessonPage({ params }: { params: Params }) {
                   Téléchargez la fiche, remplissez-la, et gardez-la à portée de main pour la suite du
                   programme.
                 </p>
-                <a className="cta" href={lesson.pdf} download>Télécharger la fiche</a>
-                <iframe src={lesson.pdf} title={lesson.title} className="pdf-frame" />
+                <div className="pdf-actions">
+                  <a className="cta" href={lesson.pdf} download>Télécharger la fiche</a>
+                  <a className="secondary-link" href={lesson.pdf} target="_blank" rel="noopener">
+                    Ouvrir dans un nouvel onglet
+                  </a>
+                </div>
+                {lesson.preview?.length ? (
+                  <div className="pdf-preview">
+                    {lesson.preview.map((src, i) => (
+                      <a key={src} href={lesson.pdf} target="_blank" rel="noopener">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img src={src} alt={`${lesson.title}, page ${i + 1}`} loading={i === 0 ? "eager" : "lazy"} />
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <iframe src={lesson.pdf} title={lesson.title} className="pdf-frame" />
+                )}
               </div>
             ) : (
               <div
