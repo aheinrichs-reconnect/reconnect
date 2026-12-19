@@ -1,0 +1,86 @@
+{
+  "slug": "reconnect-fondations",
+  "title": "RECONNECT Fondations",
+  "subtitle": "8 séances pour sortir du brouillard et avancer avec le Sage",
+  "description": "Retrouver le calme, reconnaître votre Juge et ses Saboteurs, activer les 5 pouvoirs du Sage et passer à l'action avec clarté.",
+  "cover": "/courses/reconnect-fondations/images/cover.jpg",
+  "chapters": [
+    {
+      "title": "Bienvenue",
+      "lessons": [
+        { "slug": "bienvenue", "title": "Bienvenue dans RECONNECT Fondations", "type": "text" },
+        { "slug": "mes-intentions", "title": "Mes intentions pour ce parcours", "type": "text" }
+      ]
+    },
+    {
+      "title": "Séance 1 - Point de départ",
+      "lessons": [
+        { "slug": "seance-1-le-programme", "title": "Le chemin RECONNECT Fondations", "type": "text" },
+        { "slug": "seance-1-fiche-pratique", "title": "Fiche pratique - Observer mon brouillard", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-1-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 2 - Contrôle de soi",
+      "lessons": [
+        { "slug": "seance-2-retrouver-le-calme", "title": "Retrouver le calme", "type": "text" },
+        { "slug": "seance-2-fiche-pratique", "title": "Fiche pratique - Retrouver le calme", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-2-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 3 - À la rencontre de mon Juge",
+      "lessons": [
+        { "slug": "seance-3-mon-juge", "title": "À la rencontre de mon Juge", "type": "text" },
+        { "slug": "seance-3-fiche-pratique", "title": "Fiche pratique - À la rencontre de mon Juge", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-3-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 4 - Les Saboteurs",
+      "lessons": [
+        { "slug": "seance-4-les-saboteurs", "title": "Les complices du Juge : les Saboteurs", "type": "text" },
+        { "slug": "seance-4-fiche-pratique", "title": "Fiche pratique - Les Saboteurs", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-4-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 5 - La perspective du Sage",
+      "lessons": [
+        { "slug": "seance-5-perspective-du-sage", "title": "La perspective du Sage et ses super-pouvoirs", "type": "text" },
+        { "slug": "seance-5-fiche-pratique", "title": "Fiche pratique - La perspective du Sage", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-5-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 6 - Explorer et innover",
+      "lessons": [
+        { "slug": "seance-6-explorer-et-innover", "title": "Explorer de nouvelles perspectives et innover des solutions", "type": "text" },
+        { "slug": "seance-6-fiche-pratique", "title": "Fiche pratique - Explorer et innover", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-6-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 7 - Passer à l'action",
+      "lessons": [
+        { "slug": "seance-7-passer-a-l-action", "title": "Passer à l'action avec le Sage", "type": "text" },
+        { "slug": "seance-7-fiche-pratique", "title": "Fiche pratique - Passer à l'action", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-7-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance 8 - Naviguer avec le Sage",
+      "lessons": [
+        { "slug": "seance-8-naviguer-avec-le-sage", "title": "Naviguer avec le Sage au quotidien", "type": "text" },
+        { "slug": "seance-8-fiche-pratique", "title": "Fiche pratique - Ma boussole", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/seance-8-fiche-pratique.pdf" }
+      ]
+    },
+    {
+      "title": "Séance finale - Au sommet",
+      "lessons": [
+        { "slug": "seance-finale-au-sommet", "title": "Nous avons atteint le col", "type": "text" },
+        { "slug": "fiche-finale-au-sommet", "title": "Fiche finale - Au sommet", "type": "pdf", "pdf": "/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf" }
+      ]
+    },
+    {
+      "title": "Conclusion",
+      "lessons": [
+        { "slug": "avec-quoi-je-repars", "title": "Avec quoi je repars", "type": "text" },
+        { "slug": "felicitations", "title": "Conclusion et félicitations", "type": "text" }
+      ]
+    }
+  ]
+}
