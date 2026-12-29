@@ -59,6 +59,11 @@ export default async function CoursePage({
             <Link className="cta" href={`/cours/${course.slug}/${next.slug}`}>
               {done.size === 0 ? "Commencer la formation" : "Reprendre"}
             </Link>
+            {course.journal && (
+              <p className="journal-link">
+                <Link href={`/cours/${course.slug}/journal`}>Ouvrir le journal de 30 jours</Link>
+              </p>
+            )}
           </div>
         </main>
       </div>

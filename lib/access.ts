@@ -11,9 +11,11 @@ export const COURSE_STATUSES: { value: CourseStatus; label: string }[] = [
   { value: "draft", label: "Draft" },
 ];
 
-/** Statut de chaque formation (table course_status). Sans ligne : publiée. */
+/** Statut de chaque formation (table course_status). Sans ligne : defaultStatus, sinon publiée. */
 export async function getCourseStatuses(): Promise<Map<string, CourseStatus>> {
-  const map = new Map<string, CourseStatus>(getCourses().map((c) => [c.slug, "published"]));
+  const map = new Map<string, CourseStatus>(
+    getCourses().map((c) => [c.slug, c.defaultStatus ?? "published"]),
+  );
   if (isDemoMode) return map;
   const supabase = await createSupabaseServer();
   const { data } = await supabase.from("course_status").select("course_slug, status");

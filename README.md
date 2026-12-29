@@ -28,6 +28,15 @@ public/courses/lancez-vous/
 
 Dans `course.json`, une leçon est soit `{"type": "text", "slug": "..."}` (le texte est dans `lessons/<slug>.md`), soit `{"type": "pdf", "pdf": "/courses/.../fiche.pdf"}`.
 
+Champs facultatifs de `course.json` :
+
+- `defaultStatus: "draft"` : statut tant que l'admin n'en a pas choisi un dans `/admin` (sinon la formation est publiée d'office).
+- `review` sur une leçon : note de validation visible par l'admin seul. Avec `blocking: true`, le contenu reste masqué aux élèves ; retirer `review` une fois la leçon validée.
+- `files` : documents du dossier `fichiers/`, servis sur `/cours/<formation>/fichiers/<nom>` aux seuls élèves qui ont accès à la formation (les fichiers de `public/` sont ouverts à tout élève connecté). `blocking: true` les réserve à l'admin.
+- `journal: true` : journal de 30 jours décrit dans `journal.json`, enregistré dans le navigateur de l'élève.
+
+Fiches produits : `produits.json` les centralise, et une ligne `:::produit <id>` les affiche dans une leçon. Pour Cleanse & Restore, les PDF se régénèrent avec `scripts/cleanse-restore-pdfs.mjs`.
+
 Deux blocs de mise en page en plus du Markdown :
 
 ```

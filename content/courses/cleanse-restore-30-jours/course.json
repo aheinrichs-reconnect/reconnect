@@ -1,0 +1,299 @@
+{
+  "slug": "cleanse-restore-30-jours",
+  "title": "Cleanse & Restore - 30 jours",
+  "subtitle": "Comprendre la routine doTERRA et avancer à votre rythme",
+  "description": "Un parcours complémentaire et facultatif : des informations claires sur les produits, leurs limites et les précautions, avec un journal de 30 jours pour observer vos habitudes. Les produits ne sont jamais obligatoires.",
+  "cover": "/courses/cleanse-restore-30-jours/images/cover.svg",
+  "defaultStatus": "draft",
+  "journal": true,
+  "files": [
+    {
+      "name": "aide-memoire-securite.pdf",
+      "blocking": false
+    },
+    {
+      "name": "comparatif-variantes.pdf",
+      "blocking": true
+    },
+    {
+      "name": "journal-30-jours.pdf",
+      "blocking": false
+    },
+    {
+      "name": "bilan-depart-et-fin.pdf",
+      "blocking": false
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Module 1 - Bienvenue et sécurité",
+      "lessons": [
+        {
+          "slug": "bienvenue",
+          "title": "Bienvenue dans Cleanse & Restore",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Vidéo d'accueil d'Alexandre à tourner (script prêt dans le dossier de validation). Confirmer la phrase sur l'intérêt commercial."
+          }
+        },
+        {
+          "slug": "comment-fonctionne-le-parcours",
+          "title": "Comment fonctionne ce parcours",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Durée d'accès « permanente » à confirmer par Alexandre."
+          }
+        },
+        {
+          "slug": "que-signifie-cleanse-restore",
+          "title": "Ce que signifie « Cleanse & Restore »",
+          "type": "text"
+        },
+        {
+          "slug": "avant-de-commencer",
+          "title": "Avant de commencer : votre sécurité",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "À faire relire par un professionnel de santé avant publication. Confirmer l'adresse de contact."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Module 2 - Bien-être fondamental et produits",
+      "lessons": [
+        {
+          "slug": "choisir-sa-variante",
+          "title": "Choisir sa variante, ou aucune",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Confirmer les variantes réellement vendues en Suisse (VMG+, LLV, LLV végane) et la composition exacte des kits."
+          }
+        },
+        {
+          "slug": "vmg-et-llv",
+          "title": "VMG+, ou Microplex VMz et Alpha CRS+",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquettes suisses à vérifier. Le catalogue annonce VMG+ sans gluten alors que la fiche EU signale l'herbe d'orge comme allergène."
+          }
+        },
+        {
+          "slug": "eo-mega",
+          "title": "EO Mega+ : les oméga-3",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquette suisse à vérifier. Deux produits portent le nom EO Mega+ (sachets liquides et gélules souples) : confirmer celui du kit."
+          }
+        },
+        {
+          "slug": "pb-restore",
+          "title": "PB Restore : comprendre les « biotiques »",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquette suisse à vérifier. Moment de prise différent entre la brochure (au cours du repas) et la fiche EU (avant un repas)."
+          }
+        },
+        {
+          "slug": "terrazyme",
+          "title": "TerraZyme : les enzymes digestives",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquette suisse à vérifier, en particulier les allergènes (soja, lait, blé dans la fiche EU)."
+          }
+        },
+        {
+          "slug": "revitazen-plus",
+          "title": "RevitaZen+ : identifier le bon produit",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Aucune fiche officielle suisse ou européenne trouvée. Composition reprise d'un revendeur suisse : obtenir l'étiquette auprès de doTERRA."
+          }
+        },
+        {
+          "slug": "huiles-essentielles-facultatives",
+          "title": "Les huiles essentielles facultatives",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Usage aromatique à valider avec la fiche suisse de chaque huile. L'usage interne décrit par la brochure n'est volontairement pas repris."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Module 3 - Préparation et organisation",
+      "lessons": [
+        {
+          "slug": "preparer-ses-30-jours",
+          "title": "Préparer ses 30 jours",
+          "type": "text"
+        },
+        {
+          "slug": "le-bon-etat-d-esprit",
+          "title": "Le bon état d'esprit",
+          "type": "text"
+        },
+        {
+          "slug": "mon-point-de-depart",
+          "title": "Mon point de départ",
+          "type": "text"
+        },
+        {
+          "slug": "utiliser-les-ressources",
+          "title": "Comment utiliser les ressources",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Emplacement du futur guide de prise. À remplacer uniquement après clarification de doTERRA et relecture par un professionnel qualifié."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Module 4 - ACTIVER (jours 1 à 10)",
+      "lessons": [
+        {
+          "slug": "entrer-dans-la-phase-1",
+          "title": "Entrer dans la phase 1",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Vidéo courte de phase à tourner (script prêt)."
+          }
+        },
+        {
+          "slug": "une-routine-facile-a-tenir",
+          "title": "Rendre une routine facile à tenir",
+          "type": "text"
+        },
+        {
+          "slug": "bilan-j10",
+          "title": "Bilan du jour 10",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 5 - RÉINITIALISER (jours 11 à 20)",
+      "lessons": [
+        {
+          "slug": "entrer-dans-la-phase-2",
+          "title": "Entrer dans la phase 2",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Vidéo courte de phase à tourner (script prêt)."
+          }
+        },
+        {
+          "slug": "gx-assist",
+          "title": "Découvrir GX Assist",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquette suisse à vérifier. Fréquence de prise : trois consignes différentes dans les documents du fabricant."
+          }
+        },
+        {
+          "slug": "gx-assist-et-pb-restore",
+          "title": "GX Assist et PB Restore : un point à clarifier",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Contradiction du fabricant sur l'enchaînement des deux produits. Réponse écrite de doTERRA Europe/Suisse et relecture professionnelle requises."
+          }
+        },
+        {
+          "slug": "bilan-j20",
+          "title": "Bilan du jour 20",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 6 - RENOUVELER (jours 21 à 30)",
+      "lessons": [
+        {
+          "slug": "entrer-dans-la-phase-3",
+          "title": "Entrer dans la phase 3",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Vidéo courte de phase à tourner (script prêt)."
+          }
+        },
+        {
+          "slug": "ddr-prime",
+          "title": "Découvrir les gélules DDR Prime",
+          "type": "text",
+          "review": {
+            "blocking": true,
+            "note": "Étiquette suisse à vérifier. La quantité quotidienne diffère entre la brochure 2026 et la fiche EU d'octobre 2025."
+          }
+        },
+        {
+          "slug": "ancrer-mes-routines",
+          "title": "Ancrer mes routines",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 7 - Intégration",
+      "lessons": [
+        {
+          "slug": "bilan-j30",
+          "title": "Mon bilan des 30 jours",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Vidéo de clôture à tourner (script prêt)."
+          }
+        },
+        {
+          "slug": "ce-que-je-veux-conserver",
+          "title": "Ce que je veux conserver",
+          "type": "text"
+        },
+        {
+          "slug": "et-ensuite",
+          "title": "Et ensuite ?",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Module 8 - Bibliothèque et FAQ",
+      "lessons": [
+        {
+          "slug": "bibliotheque",
+          "title": "Bibliothèque : fiches et documents",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Ne pas ajouter la brochure doTERRA en téléchargement tant que ses consignes se contredisent."
+          }
+        },
+        {
+          "slug": "faq-et-contact",
+          "title": "FAQ et contact",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Confirmer l'adresse de contact, la durée d'accès et la création de nouveaux cycles."
+          }
+        }
+      ]
+    }
+  ]
+}

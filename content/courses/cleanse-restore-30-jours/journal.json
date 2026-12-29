@@ -1,0 +1,164 @@
+{
+  "phases": [
+    {
+      "title": "Activer",
+      "from": 1,
+      "to": 10,
+      "text": "Comprendre et installer une routine"
+    },
+    {
+      "title": "Réinitialiser",
+      "from": 11,
+      "to": 20,
+      "text": "Observer et ajuster ses habitudes"
+    },
+    {
+      "title": "Renouveler",
+      "from": 21,
+      "to": 30,
+      "text": "Consolider et préparer la suite"
+    }
+  ],
+  "variants": [
+    "Avec VMG+",
+    "Avec LLV"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "action": "Définir mon intention",
+      "lesson": "mon-point-de-depart",
+      "lessonTitle": "Mon point de départ"
+    },
+    {
+      "day": 2,
+      "action": "Vérifier les ressources et les étiquettes",
+      "lesson": "bibliotheque",
+      "lessonTitle": "Bibliothèque"
+    },
+    {
+      "day": 3,
+      "action": "Observer mon énergie perçue"
+    },
+    {
+      "day": 4,
+      "action": "Préparer un rappel non intrusif"
+    },
+    {
+      "day": 5,
+      "action": "Identifier un moment de calme"
+    },
+    {
+      "day": 6,
+      "action": "Reconnaître un automatisme"
+    },
+    {
+      "day": 7,
+      "action": "Prendre du recul sans jugement"
+    },
+    {
+      "day": 8,
+      "action": "Simplifier mon organisation"
+    },
+    {
+      "day": 9,
+      "action": "Poser une question si nécessaire"
+    },
+    {
+      "day": 10,
+      "action": "Faire le bilan de la phase 1",
+      "lesson": "bilan-j10",
+      "lessonTitle": "Bilan du jour 10"
+    },
+    {
+      "day": 11,
+      "action": "Relire les informations de sécurité",
+      "lesson": "avant-de-commencer",
+      "lessonTitle": "Avant de commencer"
+    },
+    {
+      "day": 12,
+      "action": "Identifier ce qui est facile ou difficile"
+    },
+    {
+      "day": 13,
+      "action": "Choisir une action réaliste"
+    },
+    {
+      "day": 14,
+      "action": "Observer une routine de sommeil"
+    },
+    {
+      "day": 15,
+      "action": "Faire un point à mi-parcours"
+    },
+    {
+      "day": 16,
+      "action": "Choisir un moment de récupération"
+    },
+    {
+      "day": 17,
+      "action": "Identifier une source de pression"
+    },
+    {
+      "day": 18,
+      "action": "Noter ce qui aide ma routine"
+    },
+    {
+      "day": 19,
+      "action": "Relire mes questions en attente"
+    },
+    {
+      "day": 20,
+      "action": "Faire le bilan de la phase 2",
+      "lesson": "bilan-j20",
+      "lessonTitle": "Bilan du jour 20"
+    },
+    {
+      "day": 21,
+      "action": "Définir une intention pour la dernière phase",
+      "lesson": "entrer-dans-la-phase-3",
+      "lessonTitle": "Entrer dans la phase 3"
+    },
+    {
+      "day": 22,
+      "action": "Choisir une habitude facile à maintenir"
+    },
+    {
+      "day": 23,
+      "action": "Observer mon confort quotidien"
+    },
+    {
+      "day": 24,
+      "action": "Prendre un moment pour moi"
+    },
+    {
+      "day": 25,
+      "action": "Identifier une ressource utile"
+    },
+    {
+      "day": 26,
+      "action": "Préparer mon plan de continuité",
+      "lesson": "ce-que-je-veux-conserver",
+      "lessonTitle": "Ce que je veux conserver"
+    },
+    {
+      "day": 27,
+      "action": "Renoncer à l'obligation de perfection"
+    },
+    {
+      "day": 28,
+      "action": "Faire un bilan sans me comparer"
+    },
+    {
+      "day": 29,
+      "action": "Choisir ce que je veux poursuivre"
+    },
+    {
+      "day": 30,
+      "action": "Célébrer ce que j'ai appris",
+      "lesson": "bilan-j30",
+      "lessonTitle": "Mon bilan des 30 jours"
+    }
+  ]
+}

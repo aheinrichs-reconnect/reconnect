@@ -307,3 +307,75 @@ summary.chapter-head::-webkit-details-marker { display: none; }
 .chapter-toggle { display: inline-block; width: 10px; color: var(--accent, var(--brun)); font-size: 18px; line-height: 1; transition: transform 0.15s; }
 details.chapter[open] > summary .chapter-toggle { transform: rotate(90deg); }
 summary.chapter-head:hover .chapter-name { color: var(--brun); }
+
+/* Fiches produits et encarts */
+.product-card, .safety-card, .pending-card, .variant-card { background: #fff; border: 1px solid var(--border); padding: 24px 28px; margin: 24px 0; }
+.product-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
+.prose .product-head h4, .prose .variant-card h4 { margin: 0; }
+.product-status { padding: 2px 10px; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; border: 1px solid currentColor; }
+.product-status.a-valider { color: #9c4f2d; }
+.product-status.verifie { color: #48665b; }
+.product-card dl { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; margin: 16px 0; font-size: 15px; }
+.product-card dt { font-weight: 600; color: var(--brun); }
+.product-card dd { margin: 0; min-width: 0; }
+.product-card dd ul { margin: 0; padding-left: 18px; }
+.product-card details { font-size: 14px; border-top: 1px solid var(--border); padding-top: 12px; }
+.product-card summary { cursor: pointer; font-weight: 600; }
+.product-card details ul { margin: 12px 0; }
+.safety-card { border-left: 4px solid var(--terracotta); }
+.pending-card { border-left: 4px solid var(--or); }
+.safety-card > :last-child, .pending-card > :last-child, .variant-card > :last-child { margin-bottom: 0; }
+.variant-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin: 24px 0; }
+.variant-grid .variant-card { margin: 0; }
+.prose .phase-strip { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }
+.phase-strip li { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--brun); padding: 18px 20px; margin: 0; }
+.phase-strip li:nth-child(2) { border-top-color: var(--teal); }
+.phase-strip li:nth-child(3) { border-top-color: var(--or); }
+.phase-strip span, .phase-strip strong, .phase-strip em { display: block; }
+.phase-strip span { font-size: 13px; color: var(--mu); }
+.phase-strip strong { font-size: 20px; }
+.phase-strip em { font-style: normal; font-size: 15px; color: var(--noir); }
+.review-note { background: #fff; border: 1px dashed var(--terracotta); padding: 12px 16px; font-size: 14px; }
+.review-note strong { display: block; }
+
+/* Journal de 30 jours */
+.sidebar-journal { padding: 14px 24px; font-weight: 600; border-top: 1px solid var(--border); }
+.journal-link { margin-top: 24px; }
+.journal-start { max-width: 360px; }
+.journal-settings { display: flex; flex-wrap: wrap; gap: 16px 24px; margin: 24px 0; }
+.journal-settings label, .journal-note { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; }
+.journal-settings input, .journal-settings select, .journal-note textarea {
+  font: inherit; font-size: 16px; font-weight: 400; padding: 10px 12px; max-width: 100%;
+  border: 1px solid var(--brun); background: #fff; color: var(--noir);
+}
+.journal-note textarea { width: 100%; resize: vertical; }
+.journal-day { background: #fff; border: 1px solid var(--border); border-top: 4px solid var(--teal); padding: 28px; margin: 24px 0; scroll-margin-top: 80px; }
+.journal-day .access-option { margin: 16px 0; font-size: 16px; }
+.journal-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 16px; }
+.journal-nav button { color: var(--brun); padding: 8px 0; }
+.journal-nav button:disabled { opacity: 0.4; cursor: default; }
+.journal-phase h3 { font-size: 22px; margin: 32px 0 12px; color: var(--brun); }
+.journal-phase h3 small { display: block; font-size: 14px; font-weight: 300; color: var(--mu); }
+.journal-phase ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.journal-cell {
+  width: 100%; height: 100%; min-height: 132px; padding: 14px; cursor: pointer; text-align: left;
+  display: flex; flex-direction: column; gap: 8px;
+  font: inherit; font-size: 14px; line-height: 1.45; color: var(--noir); background: #fff; border: 1px solid var(--border);
+}
+.journal-cell:hover, .journal-cell[aria-current] { border-color: var(--brun); box-shadow: inset 0 0 0 1px var(--brun); }
+.journal-cell.today { border-top: 4px solid var(--or); }
+.journal-cell.done { background: #e9efec; }
+.journal-number { display: flex; justify-content: space-between; align-items: baseline; font-family: var(--title); font-size: 22px; }
+.journal-number small { font-family: var(--body); font-size: 12px; color: var(--mu); }
+.journal-state { margin-top: auto; font-size: 12px; color: var(--mu); }
+.journal button:focus-visible, .journal input:focus-visible, .journal select:focus-visible, .journal textarea:focus-visible,
+.product-card summary:focus-visible, .sidebar-journal:focus-visible { outline: 3px solid var(--or-sombre); outline-offset: 2px; }
+.journal-day:focus { outline: none; }
+
+@media (max-width: 600px) {
+  .product-card, .safety-card, .pending-card, .variant-card, .journal-day { padding: 20px; }
+  .product-card dl { grid-template-columns: 1fr; gap: 2px; }
+  .product-card dd { margin-bottom: 14px; }
+  .journal-phase ol { grid-template-columns: 1fr; }
+  .journal-cell { min-height: 0; }
+}

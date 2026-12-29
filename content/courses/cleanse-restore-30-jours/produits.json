@@ -1,0 +1,388 @@
+{
+  "vmg-plus": {
+    "nom": "VMG+",
+    "categorie": "Complément multinutritionnel en poudre",
+    "format": "30 sachets de 9,4 g (282 g)",
+    "composition": "Vitamines (dont A, D, K, B12 et acide folique), minéraux, fibre d'acacia, protéines de pois, poudre d'herbe d'orge, poudres et ferments de fruits et légumes, algues, extraits de plantes, enzymes, souches probiotiques et huiles essentielles. La liste complète compte plus de 75 ingrédients.",
+    "precautions": [
+      "Allergènes signalés : herbe d'orge et céleri.",
+      "Hypothyroïdie, anticoagulants, traitement thyroïdien ou antidiabétique : consulter son médecin.",
+      "Déconseillé en cas d'obstruction ou de trouble des voies biliaires, et d'allergie aux astéracées.",
+      "Déconseillé aux enfants.",
+      "Grossesse, allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Nous n'avons pas trouvé d'étude indépendante portant sur ce produit. Un effet ne peut pas être déduit de la liste de ses ingrédients.",
+    "inconnu": "L'étiquette vendue en Suisse, et la présence de gluten : le catalogue annonce un produit sans gluten, alors que la fiche signale l'herbe d'orge.",
+    "sources": [
+      {
+        "titre": "VMG+, fiche produit Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/vmg-plus.pdf",
+        "version": "PIP 010425",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "microplex-vmz": {
+    "nom": "Microplex VMz",
+    "categorie": "Complément de vitamines et minéraux",
+    "format": "120 capsules végétales",
+    "composition": "Vitamines A, B, C, D3, E et K, minéraux (dont calcium, magnésium, zinc et fer), extraits de légumes verts et enzymes.",
+    "precautions": [
+      "Allergènes signalés : soja et gluten.",
+      "Traitement anticoagulant, grossesse ou allaitement : consulter un professionnel de santé.",
+      "Déconseillé aux personnes qui prennent des antidépresseurs ou suivent un régime hypocalorique strict, et aux enfants de moins de 10 ans.",
+      "Association déconseillée avec des produits au thé vert ou des compléments de calcium ou de zinc.",
+      "Bêta-carotène déconseillé aux fumeurs.",
+      "Une dose élevée de magnésium peut avoir un effet laxatif.",
+      "Ne pas prendre à jeun.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Nous n'avons pas trouvé d'étude indépendante portant sur ce produit.",
+    "inconnu": "L'étiquette actuelle vendue en Suisse. La fiche consultée date de 2023.",
+    "sources": [
+      {
+        "titre": "Lifelong Vitality Pack, fiche produit Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/lifelong-vitality-pack.pdf",
+        "version": "PIP 290623",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "alpha-crs-plus": {
+    "nom": "Alpha CRS+",
+    "categorie": "Complément à base d'extraits de plantes",
+    "format": "120 capsules végétales",
+    "composition": "Extraits de plantes (dont la scutellaire de Chine), quercétine, coenzyme Q10, acide alpha-lipoïque et acétyl-L-carnitine.",
+    "precautions": [
+      "Contre-indiqué pendant la grossesse et l'allaitement, et avant 18 ans.",
+      "Déconseillé aux personnes sous traitement anticoagulant.",
+      "Ne pas prendre le même jour que des produits à base de thé vert.",
+      "Ne pas prendre à jeun.",
+      "Problème de santé : consulter un médecin avant toute utilisation.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Nous n'avons pas trouvé d'étude indépendante portant sur ce produit. Des données sur un ingrédient isolé ne suffisent pas à démontrer un effet du mélange.",
+    "inconnu": "L'étiquette actuelle vendue en Suisse et les allergènes, que la fiche renvoie à la liste d'ingrédients.",
+    "sources": [
+      {
+        "titre": "Lifelong Vitality Pack, fiche produit Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/lifelong-vitality-pack.pdf",
+        "version": "PIP 280623",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "eo-mega-plus": {
+    "nom": "EO Mega+ en gélules souples",
+    "categorie": "Complément à base d'huile de poisson",
+    "format": "90 gélules souples (117 g)",
+    "composition": "Huile de poisson (source d'EPA et de DHA), enveloppe à base d'amidon de tapioca, huile essentielle d'orange douce comme arôme, glycérine, sirop de maltitol, tocophérols.",
+    "precautions": [
+      "Allergène signalé : huile de poisson.",
+      "Ne convient pas à un régime végane.",
+      "Grossesse, allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Les études citées dans cette leçon portent sur les oméga-3 en général, pas sur ce produit.",
+    "inconnu": "L'étiquette vendue en Suisse. En cas de traitement, notamment anticoagulant, demandez l'avis de votre pharmacien.",
+    "sources": [
+      {
+        "titre": "EO Mega+ Softgels, dans la fiche Lifelong Vitality Pack Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/lifelong-vitality-pack.pdf",
+        "version": "PIP 010425",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "pb-restore": {
+    "nom": "PB Restore",
+    "categorie": "Complément prébiotique, probiotique et postbiotique",
+    "format": "30 capsules végétales",
+    "composition": "Souches de Lactobacillus, Bifidobacterium, Pediococcus et Lactococcus, fructo-oligosaccharides, capsule en hydroxypropylméthylcellulose. Le fabricant annonce 18 milliards de cellules vivantes par gélule.",
+    "precautions": [
+      "Grossesse, allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Se conserve au réfrigérateur après ouverture.",
+      "La brochure indique de ne pas le consommer en même temps que GX Assist.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Les résultats obtenus avec d'autres souches probiotiques ne s'appliquent pas automatiquement à ce mélange.",
+    "inconnu": "L'étiquette vendue en Suisse, le moment de prise et l'association avec GX Assist.",
+    "sources": [
+      {
+        "titre": "PB Restore, fiche produit Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/pb-restore.pdf",
+        "version": "PIP 160424",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "terrazyme": {
+    "nom": "TerraZyme",
+    "categorie": "Complément d'enzymes digestives",
+    "format": "À vérifier sur l'emballage",
+    "composition": "Amylase, protéases, lipase, lactase, alpha-galactosidase, cellulase, bêta-glucanase, diastase, papaïne, bétaïne HCl, extraits de menthe poivrée, de carvi et de gingembre, dextrine de riz, maltodextrine de blé.",
+    "precautions": [
+      "Allergènes signalés : soja, lait et blé.",
+      "Grossesse, allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Conserver à l'abri de la lumière, de l'humidité et de la chaleur, à moins de 25 °C.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Nous n'avons pas trouvé d'étude indépendante portant sur ce produit. Son intérêt chez une personne sans déficit diagnostiqué n'est pas établi ici.",
+    "inconnu": "L'étiquette vendue en Suisse.",
+    "sources": [
+      {
+        "titre": "TerraZyme, fiche produit Europe (anglais)",
+        "url": "https://media.doterra.com/eu/en/pips/zengest-terrazyme.pdf",
+        "version": "PIP 081124",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "revitazen-plus": {
+    "nom": "RevitaZen+",
+    "categorie": "Complément à base de plantes et d'huiles essentielles",
+    "format": "30 gélules à deux compartiments",
+    "composition": "Extraits de graines de chardon-Marie et de feuilles d'artichaut, huile essentielle de graines de cumin noir, triglycérides à chaîne moyenne, lécithine, huiles essentielles de cumin, mandarine, romarin, géranium, gingembre, baies de genévrier et coriandre.",
+    "precautions": [
+      "Grossesse, allaitement ou suivi médical : consulter un médecin.",
+      "Le chardon-Marie peut provoquer une réaction en cas d'allergie aux astéracées (NCCIH).",
+      "Prise d'un médicament : demander d'abord un avis, des interactions sont possibles (NCCIH).",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Aucun effet de filtration ou de purification n'est établi. Les données sur le chardon-Marie ne permettent pas de conclusion ferme.",
+    "inconnu": "Nous n'avons pas trouvé de fiche officielle pour la Suisse. La composition vient d'un revendeur suisse et doit être confirmée, y compris l'origine de la lécithine.",
+    "sources": [
+      {
+        "titre": "RevitaZen+, page du revendeur Bionia (Suisse)",
+        "url": "https://bionia.ch/products/revitazen-plus",
+        "version": "non datée",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "huile-citron": {
+    "nom": "Huile essentielle de Citron",
+    "categorie": "Huile essentielle, facultative",
+    "format": "Flacon de 15 ml",
+    "composition": "Huile essentielle de Citrus limon.",
+    "precautions": [
+      "À utiliser diluée uniquement.",
+      "Éviter le soleil et les UV pendant 12 heures après une application sur la peau.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Aucun effet sur la santé n'est présenté ici.",
+    "inconnu": "L'étiquette vendue en Suisse. La fiche consultée date de 2021.",
+    "sources": [
+      {
+        "titre": "Citron, fiche produit Europe (français)",
+        "url": "https://media.doterra.com/eu/fr/pips/lemon-oil.pdf",
+        "version": "PIP 260321",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "huile-revitazen": {
+    "nom": "RevitaZen, mélange en flacon",
+    "categorie": "Mélange d'huiles essentielles, facultatif",
+    "format": "Flacon de 15 ml",
+    "composition": "Huiles essentielles de mandarine, romarin, géranium, gingembre, baies de genévrier et feuilles de coriandre.",
+    "precautions": [
+      "Suivre les précautions générales de cette leçon et l'étiquette du flacon.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Aucun effet de détoxification n'est établi, malgré le nom commercial utilisé dans la brochure.",
+    "inconnu": "L'étiquette vendue en Suisse et ses précautions propres.",
+    "sources": [
+      {
+        "titre": "Catalogue des produits Europe",
+        "url": "https://media.doterra.com/eu/fr/brochures/product-guide.pdf",
+        "version": "2026/2027",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "gx-assist": {
+    "nom": "GX Assist",
+    "categorie": "Complément à base d'huiles essentielles et d'acide caprylique",
+    "format": "60 gélules souples",
+    "composition": "Acide caprylique, huiles essentielles d'origan, d'arbre à thé, de citron, de menthe poivrée, de lemongrass et de thym, enveloppe en gélatine, agents d'enrobage.",
+    "precautions": [
+      "Déconseillé aux femmes enceintes et aux enfants de moins de 12 ans.",
+      "Allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Contient de la gélatine.",
+      "La brochure indique de ne pas consommer PB Restore en même temps.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Nous n'avons pas trouvé d'étude indépendante portant sur ce produit chez l'humain.",
+    "inconnu": "L'étiquette vendue en Suisse, la fréquence de prise et l'enchaînement avec PB Restore.",
+    "sources": [
+      {
+        "titre": "GX Assist, fiche produit Europe (anglais)",
+        "url": "https://media.doterra.com/eu/en/pips/gx-assist.pdf",
+        "version": "PIP 070126",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Liste de prix Suisse, pour la contenance",
+        "url": "https://media.doterra.com/ch/fr/forms/price-list.pdf",
+        "version": "valable dès le 01.12.2026",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  },
+  "ddr-prime": {
+    "nom": "DDR Prime en gélules souples",
+    "categorie": "Complément à base d'huiles essentielles",
+    "format": "60 gélules souples",
+    "composition": "Huiles essentielles d'encens, d'orange douce, de litsée, de thym, de clou de girofle, de sarriette d'été, de niaouli et de lemongrass, huile d'olive vierge extra, enveloppe à base d'amidon de tapioca modifié.",
+    "precautions": [
+      "Grossesse, allaitement ou problème de santé : consulter un médecin avant toute utilisation.",
+      "Conserver dans un endroit frais et sec.",
+      "Ne pas dépasser la quantité indiquée sur l'étiquette.",
+      "Garder hors de portée des enfants."
+    ],
+    "limites": "Aucun effet sur les cellules, l'ADN ou le vieillissement n'est établi pour ce produit.",
+    "inconnu": "L'étiquette vendue en Suisse et la quantité quotidienne, différente selon les documents.",
+    "sources": [
+      {
+        "titre": "DDR Prime Softgels, fiche produit Europe (anglais)",
+        "url": "https://media.doterra.com/eu/en/pips/ddr-prime-softgels.pdf",
+        "version": "PIP 161025",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Liste de prix Suisse, pour la contenance",
+        "url": "https://media.doterra.com/ch/fr/forms/price-list.pdf",
+        "version": "valable dès le 01.12.2026",
+        "consulte": "29.12.2026"
+      },
+      {
+        "titre": "Brochure « Nettoyer et restaurer 30 jours », doTERRA Europe",
+        "version": "FR 121126, 2026"
+      }
+    ],
+    "marche": "Europe (documents consultés), Suisse à confirmer",
+    "statut": "a-valider",
+    "validePar": "",
+    "maj": "2026-12-29"
+  }
+}

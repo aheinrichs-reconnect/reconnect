@@ -19,11 +19,20 @@ export default function CourseSidebar({
       <Link href="/" className="back-link">← Mes formations</Link>
       <h2 className="sidebar-title">{course.title}</h2>
       <ProgressBar done={doneCount} total={total} />
+      {course.journal && (
+        <Link
+          href={`/cours/${course.slug}/journal`}
+          className={`lesson-link sidebar-journal${current === "journal" ? " active" : ""}`}
+          aria-current={current === "journal" ? "page" : undefined}
+        >
+          Journal de 30 jours
+        </Link>
+      )}
       <nav>
         {course.chapters.map((chapter, i) => {
           const chapterDone = chapter.lessons.filter((l) => done.has(l.slug)).length;
           // Ouvert : le chapitre de la leçon en cours (ou le premier sur la page du programme).
-          const open = current ? chapter.lessons.some((l) => l.slug === current) : i === 0;
+          const open = current && current !== "journal" ? chapter.lessons.some((l) => l.slug === current) : i === 0;
           return (
             <details
               key={chapter.title}

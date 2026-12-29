@@ -1,9 +1,17 @@
 import fs from "node:fs";
 import path from "node:path";
+import { expandProducts } from "./products";
 
-export type Lesson =
+/**
+ * Point à valider avant publication, visible par l'admin seul.
+ * blocking : le contenu de la leçon reste masqué aux élèves tant que « review » n'est pas retiré.
+ */
+export type Review = { blocking: boolean; note: string };
+
+export type Lesson = { review?: Review } & (
   | { slug: string; title: string; type: "text" }
-  | { slug: string; title: string; type: "pdf"; pdf: string; preview?: string[] };
+  | { slug: string; title: string; type: "pdf"; pdf: string; preview?: string[] }
+);
 
 export type Chapter = { title: string; lessons: Lesson[] };
 
@@ -13,6 +21,12 @@ export type Course = {
   subtitle: string;
   description: string;
   cover?: string;
+  /** Statut tant que l'admin n'en a pas choisi un (published par défaut). */
+  defaultStatus?: "published" | "preview" | "draft";
+  /** Journal de 30 jours, décrit dans journal.json. */
+  journal?: boolean;
+  /** Documents du dossier fichiers/, servis après contrôle de l'accès à la formation. */
+  files?: { name: string; blocking: boolean }[];
   chapters: Chapter[];
 };
 
@@ -56,5 +70,36 @@ export function findLesson(course: Course, lessonSlug: string) {
 export function getLessonMarkdown(courseSlug: string, lessonSlug: string): string {
   if (!/^[a-z0-9-]+$/.test(courseSlug) || !/^[a-z0-9-]+$/.test(lessonSlug)) return "";
   const file = path.join(COURSES_DIR, courseSlug, "lessons", `${lessonSlug}.md`);
-  return fs.existsSync(file) ? fs.readFileSync(file, "utf-8") : "";
+  return fs.existsSync(file) ? expandProducts(courseSlug, fs.readFileSync(file, "utf-8")) : "";
+}
+
+/** Remplace les liens vers des documents non validés par une mention, pour ne pas proposer de lien mort. */
+export function hideBlockedFiles(course: Course, markdown: string): string {
+  return (course.files ?? [])
+    .filter((f) => f.blocking)
+    .reduce(
+      (md, f) =>
+        md.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (link, text, href) =>
+          href.endsWith(`/fichiers/${f.name}`) ? `${text} : en cours de validation` : link,
+        ),
+      markdown,
+    );
+}
+
+export type JournalConfig = {
+  phases: { title: string; from: number; to: number; text: string }[];
+  variants: string[];
+  days: { day: number; action: string; lesson?: string; lessonTitle?: string }[];
+};
+
+export function getJournal(course: Course): JournalConfig | null {
+  if (!course.journal) return null;
+  return JSON.parse(fs.readFileSync(path.join(COURSES_DIR, course.slug, "journal.json"), "utf-8"));
+}
+
+/** Contenu d'un document déclaré dans course.json, ou null. */
+export function readCourseFile(course: Course, name: string): Buffer | null {
+  if (!course.files?.some((f) => f.name === name)) return null;
+  const file = path.join(COURSES_DIR, course.slug, "fichiers", name);
+  return fs.existsSync(file) ? fs.readFileSync(file) : null;
 }

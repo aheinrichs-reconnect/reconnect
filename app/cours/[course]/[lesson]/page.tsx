@@ -4,8 +4,8 @@ import { completeLesson } from "@/app/actions";
 import CourseSidebar from "@/components/CourseSidebar";
 import Header from "@/components/Header";
 import { canAccessCourse } from "@/lib/access";
-import { requireUser } from "@/lib/auth";
-import { findLesson, getCourse, getLessonMarkdown } from "@/lib/courses";
+import { isAdmin, requireUser } from "@/lib/auth";
+import { findLesson, getCourse, getLessonMarkdown, hideBlockedFiles } from "@/lib/courses";
 import { renderLesson } from "@/lib/markdown";
 import { getCompletedLessons } from "@/lib/progress";
 import { chapterColor } from "@/lib/theme";
@@ -29,6 +29,9 @@ export default async function LessonPage({ params }: { params: Params }) {
 
   const { lesson, previous, next, index, total } = found;
   const done = await getCompletedLessons(course.slug);
+  const admin = isAdmin(user);
+  const markdown = lesson.type === "text" ? getLessonMarkdown(course.slug, lesson.slug) : "";
+  const pending = Boolean(lesson.review?.blocking) && !admin;
   const complete = completeLesson.bind(null, course.slug, lesson.slug);
 
   return (
@@ -46,7 +49,20 @@ export default async function LessonPage({ params }: { params: Params }) {
           </div>
 
           <article className="lesson-body">
-            {lesson.type === "pdf" ? (
+            {admin && lesson.review && (
+              <p className="review-note">
+                <strong>
+                  {lesson.review.blocking ? "Bloque la publication, masqué aux élèves" : "À compléter ou à confirmer"}
+                </strong>
+                {lesson.review.note} (Note visible par vous seul.)
+              </p>
+            )}
+            {pending ? (
+              <p className="notice">
+                Cette leçon est en cours de validation. Vous pouvez continuer le parcours, elle sera ajoutée dès que
+                son contenu aura été vérifié.
+              </p>
+            ) : lesson.type === "pdf" ? (
               <div className="pdf-lesson">
                 <p>
                   Téléchargez la fiche, remplissez-la, et gardez-la à portée de main pour la suite du
@@ -74,7 +90,7 @@ export default async function LessonPage({ params }: { params: Params }) {
             ) : (
               <div
                 className="prose"
-                dangerouslySetInnerHTML={{ __html: renderLesson(getLessonMarkdown(course.slug, lesson.slug)) }}
+                dangerouslySetInnerHTML={{ __html: renderLesson(admin ? markdown : hideBlockedFiles(course, markdown)) }}
               />
             )}
           </article>
