@@ -1,0 +1,394 @@
+{
+  "slug": "challenge-hiver-2027",
+  "title": "Challenge Hiver 2027",
+  "subtitle": "30 jours pour booster votre performance !",
+  "description": "Un programme ESONOVA pour retrouver un rythme soutenable après les fêtes, du 1er février au 2 mars 2027. Quatre piliers, un petit geste par jour : pleine conscience, nutrition, mouvement, sommeil. Complet sans aucun produit.",
+  "cover": "/courses/challenge-hiver-2027/images/cover.svg",
+  "defaultStatus": "draft",
+  "journal": true,
+  "companion": {
+    "course": "cleanse-restore-30-jours",
+    "text": "Votre formule comprend l'accompagnement doTERRA ? Il se trouve dans un espace séparé et facultatif :"
+  },
+  "files": [
+    {
+      "name": "carnet-de-route.pdf",
+      "blocking": false
+    },
+    {
+      "name": "mes-menus.pdf",
+      "blocking": false
+    },
+    {
+      "name": "mon-mouvement.pdf",
+      "blocking": false
+    },
+    {
+      "name": "ma-carte-des-quatre-piliers.pdf",
+      "blocking": false
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Bienvenue et préparation",
+      "lessons": [
+        {
+          "slug": "bienvenue",
+          "title": "Bienvenue dans le Challenge Hiver 2027",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Texte prêt à être lu ou filmé. Confirmer la signature du flyer et la place du mot « detox »."
+          }
+        },
+        {
+          "slug": "comment-fonctionne-le-challenge",
+          "title": "Comment fonctionne le challenge",
+          "type": "text"
+        },
+        {
+          "slug": "agenda-coaching-et-communaute",
+          "title": "Agenda, coaching et communauté",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Confirmer l'ouverture de la préparation (25 janvier proposé), les quatre dates de coaching et le lien du groupe."
+          }
+        },
+        {
+          "slug": "votre-securite-dabord",
+          "title": "Cadre et précautions",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "À faire relire par un professionnel de santé avant publication."
+          }
+        },
+        {
+          "slug": "mon-point-de-depart",
+          "title": "Mon point de départ",
+          "type": "text"
+        },
+        {
+          "slug": "mon-intention",
+          "title": "Mon intention et ma première action",
+          "type": "text"
+        },
+        {
+          "slug": "preparer-mon-environnement",
+          "title": "Préparer mon environnement",
+          "type": "text"
+        },
+        {
+          "slug": "faq-et-check-list",
+          "title": "FAQ et check-list de démarrage",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "title": "Semaine 1 - Observer (1er au 7 février)",
+      "lessons": [
+        {
+          "slug": "coaching-seance-1",
+          "title": "Coaching de groupe 1 : lancement",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Date, horaire, animateur et lien de la séance à confirmer. Les participants lisent seulement que vous les leur communiquez."
+          }
+        },
+        {
+          "slug": "j01-faire-et-etre",
+          "title": "J1 · Faire et être : revenir au moment présent",
+          "type": "text"
+        },
+        {
+          "slug": "j02-composer-une-assiette",
+          "title": "J2 · Composer une assiette qui me nourrit",
+          "type": "text"
+        },
+        {
+          "slug": "j03-bouger-plus",
+          "title": "J3 · Bouger plus, rester moins longtemps assis",
+          "type": "text"
+        },
+        {
+          "slug": "j04-rythme-veille-sommeil",
+          "title": "J4 · Comprendre mon rythme veille-sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "j05-ecosysteme-de-vitalite",
+          "title": "J5 · Les quatre piliers : mon écosystème de vitalité",
+          "type": "text"
+        },
+        {
+          "slug": "j06-consolider-a-son-rythme",
+          "title": "J6 · Consolider à son rythme",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "j07-mon-premier-bilan",
+          "title": "J7 · Mon premier bilan",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Semaine 2 - Réguler (8 au 14 février)",
+      "lessons": [
+        {
+          "slug": "coaching-seance-2",
+          "title": "Coaching de groupe 2 : freins et rythmes",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Date, horaire, animateur et lien de la séance à confirmer. Les participants lisent seulement que vous les leur communiquez."
+          }
+        },
+        {
+          "slug": "j08-accueillir-pensees-emotions",
+          "title": "J8 · Accueillir pensées, sensations et émotions",
+          "type": "text"
+        },
+        {
+          "slug": "j09-diversite-et-rythme-des-repas",
+          "title": "J9 · Diversité, digestion et rythme de la journée",
+          "type": "text"
+        },
+        {
+          "slug": "j10-micro-pauses",
+          "title": "J10 · Les micro-pauses et le mouvement régulier",
+          "type": "text"
+        },
+        {
+          "slug": "j11-leviers-du-sommeil",
+          "title": "J11 · Les leviers et les perturbateurs du sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "j12-sortir-du-cercle",
+          "title": "J12 · Stress, repas et récupération : sortir du cercle",
+          "type": "text"
+        },
+        {
+          "slug": "j13-rattrapage-libre",
+          "title": "J13 · Rattrapage libre",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "j14-revenir-a-lequilibre",
+          "title": "J14 · Ce qui m'aide à revenir à l'équilibre",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Semaine 3 - Consolider (15 au 21 février)",
+      "lessons": [
+        {
+          "slug": "coaching-seance-3",
+          "title": "Coaching de groupe 3 : intégration",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Date, horaire, animateur et lien de la séance à confirmer. Les participants lisent seulement que vous les leur communiquez."
+          }
+        },
+        {
+          "slug": "j15-gestes-ordinaires",
+          "title": "J15 · La pleine conscience dans les gestes ordinaires",
+          "type": "text"
+        },
+        {
+          "slug": "j16-construire-mes-menus",
+          "title": "J16 · Construire mes menus sans complication",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Fiche originale inspirée de N4 à N6, sans reprise des supports Wellnest."
+          }
+        },
+        {
+          "slug": "j17-trois-formes-de-mouvement",
+          "title": "J17 · Endurance, renforcement et mobilité : trois repères",
+          "type": "text"
+        },
+        {
+          "slug": "j18-recuperer-pendant-la-journee",
+          "title": "J18 · Récupérer pendant la journée",
+          "type": "text"
+        },
+        {
+          "slug": "j19-environnement-favorable",
+          "title": "J19 · Un environnement favorable aux quatre piliers",
+          "type": "text"
+        },
+        {
+          "slug": "j20-consolider-une-pratique",
+          "title": "J20 · Consolider une pratique",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "j21-equilibre-vraie-semaine",
+          "title": "J21 · Mon équilibre dans une vraie semaine",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Semaine 4 - Pérenniser (22 au 28 février)",
+      "lessons": [
+        {
+          "slug": "coaching-seance-4",
+          "title": "Coaching de groupe 4 : autonomie",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Date, horaire, animateur et lien de la séance à confirmer. Les participants lisent seulement que vous les leur communiquez."
+          }
+        },
+        {
+          "slug": "j22-ma-pratique-personnelle",
+          "title": "J22 · Composer ma pratique personnelle de pleine conscience",
+          "type": "text"
+        },
+        {
+          "slug": "j23-alimentation-durable-et-flexible",
+          "title": "J23 · Installer une alimentation durable et flexible",
+          "type": "text"
+        },
+        {
+          "slug": "j24-plan-de-mouvement",
+          "title": "J24 · Mon plan de mouvement hebdomadaire",
+          "type": "text"
+        },
+        {
+          "slug": "j25-rituel-de-recuperation",
+          "title": "J25 · Mon rituel de récupération et de sommeil",
+          "type": "text"
+        },
+        {
+          "slug": "j26-plan-de-prevention",
+          "title": "J26 · Mon plan de prévention et de vitalité",
+          "type": "text"
+        },
+        {
+          "slug": "j27-rattrapage-libre",
+          "title": "J27 · Rattrapage libre",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "j28-routine-realiste",
+          "title": "J28 · Une routine qui reste réaliste",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Clôture (1er et 2 mars)",
+      "lessons": [
+        {
+          "slug": "j29-bilan-de-mes-30-jours",
+          "title": "J29 · Faire le bilan de mes 30 jours",
+          "type": "text"
+        },
+        {
+          "slug": "j30-mes-30-prochains-jours",
+          "title": "J30 · Et maintenant ? Mon plan pour les 30 prochains jours",
+          "type": "text",
+          "review": {
+            "blocking": false,
+            "note": "Ajouter les liens Discovery, Foundation et Mastery quand les pages et intitulés sont confirmés."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Bibliothèque facultative",
+      "lessons": [
+        {
+          "slug": "pratiques-de-pleine-conscience",
+          "title": "Pratiques de pleine conscience",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "mobilite-douce",
+          "title": "Mobilité douce, debout ou assis",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Mouvements à faire valider par un professionnel du mouvement."
+          }
+        },
+        {
+          "slug": "detente-et-micro-repos",
+          "title": "Détente et micro-repos",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "idees-de-repas-dhiver",
+          "title": "Idées de repas d'hiver",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": false,
+            "note": "Recettes écrites pour cette édition, non testées en cuisine."
+          }
+        },
+        {
+          "slug": "fiches-a-telecharger",
+          "title": "Fiches à télécharger",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "videos-meditation",
+          "title": "Vidéos : méditations avec Ariane",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": true,
+            "note": "Vidéos reprises du Challenge d'Automne, non visionnées par Claude : à regarder en entier, avec l'accord des intervenants pour cette édition. Une version écrite est proposée en attendant."
+          }
+        },
+        {
+          "slug": "videos-yoga",
+          "title": "Vidéos : yoga doux avec Ariane",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": true,
+            "note": "Vidéos reprises du Challenge d'Automne, non visionnées par Claude : à regarder en entier, avec l'accord des intervenants pour cette édition. Une version écrite est proposée en attendant."
+          }
+        },
+        {
+          "slug": "videos-mouvement",
+          "title": "Vidéos : bouger avec Mathieu",
+          "type": "text",
+          "optional": true,
+          "review": {
+            "blocking": true,
+            "note": "Vidéos reprises du Challenge d'Automne, non visionnées par Claude : à regarder en entier, avec l'accord des intervenants pour cette édition. Une version écrite est proposée en attendant. La séance 1 contient des talons-fesses et la séance 2 des demi-jacks."
+          }
+        }
+      ]
+    }
+  ]
+}

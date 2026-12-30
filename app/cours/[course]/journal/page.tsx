@@ -29,8 +29,8 @@ export default async function JournalPage({ params }: { params: Promise<{ course
           </div>
           <div className="lesson-body">
             <p>
-              Une petite intention par jour, pour observer vos habitudes. Ce ne sont pas des consignes de prise de
-              produits, et un jour sans note n&apos;est pas un échec.
+              {journal.intro ??
+                "Une petite intention par jour, pour observer vos habitudes. Ce ne sont pas des consignes de prise de produits, et un jour sans note n'est pas un échec."}
             </p>
             <Journal courseSlug={course.slug} storageKey={`reconnect:journal:${course.slug}:${user.id}`} config={journal} />
           </div>

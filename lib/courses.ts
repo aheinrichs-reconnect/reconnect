@@ -8,7 +8,8 @@ import { expandProducts } from "./products";
  */
 export type Review = { blocking: boolean; note: string };
 
-export type Lesson = { review?: Review } & (
+/** optional : leçon facultative, hors du calcul de progression et du bouton « Continuer ». */
+export type Lesson = { review?: Review; optional?: boolean } & (
   | { slug: string; title: string; type: "text" }
   | { slug: string; title: string; type: "pdf"; pdf: string; preview?: string[] }
 );
@@ -25,6 +26,8 @@ export type Course = {
   defaultStatus?: "published" | "preview" | "draft";
   /** Journal de 30 jours, décrit dans journal.json. */
   journal?: boolean;
+  /** Formation complémentaire : lien affiché sur la page du programme, aux seules personnes qui y ont accès. */
+  companion?: { course: string; text: string };
   /** Documents du dossier fichiers/, servis après contrôle de l'accès à la formation. */
   files?: { name: string; blocking: boolean }[];
   chapters: Chapter[];
@@ -54,6 +57,16 @@ export function flatLessons(course: Course) {
   );
 }
 
+/** Leçons comptées dans la progression (toutes, sauf celles marquées « optional »). */
+export function requiredLessons(course: Course) {
+  return flatLessons(course).filter((l) => !l.optional);
+}
+
+/** Leçon à proposer pour reprendre la formation. */
+export function resumeLesson(course: Course, done: Set<string>) {
+  return requiredLessons(course).find((l) => !done.has(l.slug)) ?? flatLessons(course)[0];
+}
+
 export function findLesson(course: Course, lessonSlug: string) {
   const lessons = flatLessons(course);
   const index = lessons.findIndex((l) => l.slug === lessonSlug);
@@ -64,6 +77,8 @@ export function findLesson(course: Course, lessonSlug: string) {
     next: lessons[index + 1] ?? null,
     index,
     total: lessons.length,
+    // Dernière leçon du parcours principal : la suite ne contient que du facultatif.
+    last: !lessons[index].optional && lessons.slice(index + 1).every((l) => l.optional),
   };
 }
 
@@ -87,6 +102,10 @@ export function hideBlockedFiles(course: Course, markdown: string): string {
 }
 
 export type JournalConfig = {
+  /** Premier jour proposé (AAAA-MM-JJ), sinon la date du jour. */
+  start?: string;
+  /** Texte d'introduction, sinon celui de Cleanse & Restore. */
+  intro?: string;
   phases: { title: string; from: number; to: number; text: string }[];
   variants: string[];
   days: { day: number; action: string; lesson?: string; lessonTitle?: string }[];

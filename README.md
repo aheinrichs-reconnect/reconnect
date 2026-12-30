@@ -32,10 +32,12 @@ Champs facultatifs de `course.json` :
 
 - `defaultStatus: "draft"` : statut tant que l'admin n'en a pas choisi un dans `/admin` (sinon la formation est publiée d'office).
 - `review` sur une leçon : note de validation visible par l'admin seul. Avec `blocking: true`, le contenu reste masqué aux élèves ; retirer `review` une fois la leçon validée.
+- `optional: true` sur une leçon : leçon facultative, hors du pourcentage de progression et du bouton « Continuer ».
+- `companion` : lien vers une formation complémentaire, affiché seulement aux personnes qui y ont accès.
 - `files` : documents du dossier `fichiers/`, servis sur `/cours/<formation>/fichiers/<nom>` aux seuls élèves qui ont accès à la formation (les fichiers de `public/` sont ouverts à tout élève connecté). `blocking: true` les réserve à l'admin.
-- `journal: true` : journal de 30 jours décrit dans `journal.json`, enregistré dans le navigateur de l'élève.
+- `journal: true` : journal de 30 jours décrit dans `journal.json` (`start` et `intro` facultatifs), enregistré dans le navigateur de l'élève.
 
-Fiches produits : `produits.json` les centralise, et une ligne `:::produit <id>` les affiche dans une leçon. Pour Cleanse & Restore, les PDF se régénèrent avec `scripts/cleanse-restore-pdfs.mjs`.
+Fiches produits : `produits.json` les centralise, et une ligne `:::produit <id>` les affiche dans une leçon. Pour Cleanse & Restore, les PDF se régénèrent avec `scripts/cleanse-restore-pdfs.mjs`, et pour le Challenge Hiver 2027 avec `scripts/challenge-hiver-pdfs.mjs`.
 
 Deux blocs de mise en page en plus du Markdown :
 

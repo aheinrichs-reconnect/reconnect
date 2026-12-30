@@ -2,9 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import CourseSidebar from "@/components/CourseSidebar";
 import Header from "@/components/Header";
-import { canAccessCourse } from "@/lib/access";
+import { getAllowedCourseSlugs } from "@/lib/access";
 import { requireUser } from "@/lib/auth";
-import { flatLessons, getCourse } from "@/lib/courses";
+import { getCourse, resumeLesson } from "@/lib/courses";
 import { getCompletedLessons } from "@/lib/progress";
 
 type Params = Promise<{ course: string }>;
@@ -24,11 +24,12 @@ export default async function CoursePage({
   const user = await requireUser();
   const course = getCourse((await params).course);
   if (!course) notFound();
-  if (!(await canAccessCourse(user, course.slug))) notFound();
+  const allowed = await getAllowedCourseSlugs(user);
+  if (!allowed.has(course.slug)) notFound();
   const { termine } = await searchParams;
   const done = await getCompletedLessons(course.slug);
-  const lessons = flatLessons(course);
-  const next = lessons.find((l) => !done.has(l.slug)) ?? lessons[0];
+  const next = resumeLesson(course, done);
+  const companion = course.companion && allowed.has(course.companion.course) ? getCourse(course.companion.course) : null;
 
   return (
     <>
@@ -62,6 +63,11 @@ export default async function CoursePage({
             {course.journal && (
               <p className="journal-link">
                 <Link href={`/cours/${course.slug}/journal`}>Ouvrir le journal de 30 jours</Link>
+              </p>
+            )}
+            {course.companion && companion && (
+              <p className="journal-link muted">
+                {course.companion.text} <Link href={`/cours/${companion.slug}`}>{companion.title}</Link>
               </p>
             )}
           </div>

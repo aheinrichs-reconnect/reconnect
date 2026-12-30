@@ -1,6 +1,6 @@
 import Link from "next/link";
 import ProgressBar from "@/components/ProgressBar";
-import type { Course } from "@/lib/courses";
+import { requiredLessons, type Course } from "@/lib/courses";
 import { chapterColor } from "@/lib/theme";
 
 export default function CourseSidebar({
@@ -12,8 +12,9 @@ export default function CourseSidebar({
   done: Set<string>;
   current?: string;
 }) {
-  const total = course.chapters.reduce((n, c) => n + c.lessons.length, 0);
-  const doneCount = course.chapters.flatMap((c) => c.lessons).filter((l) => done.has(l.slug)).length;
+  const required = requiredLessons(course);
+  const total = required.length;
+  const doneCount = required.filter((l) => done.has(l.slug)).length;
   return (
     <aside className="sidebar">
       <Link href="/" className="back-link">← Mes formations</Link>
@@ -58,7 +59,10 @@ export default function CourseSidebar({
                       </span>
                       <span>
                         {lesson.title}
-                        <small>{lesson.type === "pdf" ? "Fiche PDF" : "Texte"}</small>
+                        <small>
+                          {lesson.type === "pdf" ? "Fiche PDF" : "Texte"}
+                          {lesson.optional ? " · facultatif" : ""}
+                        </small>
                       </span>
                     </Link>
                   </li>

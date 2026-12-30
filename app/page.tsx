@@ -4,7 +4,7 @@ import InterestButton from "@/components/InterestButton";
 import ProgressBar from "@/components/ProgressBar";
 import { COURSE_STATUSES, getAllowedCourseSlugs, getCourseStatuses } from "@/lib/access";
 import { isAdmin, requireUser } from "@/lib/auth";
-import { flatLessons, getCourses } from "@/lib/courses";
+import { flatLessons, getCourses, requiredLessons, resumeLesson } from "@/lib/courses";
 import { getCompletedLessons } from "@/lib/progress";
 
 export default async function Home() {
@@ -21,12 +21,13 @@ export default async function Home() {
     visible.map(async (course) => {
       const lessons = flatLessons(course);
       const done = await getCompletedLessons(course.slug);
-      const next = lessons.find((l) => !done.has(l.slug)) ?? lessons[0];
+      const required = requiredLessons(course);
       return {
         course,
-        total: lessons.length,
-        done: lessons.filter((l) => done.has(l.slug)).length,
-        next,
+        lessonCount: lessons.length,
+        total: required.length,
+        done: required.filter((l) => done.has(l.slug)).length,
+        next: resumeLesson(course, done),
         status: statuses.get(course.slug) ?? "published",
         open: allowed.has(course.slug),
       };
@@ -47,7 +48,7 @@ export default async function Home() {
           </p>
         )}
         <div className="course-grid">
-          {courses.map(({ course, total, done, next, status, open }) => (
+          {courses.map(({ course, lessonCount, total, done, next, status, open }) => (
             <article key={course.slug} className={`course-card${open ? "" : " locked"}`}>
               {(status === "preview" || (admin && status === "draft")) && (
                 <span className={`cover-badge ${status}`}>
@@ -60,7 +61,7 @@ export default async function Home() {
               )}
               <div className="course-card-body">
                 <p className="label">
-                  {course.chapters.length} chapitres · {total} leçons
+                  {course.chapters.length} chapitres · {lessonCount} leçons
                 </p>
                 <h2>{course.title}</h2>
                 <p className="muted">{course.subtitle}</p>

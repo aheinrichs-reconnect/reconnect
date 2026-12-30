@@ -42,7 +42,7 @@ export default function Journal({
   const panel = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    setNewStart(isoDate(new Date()));
+    setNewStart(config.start ?? isoDate(new Date()));
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey) ?? "null") as Store | null;
       setStore(saved?.cycles ? saved : EMPTY);
@@ -52,7 +52,7 @@ export default function Journal({
       setStore(EMPTY);
       setError("Votre navigateur ne permet pas de relire le journal sur cet appareil.");
     }
-  }, [storageKey]);
+  }, [storageKey, config.start]);
 
   function save(next: Store) {
     setStore(next);
@@ -176,13 +176,15 @@ export default function Journal({
           Mon jour 1
           <input type="date" value={cycle.start} onChange={(e) => e.target.value && updateCycle({ start: e.target.value })} />
         </label>
-        <label>
-          Ma variante (facultatif)
-          <select value={cycle.variant} onChange={(e) => updateCycle({ variant: e.target.value })}>
-            <option value="">Non sélectionnée</option>
-            {config.variants.map((v) => <option key={v}>{v}</option>)}
-          </select>
-        </label>
+        {config.variants.length > 0 && (
+          <label>
+            Ma variante (facultatif)
+            <select value={cycle.variant} onChange={(e) => updateCycle({ variant: e.target.value })}>
+              <option value="">Non sélectionnée</option>
+              {config.variants.map((v) => <option key={v}>{v}</option>)}
+            </select>
+          </label>
+        )}
       </div>
 
       <section className="journal-day" ref={panel} tabIndex={-1} aria-label={`Jour ${selected}`}>

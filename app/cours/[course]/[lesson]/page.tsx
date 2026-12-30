@@ -27,7 +27,7 @@ export default async function LessonPage({ params }: { params: Params }) {
   if (!course || !found) notFound();
   if (!(await canAccessCourse(user, course.slug))) notFound();
 
-  const { lesson, previous, next, index, total } = found;
+  const { lesson, previous, next, last, index, total } = found;
   const done = await getCompletedLessons(course.slug);
   const admin = isAdmin(user);
   const markdown = lesson.type === "text" ? getLessonMarkdown(course.slug, lesson.slug) : "";
@@ -105,7 +105,7 @@ export default async function LessonPage({ params }: { params: Params }) {
             )}
             <form action={complete}>
               <button className="cta" type="submit">
-                {next ? "Terminer et continuer" : "Terminer la formation"}
+                {next && !last ? "Terminer et continuer" : "Terminer la formation"}
               </button>
             </form>
           </footer>

@@ -379,3 +379,12 @@ summary.chapter-head:hover .chapter-name { color: var(--brun); }
   .journal-phase ol { grid-template-columns: 1fr; }
   .journal-cell { min-height: 0; }
 }
+
+/* Tableaux des leçons */
+.prose table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; margin: 20px 0 28px; font-size: 15px; line-height: 1.5; }
+.prose th, .prose td { background: #fff; border: 1px solid var(--border); padding: 10px 14px; text-align: left; vertical-align: top; min-width: 110px; }
+.prose th { background: var(--sable, #ede6df); font-weight: 600; }
+@media (max-width: 600px) {
+  .prose table { font-size: 13px; }
+  .prose th, .prose td { padding: 8px; min-width: 72px; }
+}
