@@ -36,7 +36,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/vmg-plus.png"
   },
   "microplex-vmz": {
     "nom": "Microplex VMz",
@@ -77,7 +78,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/microplex-vmz.png"
   },
   "alpha-crs-plus": {
     "nom": "Alpha CRS+",
@@ -116,7 +118,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/alpha-crs-plus.png"
   },
   "eo-mega-plus": {
     "nom": "EO Mega+ en gélules souples",
@@ -153,7 +156,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/eo-mega-plus.png"
   },
   "pb-restore": {
     "nom": "PB Restore",
@@ -190,7 +194,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/pb-restore.png"
   },
   "terrazyme": {
     "nom": "TerraZyme",
@@ -221,7 +226,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/terrazyme.png"
   },
   "revitazen-plus": {
     "nom": "RevitaZen+",
@@ -252,7 +258,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/revitazen-plus.png"
   },
   "huile-citron": {
     "nom": "Huile essentielle de Citron",
@@ -281,7 +288,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/huile-citron.png"
   },
   "huile-revitazen": {
     "nom": "RevitaZen, mélange en flacon",
@@ -309,7 +317,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/huile-revitazen.png"
   },
   "gx-assist": {
     "nom": "GX Assist",
@@ -347,7 +356,8 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/gx-assist.png"
   },
   "ddr-prime": {
     "nom": "DDR Prime en gélules souples",
@@ -383,6 +393,7 @@
     "marche": "Europe (documents consultés), Suisse à confirmer",
     "statut": "a-valider",
     "validePar": "",
-    "maj": "2026-12-29"
+    "maj": "2026-12-29",
+    "photo": "/courses/cleanse-restore-30-jours/images/produits/ddr-prime.png"
   }
 }

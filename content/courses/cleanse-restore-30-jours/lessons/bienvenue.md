@@ -4,6 +4,8 @@ Bienvenue. Ce parcours de 30 jours vous accompagne dans la découverte de la rou
 
 > Vous n'avez pas à tout faire parfaitement. Ce programme complémentaire vous aide à comprendre les produits et à faire des choix éclairés, à votre rythme.
 
+<figure class="product-row"><div><img src="/courses/cleanse-restore-30-jours/images/produits/vmg-plus.png" alt="VMG+" width="139" height="136"><img src="/courses/cleanse-restore-30-jours/images/produits/eo-mega-plus.png" alt="EO Mega+ en gélules souples" width="75" height="116"><img src="/courses/cleanse-restore-30-jours/images/produits/pb-restore.png" alt="PB Restore" width="56" height="140"><img src="/courses/cleanse-restore-30-jours/images/produits/terrazyme.png" alt="TerraZyme" width="63" height="137"><img src="/courses/cleanse-restore-30-jours/images/produits/revitazen-plus.png" alt="RevitaZen+" width="56" height="122"><img src="/courses/cleanse-restore-30-jours/images/produits/gx-assist.png" alt="GX Assist" width="59" height="123"><img src="/courses/cleanse-restore-30-jours/images/produits/ddr-prime.png" alt="DDR Prime en gélules souples" width="56" height="123"></div><figcaption>Photos : doTERRA Europe, brochure 2026. Les produits sont facultatifs.</figcaption></figure>
+
 #### Pourquoi ce programme existe
 
 Les challenges ESONOVA parlent de mental, d'alimentation, de mouvement, de sommeil et d'environnement. Ils sont complets sans aucun produit. Certaines personnes souhaitent pourtant découvrir la routine doTERRA en parallèle, et se posent beaucoup de questions : que contiennent ces produits ? Sont-ils faits pour moi ? Par où commencer ?

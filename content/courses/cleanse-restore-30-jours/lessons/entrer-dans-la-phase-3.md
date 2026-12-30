@@ -20,6 +20,8 @@ Retrouvez votre phrase « Après ___, je ___ ». Est-elle toujours juste ? Réé
 
 La documentation du fabricant ajoute dans cette période les gélules souples DDR Prime. Comme pour les autres, c'est **facultatif**. La leçon suivante vous présente leur composition et leurs limites, y compris une consigne qui varie d'un document à l'autre.
 
+<figure class="product-row"><div><img src="/courses/cleanse-restore-30-jours/images/produits/ddr-prime.png" alt="DDR Prime en gélules souples" width="56" height="123"></div><figcaption>Photos : doTERRA Europe, brochure 2026. Les produits sont facultatifs.</figcaption></figure>
+
 #### Une question pour aujourd'hui
 
 Imaginez un mardi ordinaire, dans trois mois. Quelle petite habitude aimeriez-vous y retrouver ?

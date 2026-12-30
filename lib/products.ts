@@ -4,6 +4,7 @@ import path from "node:path";
 type Source = { titre: string; url?: string; version: string; consulte?: string };
 type Product = {
   nom: string;
+  photo?: string;
   categorie: string;
   format: string;
   composition: string;
@@ -50,6 +51,7 @@ function renderProduct(p: Product): string {
     `<section class="product-card">`,
     `<div class="product-head"><h4>${esc(p.nom)}</h4><span class="product-status ${p.statut}">${verified ? "Vérifié" : "À valider"}</span></div>`,
     `<p class="muted">${esc(p.categorie)}</p>`,
+    p.photo ? `<img class="product-photo" src="${esc(p.photo)}" alt="${esc(p.nom)}">` : "",
     `<dl>`,
     `<dt>Format</dt><dd>${esc(p.format)}</dd>`,
     `<dt>Composition</dt><dd>${esc(p.composition)}</dd>`,
