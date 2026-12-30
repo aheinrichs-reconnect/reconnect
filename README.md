@@ -37,7 +37,7 @@ Champs facultatifs de `course.json` :
 - `files` : documents du dossier `fichiers/`, servis sur `/cours/<formation>/fichiers/<nom>` aux seuls élèves qui ont accès à la formation (les fichiers de `public/` sont ouverts à tout élève connecté). `blocking: true` les réserve à l'admin.
 - `journal: true` : journal de 30 jours décrit dans `journal.json` (`start` et `intro` facultatifs), enregistré dans le navigateur de l'élève.
 
-Fiches produits : `produits.json` les centralise, et une ligne `:::produit <id>` les affiche dans une leçon. Pour Cleanse & Restore, les PDF se régénèrent avec `scripts/cleanse-restore-pdfs.mjs`, et pour le Challenge Hiver 2027 avec `scripts/challenge-hiver-pdfs.mjs`.
+Fiches produits : `produits.json` les centralise, et une ligne `:::produit <id>` les affiche dans une leçon. Pour Cleanse & Restore, les PDF se régénèrent avec `scripts/cleanse-restore-pdfs.mjs`, et pour le Challenge Hiver avec `scripts/challenge-hiver-pdfs.mjs`.
 
 Deux blocs de mise en page en plus du Markdown :
 

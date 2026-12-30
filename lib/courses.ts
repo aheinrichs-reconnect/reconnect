@@ -102,8 +102,8 @@ export function hideBlockedFiles(course: Course, markdown: string): string {
 }
 
 export type JournalConfig = {
-  /** Premier jour proposé (AAAA-MM-JJ), sinon la date du jour. */
-  start?: string;
+  /** Premier jour proposé : "monday" pour le prochain lundi, sinon la date du jour. */
+  start?: "monday";
   /** Texte d'introduction, sinon celui de Cleanse & Restore. */
   intro?: string;
   phases: { title: string; from: number; to: number; text: string }[];

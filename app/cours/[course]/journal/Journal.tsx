@@ -14,6 +14,12 @@ const EMPTY: Store = { cycles: [], current: "" };
 function isoDate(d: Date) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 }
+/** Aujourd'hui si c'est un lundi, sinon le lundi suivant. */
+function nextMonday() {
+  const d = new Date();
+  d.setDate(d.getDate() + ((8 - d.getDay()) % 7));
+  return d;
+}
 function dayDate(start: string, day: number) {
   const [y, m, d] = start.split("-").map(Number);
   return new Date(y, m - 1, d + day - 1);
@@ -42,7 +48,7 @@ export default function Journal({
   const panel = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    setNewStart(config.start ?? isoDate(new Date()));
+    setNewStart(isoDate(config.start === "monday" ? nextMonday() : new Date()));
     try {
       const saved = JSON.parse(localStorage.getItem(storageKey) ?? "null") as Store | null;
       setStore(saved?.cycles ? saved : EMPTY);

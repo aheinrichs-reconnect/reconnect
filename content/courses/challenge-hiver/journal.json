@@ -1,0 +1,219 @@
+{
+  "start": "monday",
+  "intro": "Une petite intention par jour, pour observer vos habitudes. Tout est facultatif, et un jour sans note n'est pas un échec.",
+  "phases": [
+    {
+      "title": "Observer",
+      "from": 1,
+      "to": 7,
+      "text": "Faire le point"
+    },
+    {
+      "title": "Réguler",
+      "from": 8,
+      "to": 14,
+      "text": "Créer des repères"
+    },
+    {
+      "title": "Consolider",
+      "from": 15,
+      "to": 21,
+      "text": "Intégrer dans la vraie vie"
+    },
+    {
+      "title": "Pérenniser",
+      "from": 22,
+      "to": 28,
+      "text": "Devenir autonome"
+    },
+    {
+      "title": "Clôture",
+      "from": 29,
+      "to": 30,
+      "text": "Bilan et suite"
+    }
+  ],
+  "variants": [],
+  "days": [
+    {
+      "day": 1,
+      "action": "Écouter trois sons et revenir au présent",
+      "lesson": "j01-faire-et-etre",
+      "lessonTitle": "Faire et être : revenir au moment présent"
+    },
+    {
+      "day": 2,
+      "action": "Ajouter quelque chose à un repas",
+      "lesson": "j02-composer-une-assiette",
+      "lessonTitle": "Composer une assiette qui me nourrit"
+    },
+    {
+      "day": 3,
+      "action": "Me lever et mobiliser mon corps",
+      "lesson": "j03-bouger-plus",
+      "lessonTitle": "Bouger plus, rester moins longtemps assis"
+    },
+    {
+      "day": 4,
+      "action": "Observer mon premier signe de fatigue",
+      "lesson": "j04-rythme-veille-sommeil",
+      "lessonTitle": "Comprendre mon rythme veille-sommeil"
+    },
+    {
+      "day": 5,
+      "action": "Dessiner mes quatre piliers",
+      "lesson": "j05-ecosysteme-de-vitalite",
+      "lessonTitle": "Les quatre piliers : mon écosystème de vitalité"
+    },
+    {
+      "day": 6,
+      "action": "Choisir une envie, ou me reposer",
+      "lesson": "j06-consolider-a-son-rythme",
+      "lessonTitle": "Consolider à son rythme"
+    },
+    {
+      "day": 7,
+      "action": "Garder un seul geste",
+      "lesson": "j07-mon-premier-bilan",
+      "lessonTitle": "Mon premier bilan"
+    },
+    {
+      "day": 8,
+      "action": "Distinguer une pensée, une sensation, un besoin",
+      "lesson": "j08-accueillir-pensees-emotions",
+      "lessonTitle": "Accueillir pensées, sensations et émotions"
+    },
+    {
+      "day": 9,
+      "action": "Goûter une variété nouvelle, sans me presser",
+      "lesson": "j09-diversite-et-rythme-des-repas",
+      "lessonTitle": "Diversité, digestion et rythme de la journée"
+    },
+    {
+      "day": 10,
+      "action": "Accrocher une micro-pause à un geste existant",
+      "lesson": "j10-micro-pauses",
+      "lessonTitle": "Les micro-pauses et le mouvement régulier"
+    },
+    {
+      "day": 11,
+      "action": "Choisir un ajustement pour le soir",
+      "lesson": "j11-leviers-du-sommeil",
+      "lessonTitle": "Les leviers et les perturbateurs du sommeil"
+    },
+    {
+      "day": 12,
+      "action": "Nommer mon signe de tension",
+      "lesson": "j12-sortir-du-cercle",
+      "lessonTitle": "Stress, repas et récupération : sortir du cercle"
+    },
+    {
+      "day": 13,
+      "action": "Souffler, ou revoir une leçon",
+      "lesson": "j13-rattrapage-libre",
+      "lessonTitle": "Rattrapage libre"
+    },
+    {
+      "day": 14,
+      "action": "Noter ce qui m'aide à revenir",
+      "lesson": "j14-revenir-a-lequilibre",
+      "lessonTitle": "Ce qui m'aide à revenir à l'équilibre"
+    },
+    {
+      "day": 15,
+      "action": "Vivre un geste ordinaire avec présence",
+      "lesson": "j15-gestes-ordinaires",
+      "lessonTitle": "La pleine conscience dans les gestes ordinaires"
+    },
+    {
+      "day": 16,
+      "action": "Préparer trois jours de menus souples",
+      "lesson": "j16-construire-mes-menus",
+      "lessonTitle": "Construire mes menus sans complication"
+    },
+    {
+      "day": 17,
+      "action": "Essayer la forme de mouvement qui me manque",
+      "lesson": "j17-trois-formes-de-mouvement",
+      "lessonTitle": "Endurance, renforcement et mobilité : trois repères"
+    },
+    {
+      "day": 18,
+      "action": "Placer une pause avant d'être à bout",
+      "lesson": "j18-recuperer-pendant-la-journee",
+      "lessonTitle": "Récupérer pendant la journée"
+    },
+    {
+      "day": 19,
+      "action": "Retirer un obstacle",
+      "lesson": "j19-environnement-favorable",
+      "lessonTitle": "Un environnement favorable aux quatre piliers"
+    },
+    {
+      "day": 20,
+      "action": "Refaire une pratique aimée",
+      "lesson": "j20-consolider-une-pratique",
+      "lessonTitle": "Consolider une pratique"
+    },
+    {
+      "day": 21,
+      "action": "Prévoir une adaptation",
+      "lesson": "j21-equilibre-vraie-semaine",
+      "lessonTitle": "Mon équilibre dans une vraie semaine"
+    },
+    {
+      "day": 22,
+      "action": "Composer ma pratique personnelle",
+      "lesson": "j22-ma-pratique-personnelle",
+      "lessonTitle": "Composer ma pratique personnelle de pleine conscience"
+    },
+    {
+      "day": 23,
+      "action": "Écrire mes deux filets pour les imprévus",
+      "lesson": "j23-alimentation-durable-et-flexible",
+      "lessonTitle": "Installer une alimentation durable et flexible"
+    },
+    {
+      "day": 24,
+      "action": "Imaginer ma semaine de mouvement",
+      "lesson": "j24-plan-de-mouvement",
+      "lessonTitle": "Mon plan de mouvement hebdomadaire"
+    },
+    {
+      "day": 25,
+      "action": "Construire mon rituel du soir",
+      "lesson": "j25-rituel-de-recuperation",
+      "lessonTitle": "Mon rituel de récupération et de sommeil"
+    },
+    {
+      "day": 26,
+      "action": "Écrire ma page de prévention",
+      "lesson": "j26-plan-de-prevention",
+      "lessonTitle": "Mon plan de prévention et de vitalité"
+    },
+    {
+      "day": 27,
+      "action": "Profiter du temps libre",
+      "lesson": "j27-rattrapage-libre",
+      "lessonTitle": "Rattrapage libre"
+    },
+    {
+      "day": 28,
+      "action": "Esquisser un petit plan",
+      "lesson": "j28-routine-realiste",
+      "lessonTitle": "Une routine qui reste réaliste"
+    },
+    {
+      "day": 29,
+      "action": "Relire mon point de départ",
+      "lesson": "j29-bilan-de-mes-30-jours",
+      "lessonTitle": "Faire le bilan de mes 30 jours"
+    },
+    {
+      "day": 30,
+      "action": "Choisir deux ou trois habitudes à garder",
+      "lesson": "j30-mes-30-prochains-jours",
+      "lessonTitle": "Et maintenant ? Mon plan pour les 30 prochains jours"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-// Génère les fiches PDF du Challenge Hiver 2027 (nécessite Playwright + Chromium).
+// Génère les fiches PDF du Challenge Hiver (nécessite Playwright + Chromium).
 // Usage : node scripts/challenge-hiver-pdfs.mjs [dossier contenant Anton-Regular.ttf et Poppins-*.ttf]
 import { createRequire } from "node:module";
 import fs from "node:fs";
 import path from "node:path";
 const { chromium } = createRequire(import.meta.url)("playwright");
-const out = path.join(import.meta.dirname, "..", "content", "courses", "challenge-hiver-2027", "fichiers");
+const out = path.join(import.meta.dirname, "..", "content", "courses", "challenge-hiver", "fichiers");
 const fonts = process.argv[2];
 const face = (name, weight, file) =>
   `@font-face{font-family:${name};font-weight:${weight};src:url(data:font/ttf;base64,${fs.readFileSync(path.join(fonts, file)).toString("base64")})}`;
@@ -18,7 +18,7 @@ table{width:100%;border-collapse:collapse;font-size:9.5pt;margin-bottom:5mm}th,t
 .box{border:1px solid #d9cabd;border-left:4px solid #C4704A;padding:4mm 5mm;margin:5mm 0;break-inside:avoid}.box p:last-child{margin:0}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}.card{border:1px solid #d9cabd;border-top:4px solid var(--c);padding:4mm 5mm;min-height:72mm}.card b{font-size:13pt}
 ul{margin:0 0 3mm;padding:0;list-style:none}li{margin-bottom:1.5mm}li::before{content:"";display:inline-block;width:3.2mm;height:3.2mm;border:1px solid #976A4E;margin-right:2.5mm;vertical-align:-.4mm}`;
-const page = (t, s, body) => `<!doctype html><html lang="fr"><meta charset="utf-8"><title>${t}</title><style>${css}</style><p class="k">ESONOVA · Challenge Hiver 2027</p><h1>${t}</h1><p class="s">${s}</p>${body}`;
+const page = (t, s, body) => `<!doctype html><html lang="fr"><meta charset="utf-8"><title>${t}</title><style>${css}</style><p class="k">ESONOVA · Challenge Hiver</p><h1>${t}</h1><p class="s">${s}</p>${body}`;
 const q = (t, n = 2) => `<div class="q"><b>${t}</b>${'<div class="line"></div>'.repeat(n)}</div>`;
 const list = (items) => `<ul>${items.map((i) => `<li>${i}</li>`).join("")}</ul>`;
 const rows = (labels, cols, h) => labels.map((l) => `<tr style="height:${h}mm"><th>${l}</th>${"<td></td>".repeat(cols)}</tr>`).join("");
@@ -26,13 +26,13 @@ const box = (t) => `<div class="box"><p>${t}</p></div>`;
 const themes = ["Énergie au fil de la journée", "Présence : quand suis-je vraiment là ?", "Relation aux repas", "Mouvement ordinaire", "Récupération et réveils", "Autonomie : sais-je quoi faire quand ça se dérègle ?"];
 
 const docs = {
-  "carnet-de-route": page("Mon carnet de route", "Du 1er février au 2 mars 2027. Pour vous seul(e) : ni score, ni poids, ni information médicale.", `
+  "carnet-de-route": page("Mon carnet de route", "30 jours, à partir d'un lundi. Pour vous seul(e) : ni score, ni poids, ni information médicale.", `
 <h2>Mon point de départ</h2>${themes.map((t) => q(t)).join("")}
 <div class="pb"><h2 style="margin-top:0">Mon intention</h2>${q("Pendant ces 30 jours, j'aimerais…")}${q("Je lirai ma leçon…", 1)}${q("Les jours où tout déborde, je ferai seulement…", 1)}
 <h2>Ce qui me fait déjà du bien, et que je garde</h2>${'<div class="line"></div>'.repeat(3)}
-<h2>Ce qui ne changera pas en février</h2>${'<div class="line"></div>'.repeat(3)}
+<h2>Ce qui ne changera pas pendant ces 30 jours</h2>${'<div class="line"></div>'.repeat(3)}
 ${box("Un jour manqué ne se compense pas. Reprenez au jour en cours.")}</div>
-${[["Semaine 1 · Observer", "Ce que j'ai découvert"], ["Semaine 2 · Réguler", "Ce qui m'a aidé(e) à revenir à l'équilibre"], ["Semaine 3 · Consolider", "Une situation difficile, et ce que je prévois"], ["Semaine 4 · Pérenniser", "Le plan que je teste en mars"]].map(([t, a], i) => `<div class="${i % 2 ? "" : "pb"}"><h2 ${i % 2 ? "" : 'style="margin-top:0"'}>${t}</h2>${q(a)}${q("Facile :", 1)}${q("Difficile :", 1)}${q("Le geste que je garde :", 1)}${q("Notes libres", 3)}</div>`).join("")}
+${[["Semaine 1 · Observer", "Ce que j'ai découvert"], ["Semaine 2 · Réguler", "Ce qui m'a aidé(e) à revenir à l'équilibre"], ["Semaine 3 · Consolider", "Une situation difficile, et ce que je prévois"], ["Semaine 4 · Pérenniser", "Le plan que je teste le mois prochain"]].map(([t, a], i) => `<div class="${i % 2 ? "" : "pb"}"><h2 ${i % 2 ? "" : 'style="margin-top:0"'}>${t}</h2>${q(a)}${q("Facile :", 1)}${q("Difficile :", 1)}${q("Le geste que je garde :", 1)}${q("Notes libres", 3)}</div>`).join("")}
 <div class="pb"><h2 style="margin-top:0">Mon bilan des 30 jours</h2><table><tr><th style="width:48mm"></th><th>Au départ</th><th>Aujourd'hui</th></tr>${rows(themes, 2, 21)}</table>${q("Ce qui n'a pas changé")}${q("Ce dont je suis content(e)")}</div>
 <div class="pb"><h2 style="margin-top:0">Mon plan pour les 30 prochains jours</h2><table><tr><th style="width:28mm"></th><th>L'habitude</th><th>Après quoi ?</th><th>Version minimale</th></tr>${rows(["1", "2", "3, si j'en ai envie"], 3, 22)}</table>
 ${q("Mon soutien : une personne, un rendez-vous, une note")}${q("Si j'arrête pendant dix jours, je reprends par…")}${q("Je regarde où j'en suis le…", 1)}
@@ -64,6 +64,6 @@ for (const [name, html] of Object.entries(docs)) {
   await p.setContent(html);
   await p.evaluate(() => document.fonts.ready);
   await p.pdf({ path: path.join(out, `${name}.pdf`), preferCSSPageSize: true, printBackground: true, displayHeaderFooter: true, headerTemplate: "<span></span>",
-    footerTemplate: `<div style="font:7pt sans-serif;color:#666;width:100%;padding:0 16mm;display:flex;justify-content:space-between"><span>ESONOVA · Challenge Hiver 2027 · version 1</span><span class="pageNumber"></span></div>` });
+    footerTemplate: `<div style="font:7pt sans-serif;color:#666;width:100%;padding:0 16mm;display:flex;justify-content:space-between"><span>ESONOVA · Challenge Hiver · version 1</span><span class="pageNumber"></span></div>` });
 }
 await browser.close();
