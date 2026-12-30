@@ -1,3 +1,5 @@
+![Des chaussures de marche sur un chemin enneigé](/courses/challenge-hiver-2027/images/videos-mouvement.jpg)
+
 **Trois séances courtes, pour celles et ceux qui ont envie de plus d'intensité.**
 
 Commencez par la mobilité douce si vous reprenez. Remplacez les sauts par des pas, réduisez l'amplitude et faites des pauses. Douleur, vertige ou essoufflement inhabituel : arrêtez-vous.

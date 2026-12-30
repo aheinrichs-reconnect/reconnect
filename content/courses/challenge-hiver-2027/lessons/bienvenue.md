@@ -1,3 +1,5 @@
+![Une personne marche sur un sentier enneigé au lever du soleil](/courses/challenge-hiver-2027/images/bienvenue.jpg)
+
 **Objectif : savoir ce qui vous attend, et ce que personne n'attend de vous.**
 
 Comment allez-vous, vraiment, une fois les fêtes passées ?

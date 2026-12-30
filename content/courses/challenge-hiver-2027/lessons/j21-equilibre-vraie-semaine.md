@@ -1,3 +1,5 @@
+![Coucher de soleil sur un lac en hiver](/courses/challenge-hiver-2027/images/dimanche.jpg)
+
 *Dimanche 21 février 2027 · Repos et bilan*
 
 **La semaine idéale n'existe pas. La vôtre, si.**

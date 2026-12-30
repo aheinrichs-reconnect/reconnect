@@ -1,3 +1,5 @@
+![Un carnet ouvert, une tasse et des gants sur une table](/courses/challenge-hiver-2027/images/fiches-a-telecharger.jpg)
+
 **Quatre supports à imprimer ou à remplir à l'écran sur papier libre.**
 
 - [Carnet de route (PDF)](/cours/challenge-hiver-2027/fichiers/carnet-de-route.pdf) : point de départ, bilans du dimanche, bilan final et plan pour la suite.

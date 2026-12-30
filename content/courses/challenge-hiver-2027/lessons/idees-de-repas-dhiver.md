@@ -1,3 +1,5 @@
+![Un bol de soupe de lentilles et de courge avec du pain](/courses/challenge-hiver-2027/images/idees-de-repas-dhiver.jpg)
+
 **Des bases simples, à transformer selon vos goûts, votre faim et votre budget.**
 
 Les quantités sont laissées à votre appréciation. Remplacez librement ce que vous ne mangez pas, et vérifiez les étiquettes en cas d'allergie.

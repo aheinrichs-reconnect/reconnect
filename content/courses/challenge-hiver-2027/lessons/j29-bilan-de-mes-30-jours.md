@@ -1,3 +1,5 @@
+![Des perce-neige sortent de la neige qui fond](/courses/challenge-hiver-2027/images/jour-29.jpg)
+
 *Lundi 1er mars 2027 · Clôture*
 
 **Objectif : regarder honnêtement ce qui a bougé, et ce qui n'a pas bougé.**

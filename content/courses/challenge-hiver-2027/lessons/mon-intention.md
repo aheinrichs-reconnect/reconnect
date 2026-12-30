@@ -1,3 +1,5 @@
+![Un carnet ouvert, une tasse et des gants sur une table](/courses/challenge-hiver-2027/images/mon-intention.jpg)
+
 **Objectif : choisir une direction, puis un geste assez petit pour exister.**
 
 Combien de résolutions avez-vous déjà abandonnées parce qu'elles étaient trop grandes ? Ce n'est pas un manque de volonté. C'est souvent un problème de taille et de moment.

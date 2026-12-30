@@ -1,3 +1,5 @@
+![Coucher de soleil sur un lac en hiver](/courses/challenge-hiver-2027/images/dimanche.jpg)
+
 *Dimanche 14 février 2027 · Repos et bilan*
 
 **L'équilibre n'est pas un état. C'est un mouvement de retour.**

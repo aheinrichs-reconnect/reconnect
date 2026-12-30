@@ -1,3 +1,5 @@
+![Quatre pierres en équilibre au bord d'un ruisseau enneigé](/courses/challenge-hiver-2027/images/votre-securite-dabord.jpg)
+
 **Objectif : adapter le challenge à votre situation, et savoir quand demander de l'aide.**
 
 Qui connaît le mieux vos limites ? Vous, avec les professionnels qui vous suivent. Ce programme passe après.

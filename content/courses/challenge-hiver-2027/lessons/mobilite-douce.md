@@ -1,3 +1,5 @@
+![Une personne s'étire dans son salon, vue de dos](/courses/challenge-hiver-2027/images/mobilite-douce.jpg)
+
 **Une routine d'environ cinq minutes, sans matériel.**
 
 Restez dans une amplitude confortable et respirez normalement. Gardez un appui stable à portée de main. **Arrêtez en cas de douleur, de vertige ou d'essoufflement inhabituel.** Blessure, opération récente ou maladie : demandez d'abord un avis.

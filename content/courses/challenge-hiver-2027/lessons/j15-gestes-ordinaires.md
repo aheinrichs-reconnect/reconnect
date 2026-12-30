@@ -1,3 +1,5 @@
+![Deux mains tiennent une tasse chaude près d'une fenêtre](/courses/challenge-hiver-2027/images/lundi-1.jpg)
+
 *Lundi 15 février 2027 · Mental, pleine conscience*
 
 **Objectif : pratiquer sans ajouter une seule minute à votre journée.**

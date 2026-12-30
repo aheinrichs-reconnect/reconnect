@@ -1,3 +1,5 @@
+![Une personne s'étire dans son salon, vue de dos](/courses/challenge-hiver-2027/images/videos-yoga.jpg)
+
 **Une sélection de séances d'étirement et de relâchement.**
 
 Adaptez chaque posture, utilisez une chaise ou un coussin, et sautez ce qui ne vous convient pas. Une douleur ou un vertige ? Arrêtez. Grossesse, blessure ou problème de santé : demandez d'abord un avis.

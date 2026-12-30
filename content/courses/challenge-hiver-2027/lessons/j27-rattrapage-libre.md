@@ -1,3 +1,5 @@
+![Deux personnes marchent bras dessus, bras dessous dans la neige](/courses/challenge-hiver-2027/images/samedi.jpg)
+
 *Samedi 27 février 2027 · Temps libre*
 
 **Le dernier samedi du challenge vous appartient.**

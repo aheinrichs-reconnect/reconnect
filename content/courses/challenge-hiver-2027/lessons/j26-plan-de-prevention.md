@@ -1,3 +1,5 @@
+![Un carnet ouvert, une tasse et des gants sur une table](/courses/challenge-hiver-2027/images/vendredi-2.jpg)
+
 *Vendredi 26 février 2027 · Soins avisés et prévention*
 
 **Objectif : réunir vos habitudes, vos ressources et vos recours sur une seule page.**

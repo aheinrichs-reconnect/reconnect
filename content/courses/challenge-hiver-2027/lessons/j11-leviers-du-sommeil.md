@@ -1,3 +1,5 @@
+![Un fauteuil et une couverture dans la lumière d'une fin d'après-midi](/courses/challenge-hiver-2027/images/jeudi-2.jpg)
+
 *Jeudi 11 février 2027 · Sommeil et récupération*
 
 **Objectif : choisir un seul ajustement, le plus simple.**

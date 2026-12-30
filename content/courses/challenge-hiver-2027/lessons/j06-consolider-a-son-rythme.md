@@ -1,3 +1,5 @@
+![Deux personnes marchent bras dessus, bras dessous dans la neige](/courses/challenge-hiver-2027/images/samedi.jpg)
+
 *Samedi 6 février 2027 · Temps libre*
 
 **Rien de nouveau aujourd'hui.**

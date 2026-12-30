@@ -1,3 +1,5 @@
+![Une entrée avec un manteau, des chaussures de marche et un bol de fruits](/courses/challenge-hiver-2027/images/preparer-mon-environnement.jpg)
+
 **Objectif : rendre les bons gestes faciles avant de commencer.**
 
 Qu'est-ce qui décide de vos journées, votre volonté ou ce qui se trouve à portée de main ? Un livre posé sur l'oreiller se lit plus souvent qu'un livre rangé dans un carton. Préparer son environnement demande un petit effort une fois, plutôt que de la volonté tous les jours.

@@ -1,3 +1,5 @@
+![Un carnet ouvert, une tasse et des gants sur une table](/courses/challenge-hiver-2027/images/mon-point-de-depart.jpg)
+
 **Objectif : prendre une photo de votre quotidien, sans la retoucher.**
 
 Pourquoi regarder d'où l'on part ? Parce que dans 30 jours, votre mémoire aura déjà réécrit l'histoire. Quelques mots posés aujourd'hui vous aideront à voir ce qui a bougé, et ce qui n'a pas bougé.

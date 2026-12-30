@@ -1,3 +1,5 @@
+![Une personne assise sur un banc regarde un lac dans la brume](/courses/challenge-hiver-2027/images/videos-meditation.jpg)
+
 **Une sélection courte, pour varier les pratiques.**
 
 Une seule vidéo à la fois, quand vous en avez envie. Gardez les yeux ouverts, changez de point d'attention ou arrêtez si quelque chose ne vous convient pas. Si un exercice de souffle vous gêne, revenez à votre respiration naturelle.

@@ -1,3 +1,5 @@
+![Des chaises en cercle devant une fenêtre donnant sur des sapins enneigés](/courses/challenge-hiver-2027/images/coaching-seance-3.jpg)
+
 **Objectif : relier les quatre piliers dans une vraie semaine.**
 
 Quel petit changement en a entraîné un autre ? Une marche à midi, puis un repas plus calme. Une soirée sans écran, puis un matin moins raide. Parfois rien de tout cela, et c'est aussi intéressant.

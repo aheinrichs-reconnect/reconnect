@@ -1,3 +1,5 @@
+![Une personne s'étire dans son salon, vue de dos](/courses/challenge-hiver-2027/images/mercredi-2.jpg)
+
 *Mercredi 24 février 2027 · Activité physique*
 
 **Objectif : imaginer une semaine de mouvement que vous aurez envie de vivre.**

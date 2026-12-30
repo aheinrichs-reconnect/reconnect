@@ -1,3 +1,5 @@
+![Un bol de soupe de lentilles et de courge avec du pain](/courses/challenge-hiver-2027/images/mardi-2.jpg)
+
 *Mardi 23 février 2027 · Nutrition*
 
 **Objectif : prévoir deux solutions pour les jours où rien ne se passe comme prévu.**

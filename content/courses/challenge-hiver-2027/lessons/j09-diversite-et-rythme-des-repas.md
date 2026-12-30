@@ -1,3 +1,5 @@
+![Un bol de soupe de lentilles et de courge avec du pain](/courses/challenge-hiver-2027/images/mardi-2.jpg)
+
 *Mardi 9 février 2027 · Nutrition*
 
 **Objectif : ajouter une variété, et prendre un repas sans se presser.**

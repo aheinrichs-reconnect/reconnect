@@ -1,3 +1,5 @@
+![Des chaises en cercle devant une fenêtre donnant sur des sapins enneigés](/courses/challenge-hiver-2027/images/coaching-seance-4.jpg)
+
 **Objectif : faire le bilan et anticiper la suite.**
 
 Que garderez-vous quand plus personne ne vous enverra de leçon ?

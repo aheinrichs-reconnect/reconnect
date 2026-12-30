@@ -1,3 +1,5 @@
+![Une personne marche sur un sentier enneigé au lever du soleil](/courses/challenge-hiver-2027/images/comment-fonctionne-le-challenge.jpg)
+
 **Objectif : comprendre le rythme en quelques minutes.**
 
 Et si vous n'aviez pas à vous demander chaque matin par où commencer ? Le programme garde le même rythme toutes les semaines.
@@ -15,6 +17,8 @@ Et si vous n'aviez pas à vous demander chaque matin par où commencer ? Le prog
 | 3. Consolider | Relier les pratiques et installer des habitudes | 15 au 21 février |
 | 4. Pérenniser | Construire un équilibre personnel réaliste | 22 au 28 février |
 | Clôture | Faire le bilan et préparer la suite | 1er et 2 mars |
+
+<figure class="schema" style="margin:32px 0;overflow-x:auto"><svg viewBox="0 0 760 330" width="100%" role="img" aria-label="Quatre semaines, une marche à la fois. Chaque semaine s’appuie sur la précédente" style="font-family:inherit;display:block;min-width:600px;background:#f7f3ee;border-radius:16px"><text font-size="18" font-weight="600" fill="#976A4E" text-anchor="middle"><tspan x="380" y="40.0">QUATRE SEMAINES, UNE MARCHE À LA FOIS</tspan></text><text font-size="15" font-weight="400" fill="#5b4a3d" text-anchor="middle"><tspan x="380" y="68.0">Chaque semaine s’appuie sur la précédente</tspan></text><rect x="30" y="215" width="166" height="85" rx="10" fill="#fff" stroke="#6e8d82" stroke-width="2"/><text font-size="17.5" font-weight="600" fill="#1c1108" text-anchor="middle"><tspan x="113" y="249.0">Observer</tspan></text><text font-size="14.5" font-weight="400" fill="#4a3a2e" text-anchor="middle"><tspan x="113" y="275.0">1er au 7 février</tspan></text><rect x="208" y="180" width="166" height="120" rx="10" fill="#fff" stroke="#F7B736" stroke-width="2"/><text font-size="17.5" font-weight="600" fill="#1c1108" text-anchor="middle"><tspan x="291" y="214.0">Réguler</tspan></text><text font-size="14.5" font-weight="400" fill="#4a3a2e" text-anchor="middle"><tspan x="291" y="240.0">8 au 14 février</tspan></text><rect x="386" y="145" width="166" height="155" rx="10" fill="#fff" stroke="#C4704A" stroke-width="2"/><text font-size="17.5" font-weight="600" fill="#1c1108" text-anchor="middle"><tspan x="469" y="179.0">Consolider</tspan></text><text font-size="14.5" font-weight="400" fill="#4a3a2e" text-anchor="middle"><tspan x="469" y="205.0">15 au 21 février</tspan></text><rect x="564" y="110" width="166" height="190" rx="10" fill="#fff" stroke="#976A4E" stroke-width="2"/><text font-size="17.5" font-weight="600" fill="#1c1108" text-anchor="middle"><tspan x="647" y="144.0">Pérenniser</tspan></text><text font-size="14.5" font-weight="400" fill="#4a3a2e" text-anchor="middle"><tspan x="647" y="170.0">22 au 28 février</tspan></text></svg></figure>
 
 #### Une journée type
 

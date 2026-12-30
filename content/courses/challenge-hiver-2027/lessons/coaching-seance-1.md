@@ -1,3 +1,5 @@
+![Des chaises en cercle devant une fenêtre donnant sur des sapins enneigés](/courses/challenge-hiver-2027/images/coaching-seance-1.jpg)
+
 **Objectif : faire connaissance et choisir une première action.**
 
 Qu'est-ce qui change quand on dit son intention à voix haute ? Elle devient un peu plus réelle.

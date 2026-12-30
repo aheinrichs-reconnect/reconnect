@@ -1,3 +1,5 @@
+![Une personne assise sur un banc regarde un lac dans la brume](/courses/challenge-hiver-2027/images/lundi-2.jpg)
+
 *Lundi 22 février 2027 · Mental, pleine conscience*
 
 **Objectif : choisir une pratique que vous aurez envie de refaire.**

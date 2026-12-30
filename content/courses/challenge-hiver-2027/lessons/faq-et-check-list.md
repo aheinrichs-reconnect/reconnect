@@ -1,3 +1,5 @@
+![Une entrée avec un manteau, des chaussures de marche et un bol de fruits](/courses/challenge-hiver-2027/images/faq-et-check-list.jpg)
+
 **Objectif : lever les derniers doutes, puis commencer.**
 
 #### Faut-il être sportif, ou savoir méditer ?

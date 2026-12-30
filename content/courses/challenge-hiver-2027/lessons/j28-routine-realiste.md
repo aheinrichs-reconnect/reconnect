@@ -1,3 +1,5 @@
+![Coucher de soleil sur un lac en hiver](/courses/challenge-hiver-2027/images/dimanche.jpg)
+
 *Dimanche 28 février 2027 · Repos et bilan*
 
 **Un petit plan, écrit au crayon.**

@@ -1,3 +1,5 @@
+![Des chaises en cercle devant une fenêtre donnant sur des sapins enneigés](/courses/challenge-hiver-2027/images/agenda-coaching-et-communaute.jpg)
+
 **Objectif : savoir où trouver quoi, et noter les rendez-vous.**
 
 De quel soutien avez-vous besoin pour tenir un mois ? Certains aiment avancer seuls. D'autres ont besoin d'entendre qu'ils ne sont pas les seuls à avoir mangé debout devant le frigo. Les deux sont prévus.

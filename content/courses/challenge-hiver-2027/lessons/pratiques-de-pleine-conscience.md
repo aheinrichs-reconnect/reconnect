@@ -1,3 +1,5 @@
+![Deux mains tiennent une tasse chaude près d'une fenêtre](/courses/challenge-hiver-2027/images/pratiques-de-pleine-conscience.jpg)
+
 **Six pratiques courtes, à piocher selon le moment.**
 
 Gardez les yeux ouverts si vous préférez. Changez de pratique ou arrêtez dès que vous le souhaitez.

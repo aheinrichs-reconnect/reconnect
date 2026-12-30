@@ -1,3 +1,5 @@
+![Quatre pierres en équilibre au bord d'un ruisseau enneigé](/courses/challenge-hiver-2027/images/vendredi-1.jpg)
+
 *Vendredi 19 février 2027 · Soins avisés et prévention*
 
 **Objectif : enlever un obstacle plutôt que d'ajouter une règle.**

@@ -1,3 +1,5 @@
+![Un fauteuil et une couverture dans la lumière d'une fin d'après-midi](/courses/challenge-hiver-2027/images/detente-et-micro-repos.jpg)
+
 **Un texte à lire lentement, à faire lire, ou à enregistrer avec votre propre voix.**
 
 Installez-vous dans un endroit sûr, jamais au volant. Comptez cinq à huit minutes. Vous pouvez garder les yeux ouverts et arrêter quand vous voulez.
