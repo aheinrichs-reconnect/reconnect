@@ -6,6 +6,8 @@
 
 Essayez de ne pas penser à un ours blanc. Alors ?
 
+<img src="/courses/challenge-hiver/images/meditation.jpg" alt="Qu'est-ce que la méditation ? Une personne vue de dos regarde l'horizon" style="max-width:min(100%,560px)">
+
 Beaucoup de gens arrêtent la méditation parce qu'ils « n'arrivent pas à faire le vide ». Bonne nouvelle : personne n'y arrive, et ce n'est pas le but.
 
 #### Trois niveaux à distinguer
