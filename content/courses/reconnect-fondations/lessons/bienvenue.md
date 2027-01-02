@@ -1,32 +1,57 @@
-Bienvenue dans **RECONNECT Fondations**.
+Bienvenue dans **RECONNECT Fondation**.
 
-Si vous êtes ici, c'est que vous avez décidé de prendre du temps pour vous. Peut-être que le quotidien vous semble chargé, que les pensées tournent en boucle ou que vous réagissez en pilote automatique. C'est normal : c'est ainsi que fonctionne notre cerveau. Et c'est un bon point de départ.
+Vous avez choisi de prendre un temps de recul sur votre façon de fonctionner, en particulier lorsque la pression monte. Pendant ce parcours, vous apprendrez à reconnaître vos réactions automatiques, à reprendre le contrôle de votre attention et à mobiliser des pensées plus stratégiques pour choisir vos réponses.
+
+L'objectif n'est pas de ne plus jamais rencontrer de difficulté. C'est de développer progressivement de nouveaux réflexes pour vous adapter, collaborer et performer dans la durée, sans vous épuiser. Chaque séance associe compréhension, expérimentation et application dans votre quotidien. Nous avancerons ensemble, un pas à la fois.
 
 ![](/courses/reconnect-fondations/images/cover.jpg)
 
-#### Ce qui vous attend
+#### La méthode : le RECONNECT Operating System
 
-Pendant 8 séances, nous allons avancer ensemble, une étape après l'autre :
+Tout le parcours s'appuie sur trois étapes simples, que vous pourrez utiliser en quelques secondes dans une situation réelle :
 
-- **Observer** vos pensées automatiques, sans jugement.
-- **Retrouver le calme** grâce à des outils simples qui vous ramènent au moment présent.
-- **Reconnaître votre Juge** et ses complices, les Saboteurs, ces voix intérieures qui créent du stress et des réactions automatiques.
-- **Activer le Sage**, la partie de vous qui voit plus clair, avec ses 5 pouvoirs : Empathie, Exploration, Innovation, Navigation et Activation.
-- **Choisir des pensées stratégiques**, celles qui servent vraiment vos objectifs, et passer à l'action avec clarté et confiance, dans votre vie personnelle comme professionnelle.
+<figure class="schema" style="margin:32px 0;overflow-x:auto"><svg viewBox="0 0 760 405" width="100%" role="img" aria-label="Le RECONNECT Operating System" style="font-family:inherit;display:block;min-width:600px;background:#f7f3ee;border-radius:16px"><text x="380" y="40" font-size="15" fill="#976A4E" font-weight="600" text-anchor="middle"><tspan x="380" dy="0.0">LE RECONNECT OPERATING SYSTEM</tspan></text><text x="380" y="62" font-size="13" fill="#6b5a4d" font-weight="400" text-anchor="middle"><tspan x="380" dy="0.0">Le fil rouge de chaque séance, à utiliser en quelques secondes</tspan></text><rect x="25" y="85" width="220" height="215" rx="14" fill="#fff" stroke="#C4704A" stroke-width="1.8"/><circle cx="135" cy="128" r="26" fill="#fff" stroke="#C4704A" stroke-width="1.5"/><g transform="translate(107.7,100.7) scale(2.275)" fill="none" stroke="#C4704A" stroke-width="0.77" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></g><text x="135" y="180" font-size="12.5" fill="#C4704A" font-weight="700" text-anchor="middle"><tspan x="135" dy="0.0">1 · SABOTEURS</tspan></text><text x="135" y="204" font-size="17" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="135" dy="0.0">Identifier</tspan></text><text x="135" y="236" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="135" dy="0.0">Je reconnais mes réactions</tspan><tspan x="135" dy="16.9">automatiques. Je distingue</tspan><tspan x="135" dy="16.9">les faits de mon interprétation.</tspan></text><line x1="249" y1="192" x2="266" y2="192" stroke="#976A4E" stroke-width="2" stroke-linecap="round"/><path d="M257.9 195.9L266 192L257.9 188.1" fill="none" stroke="#976A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="270" y="85" width="220" height="215" rx="14" fill="#fff" stroke="#6e8d82" stroke-width="1.8"/><circle cx="380" cy="128" r="26" fill="#fff" stroke="#6e8d82" stroke-width="1.5"/><g transform="translate(352.7,100.7) scale(2.275)" fill="none" stroke="#6e8d82" stroke-width="0.77" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></g><text x="380" y="180" font-size="12.5" fill="#6e8d82" font-weight="700" text-anchor="middle"><tspan x="380" dy="0.0">2 · REPRISE DE CONTRÔLE</tspan></text><text x="380" y="204" font-size="17" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="380" dy="0.0">Reconnecter</tspan></text><text x="380" y="236" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="380" dy="0.0">Je redirige mon attention</tspan><tspan x="380" dy="16.9">(une Rep) et je crée l'espace</tspan><tspan x="380" dy="16.9">pour ne pas subir ma réaction.</tspan></text><line x1="494" y1="192" x2="511" y2="192" stroke="#976A4E" stroke-width="2" stroke-linecap="round"/><path d="M502.9 195.9L511 192L502.9 188.1" fill="none" stroke="#976A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="515" y="85" width="220" height="215" rx="14" fill="#fff" stroke="#F7B736" stroke-width="1.8"/><circle cx="625" cy="128" r="26" fill="#fff" stroke="#F7B736" stroke-width="1.5"/><g transform="translate(597.7,100.7) scale(2.275)" fill="none" stroke="#F7B736" stroke-width="0.77" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-4 0-8-2-9-6 3 0 5 1 6 2M12 20c4 0 8-2 9-6-3 0-5 1-6 2M12 20c-2-2-4-5-4-9 2 1 3 2 4 4M12 20c2-2 4-5 4-9-2 1-3 2-4 4M12 15c-1-3-1-7 0-11 1 4 1 8 0 11z"/></g><text x="625" y="180" font-size="12.5" fill="#F7B736" font-weight="700" text-anchor="middle"><tspan x="625" dy="0.0">3 · PENSÉES STRATÉGIQUES</tspan></text><text x="625" y="204" font-size="17" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="625" dy="0.0">Choisir</tspan></text><text x="625" y="236" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="625" dy="0.0">Je mobilise le pouvoir du Sage</tspan><tspan x="625" dy="16.9">le plus utile et je choisis</tspan><tspan x="625" dy="16.9">une réponse constructive.</tspan></text><rect x="25" y="320" width="710" height="62" rx="14" fill="#1c1108" stroke="#1c1108" stroke-width="1.5"/><text x="380" y="347" font-size="14" fill="#F7B736" font-weight="700" text-anchor="middle"><tspan x="380" dy="0.0">PERFORMANCE DURABLE</tspan></text><text x="380" y="369" font-size="13.5" fill="#f7f3ee" font-weight="400" text-anchor="middle"><tspan x="380" dy="0.0">S'adapter. Collaborer. Performer. Durablement, sans s'épuiser.</tspan></text></svg></figure>
 
-Ce programme s'appuie sur **Positive Intelligence (PQ)**, une méthode développée par Shirzad Chamine à partir des neurosciences et de la psychologie positive, qui entraîne trois muscles mentaux : intercepter ses Saboteurs, le contrôle de soi et le Sage.
+1. **Saboteurs : identifier.** Je reconnais les pensées, les émotions et les comportements automatiques qui influencent ma réaction.
+2. **Reprise de contrôle : reconnecter.** Je redirige volontairement mon attention pour ne pas subir automatiquement ma réaction.
+3. **Pensées stratégiques : choisir.** Je mobilise les pouvoirs du Sage les plus utiles et je choisis une réponse constructive.
+
+Les pensées stratégiques ne sont pas une pensée purement rationnelle, ni une pensée positive forcée. Elles réunissent l'empathie, la curiosité, la créativité, le discernement et la capacité à agir.
+
+#### Les 8 séances
+
+1. **Mon point de départ.** J'observe mes réactions automatiques et je choisis la situation que je veux travailler.
+2. **Reprendre le contrôle de mon attention.** Je découvre le Self-Command et les Reps.
+3. **À la rencontre de mon Juge.** Je repère la voix qui juge et critique.
+4. **Comprendre mes Saboteurs.** J'approfondis mes deux Saboteurs prioritaires.
+5. **Changer de regard : l'empathie.** Je découvre le Sage et je porte un regard plus juste sur moi et sur les autres.
+6. **Explorer et innover.** J'apprends à accepter ou à transformer une situation, avec curiosité et créativité.
+7. **Passer à l'action.** Je clarifie le prochain pas utile et j'anticipe mes Saboteurs.
+8. **Performer avec intention.** Je choisis ma direction et j'installe une pratique durable.
+
+Après la séance 8, un **bilan final** vous permet de faire le point en autonomie et de choisir la suite.
+
+#### Comprendre, s'entraîner, appliquer
+
+<figure class="schema" style="margin:32px 0;overflow-x:auto"><svg viewBox="0 0 760 255" width="100%" role="img" aria-label="Comprendre, s'entraîner, appliquer, intégrer" style="font-family:inherit;display:block;min-width:600px;background:#f7f3ee;border-radius:16px"><text x="380" y="40" font-size="15" fill="#976A4E" font-weight="600" text-anchor="middle"><tspan x="380" dy="0.0">VOTRE EXPÉRIENCE RECONNECT</tspan></text><rect x="25" y="65" width="160" height="165" rx="14" fill="#fff" stroke="#ede6df" stroke-width="1.5"/><circle cx="105" cy="106" r="24" fill="#fff" stroke="#6e8d82" stroke-width="1.5"/><g transform="translate(79.8,80.8) scale(2.100)" fill="none" stroke="#6e8d82" stroke-width="0.84" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15zM20 17v5H6.5A2.5 2.5 0 0 1 4 19.5"/></g><text x="105" y="156" font-size="15" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="105" dy="0.0">Comprendre</tspan></text><text x="105" y="182" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="105" dy="0.0">La plateforme :</tspan><tspan x="105" dy="16.9">concepts et fiches</tspan></text><line x1="188" y1="148" x2="204" y2="148" stroke="#976A4E" stroke-width="2" stroke-linecap="round"/><path d="M195.9 151.9L204 148L195.9 144.1" fill="none" stroke="#976A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="207" y="65" width="160" height="165" rx="14" fill="#fff" stroke="#ede6df" stroke-width="1.5"/><circle cx="287" cy="106" r="24" fill="#fff" stroke="#976A4E" stroke-width="1.5"/><g transform="translate(261.8,80.8) scale(2.100)" fill="none" stroke="#976A4E" stroke-width="0.84" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"/></g><text x="287" y="156" font-size="15" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="287" dy="0.0">S'entraîner</tspan></text><text x="287" y="182" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="287" dy="0.0">L'application :</tspan><tspan x="287" dy="16.9">les Reps au quotidien</tspan></text><line x1="370" y1="148" x2="386" y2="148" stroke="#976A4E" stroke-width="2" stroke-linecap="round"/><path d="M377.9 151.9L386 148L377.9 144.1" fill="none" stroke="#976A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="389" y="65" width="160" height="165" rx="14" fill="#fff" stroke="#ede6df" stroke-width="1.5"/><circle cx="469" cy="106" r="24" fill="#fff" stroke="#C4704A" stroke-width="1.5"/><g transform="translate(443.8,80.8) scale(2.100)" fill="none" stroke="#C4704A" stroke-width="0.84" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></g><text x="469" y="156" font-size="15" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="469" dy="0.0">Appliquer</tspan></text><text x="469" y="182" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="469" dy="0.0">Les 8 séances</tspan><tspan x="469" dy="16.9">de coaching</tspan></text><line x1="552" y1="148" x2="568" y2="148" stroke="#976A4E" stroke-width="2" stroke-linecap="round"/><path d="M559.9 151.9L568 148L559.9 144.1" fill="none" stroke="#976A4E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="571" y="65" width="160" height="165" rx="14" fill="#fff" stroke="#ede6df" stroke-width="1.5"/><circle cx="651" cy="106" r="24" fill="#fff" stroke="#F7B736" stroke-width="1.5"/><g transform="translate(625.8,80.8) scale(2.100)" fill="none" stroke="#F7B736" stroke-width="0.84" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10M12 20v-8M12 12c0-4-3-6-7-6 0 4 3 6 7 6zM12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/></g><text x="651" y="156" font-size="15" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="651" dy="0.0">Intégrer</tspan></text><text x="651" y="182" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="651" dy="0.0">Votre routine</tspan><tspan x="651" dy="16.9">et votre bilan</tspan></text></svg></figure>
+
+- **Comprendre** : sur cette plateforme, chaque séance a son cours et ses fiches.
+- **S'entraîner** : avec les Reps, de courts exercices d'attention à pratiquer chaque jour, notamment dans l'application RECONNECT.
+- **Appliquer** : pendant les séances de coaching de 60 minutes, sur vos situations réelles.
+
+Deux formes de pratique se complètent tout au long du parcours :
+
+- **Les RECONNECT Reps** entraînent la reprise de contrôle : quelques secondes d'attention portée à une sensation physique, répétées sans jugement.
+- **RECONNECT en action** consiste à appliquer le réflexe de la semaine dans votre quotidien : repérer un automatisme, reconnaître ce repérage, puis amorcer une autre réponse.
 
 #### Comment utiliser ce cours
 
-Chaque séance se compose de deux éléments :
-
-1. **La fiche théorique**, présentée ici sous forme de cours. Vous pouvez aussi la télécharger en PDF pour la garder sous la main.
-2. **La fiche pratique**, à télécharger et à remplir. C'est là que le travail se fait vraiment : prenez le temps de l'imprimer ou de la remplir sur votre écran, et revenez-y pendant la semaine.
+Chaque séance suit la même structure : l'objectif, l'essentiel à comprendre, une courte expérience, le réflexe RECONNECT en action, votre pratique de la semaine et la fiche pratique à télécharger. Vous n'avez pas besoin de tout maîtriser avant de pratiquer : on apprend aussi en expérimentant.
 
 Avancez à votre rythme. Il n'y a pas de bonne ou de mauvaise réponse, seulement votre expérience.
 
-> Chaque pas compte. Même les plus petits.
+*RECONNECT s'appuie notamment sur les principes de Positive Intelligence®, développés par Shirzad Chamine, et sur l'approche de coaching d'Alexandre Heinrichs. Le coaching n'est pas un traitement médical ou psychothérapeutique : si vous traversez des difficultés qui dépassent ce cadre, n'hésitez pas à rechercher un soutien adapté.*
 
-Je suis là pour vous accompagner. Belle découverte !
+Je suis là pour vous accompagner.
 
 *Alexandre*

@@ -12,7 +12,24 @@ import { marked } from "marked";
  * :::row            images côte à côte
  * ![](a.png) ![](b.png)
  * :::
+ *
+ * :::histoire Titre  encart « Une histoire pour changer de regard »
+ * ...récit, lien, question...
+ * :::
+ *
+ * :::pratique        encart « Ma pratique de la semaine » (titre facultatif)
+ * ...
+ * :::
  */
+const ENCARTS: Record<string, string> = {
+  histoire: "Une histoire pour changer de regard",
+  pratique: "Ma pratique de la semaine",
+};
+
+function escapeHtml(text: string): string {
+  return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+
 export function renderLesson(source: string): string {
   const lines = source.split("\n");
   const out: string[] = [];
@@ -44,6 +61,17 @@ export function renderLesson(source: string): string {
       for (i++; i < lines.length && lines[i].trim() !== ":::"; i++) inner.push(lines[i]);
       const images = inner.join(" ").match(/!\[[^\]]*\]\([^)]+\)/g) ?? [];
       out.push(`<div class="image-row">${images.map((img) => md(img)).join("")}</div>`);
+    } else if (/^:::(histoire|pratique)(\s|$)/.test(line)) {
+      flush();
+      const kind = line.slice(3).split(/\s/)[0];
+      const heading = line.slice(3 + kind.length).trim();
+      const inner: string[] = [];
+      for (i++; i < lines.length && lines[i].trim() !== ":::"; i++) inner.push(lines[i]);
+      out.push(
+        `<aside class="encart encart-${kind}"><p class="encart-label">${ENCARTS[kind]}</p>` +
+          (heading ? `<h4>${escapeHtml(heading)}</h4>` : "") +
+          `${md(inner.join("\n"))}</aside>`,
+      );
     } else {
       buffer.push(lines[i]);
     }

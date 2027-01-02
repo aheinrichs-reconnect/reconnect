@@ -200,6 +200,14 @@ a { color: var(--brun); }
 .prose img { display: block; max-width: 100%; height: auto; margin: 24px auto; }
 .prose em { color: var(--brun); }
 .prose blockquote { margin: 24px 0; padding: 4px 24px; border-left: 3px solid var(--or); }
+.encart { margin: 36px 0; padding: 28px 32px 12px; border-radius: 16px; background: #fff; border: 1px solid var(--border); }
+.encart-label { margin: 0 0 6px !important; font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }
+.encart h4 { margin: 0 0 14px !important; }
+.encart-histoire { background: var(--sable); border-left: 4px solid var(--or); }
+.encart-histoire .encart-label { color: var(--brun); }
+.encart-pratique { border-left: 4px solid var(--teal); }
+.encart-pratique .encart-label { color: var(--teal); }
+@media (max-width: 640px) { .encart { padding: 20px 18px 6px; margin: 28px 0; } }
 .prose hr { border: 0; border-top: 1px solid var(--border); margin: 40px 0; }
 
 .split {

@@ -1,53 +1,52 @@
-Vous avez terminé les 8 séances. Il est temps d'envisager la suite de votre parcours.
+Ce bilan prolonge la séance 8. Vous pouvez le faire en autonomie, ou l'apporter à votre dernière séance de coaching. Il vous aide à célébrer le chemin parcouru et à choisir la suite.
 
-#### Ce que vous avez accompli
+#### Ce que vous avez découvert et commencé à appliquer
 
-Vous avez déjà franchi une étape essentielle.
+Le col n'est pas une ligne d'arrivée : c'est une étape, d'où l'on voit plus loin.
 
-1. **Intercepter vos Saboteurs.** Vous avez pris conscience de vos pensées automatiques et de leur impact.
-2. **Reprendre le contrôle.** Vous avez développé votre Self-Command et renforcé votre capacité à choisir votre réponse.
-3. **Activer le Sage.** Vous avez expérimenté les 5 super-pouvoirs et appris à choisir des pensées stratégiques : Empathie, Exploration, Innovation, Navigation et Activation.
-4. **Créer du mouvement.** Vous passez plus facilement à l'action avec clarté et confiance.
+1. **Identifier vos Saboteurs.** Vous repérez plus facilement le Juge et vos deux Saboteurs prioritaires, et leur impact.
+2. **Reprendre le contrôle.** Vous avez développé votre Self-Command avec les Reps, et votre capacité à créer de l'espace avant de répondre.
+3. **Choisir des pensées stratégiques.** Vous avez expérimenté les cinq pouvoirs du Sage : Empathie, Exploration, Innovation, Activation et Navigation.
+4. **Créer du mouvement.** Vous identifiez plus facilement le prochain pas utile.
 
 #### Ce qui s'ouvre à vous
 
 :::split
-Avec ces nouveaux réflexes, vous avez maintenant :
+Avec ces nouveaux réflexes, vous pouvez viser :
 
-- plus de choix ;
-- plus d'impact ;
-- plus de liberté ;
-- une énergie plus stable ;
-- une vie plus alignée avec ce qui compte vraiment.
+- plus de choix dans vos réponses ;
+- des collaborations plus constructives ;
+- une énergie mieux préservée ;
+- des décisions plus alignées avec ce qui compte pour vous.
+
+Ces progrès se construisent dans la durée, et varient selon les situations.
 :::image
 ![](/courses/reconnect-fondations/images/final-panorama.jpg)
 :::
 
-#### Ce que vous observez aujourd'hui
+#### Relire mon point de départ
 
-Prenez un moment pour reconnaître vos progrès.
+Reprenez votre phrase d'intention et votre Progress Check de départ.
 
 - Qu'est-ce qui a le plus changé pour vous ?
 - Quelles nouvelles qualités voyez-vous chez vous ?
-- Quels sont les bénéfices concrets dans votre vie personnelle et/ou professionnelle ?
+- Quels bénéfices concrets observez-vous dans votre vie personnelle ou professionnelle ?
+- Qu'est-ce qui reste difficile, et que voulez-vous continuer à développer ?
 
-#### Ce qui compte vraiment pour la suite
+#### Mon plan d'intégration
 
-Explorez ce qui veut maintenant plus d'attention dans votre vie.
-
-- Quels sont les domaines où vous souhaitez continuer à progresser ? (leadership, carrière, relations, santé, équilibre, transition, impact…)
-- Quels sont vos prochains défis ou opportunités ?
-- Qu'est-ce qui vous motive le plus pour la suite ?
-- Quelle version de vous souhaitez-vous incarner dans les prochains mois ?
+- **1 à 3 prochaines actions** concrètes.
+- **Un rythme de pratique réaliste** : les Reps et le réflexe RECONNECT en action que vous gardez.
+- **Un soutien** : une personne de confiance, un groupe, ou un accompagnement.
 
 #### Pistes pour la suite
 
-Plusieurs suites sont possibles.
+Plusieurs suites sont possibles, selon vos besoins :
 
-- **Approfondir la pratique** : intégrer plus profondément les outils RECONNECT dans votre quotidien et renforcer vos nouveaux réflexes.
-- **Explorer un nouveau chapitre** : clarifier et préparer une transition (professionnelle, personnelle, retraite, retour après une absence…).
+- **Approfondir la pratique** : intégrer plus profondément les outils RECONNECT dans votre quotidien.
+- **Aller plus loin avec les applications RECONNECT**, disponibles après Fondation : **REFOCUS** (valeurs, forces, direction), **REBUILD** (adaptation et transitions), **RECHARGE** (ressources et énergie durable).
 - **Travailler en collectif** : partager et mettre en pratique avec une équipe ou un groupe de pairs.
-- **Vivre une expérience** : rando-coaching, journée au vert ou retraite immersive (Villars, Bintan…) pour prendre de la hauteur et accélérer votre progression.
+- **Vivre une expérience** : rando-coaching, journée au vert ou retraite immersive (Villars, Bintan…) pour prendre de la hauteur.
 
 #### RECONNECT Mastery : le prochain niveau
 
@@ -63,8 +62,8 @@ Pour aller plus loin :
 
 > La fin de ce parcours n'est pas une fin, mais le début d'une nouvelle étape.
 
-#### Mes prochains pas
+#### Ma fiche finale
 
-Quelles sont vos 1 à 3 intentions concrètes pour la suite ? Notez-les dans la fiche finale.
+Notez vos 1 à 3 intentions concrètes pour la suite dans la fiche finale.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf" download>Télécharger la fiche finale (PDF)</a></p>
