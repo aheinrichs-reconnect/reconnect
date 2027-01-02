@@ -1,18 +1,10 @@
 Le Sage est la part de nous qui regarde la difficulté avec lucidité, puis cherche la réponse la plus utile. C'est de lui que viennent nos pensées stratégiques. Ses cinq pouvoirs peuvent être mobilisés dans n'importe quel ordre : un ou deux suffisent souvent.
 
-1. Empathie
-2. Exploration
-3. Innovation
-4. Navigation
-5. Activation
+Cliquez sur un pouvoir pour ouvrir sa fiche.
 
 Avant tout, la **perspective du Sage** : toute situation peut être transformée en cadeau ou en opportunité (séance 6). Face à une difficulté, le Sage choisit d'accepter, en retrouvant la paix, ou de transformer, en cherchant un cadeau de connaissance, de force ou d'inspiration.
 
----
-
-### 1. Empathie
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:150px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/pouvoir-empathie.png" alt="Empathie" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/pouvoir-empathie.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">1. Empathie</strong><br><span style="font-size:14px;color:#4a3b30">Se connecter aux besoins et aux ressentis, les siens et ceux des autres.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Ce que c'est.** Se connecter aux besoins et aux ressentis, les siens et ceux des autres. Son essence est l'amour au sens large : de l'appréciation à la gratitude, la compassion, l'empathie et l'amour.
 
@@ -26,11 +18,9 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 
 *Voir la séance 5.*
 
----
+</details>
 
-### 2. Exploration
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:150px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/pouvoir-exploration.png" alt="Exploration" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/pouvoir-exploration.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">2. Exploration</strong><br><span style="font-size:14px;color:#4a3b30">Comprendre la situation avec curiosité, sans juger, comme un explorateur ou une exploratrice qui découvre un territoire.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Ce que c'est.** Comprendre la situation avec curiosité, sans juger, comme un explorateur ou une exploratrice qui découvre un territoire.
 
@@ -45,11 +35,9 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 
 *Voir la séance 6.*
 
----
+</details>
 
-### 3. Innovation
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:150px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/pouvoir-innovation.png" alt="Innovation" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/pouvoir-innovation.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">3. Innovation</strong><br><span style="font-size:14px;color:#4a3b30">Imaginer de nouvelles options avant de choisir, avec l'état d'esprit du « oui, et… ».</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Ce que c'est.** Imaginer de nouvelles options avant de choisir, avec l'état d'esprit du « oui, et… ». Trois règles : générer avant d'évaluer, chaque idée est utile à au moins 10 %, ne pas trop réfléchir.
 
@@ -64,11 +52,9 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 
 *Voir la séance 6.*
 
----
+</details>
 
-### 4. Navigation
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:150px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/pouvoir-navigation.png" alt="Navigation" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/pouvoir-navigation.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">4. Navigation</strong><br><span style="font-size:14px;color:#4a3b30">Prendre du recul pour voir l'essentiel, rester aligné(e) avec ses valeurs et choisir une direction qui a du sens à long terme.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Ce que c'est.** Prendre du recul pour voir l'essentiel, rester aligné(e) avec ses valeurs et choisir une direction qui a du sens à long terme.
 
@@ -82,11 +68,9 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 
 *Voir la séance 7.*
 
----
+</details>
 
-### 5. Activation
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:150px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/pouvoir-activation.png" alt="Activation" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/pouvoir-activation.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">5. Activation</strong><br><span style="font-size:14px;color:#4a3b30">Passer à l'action avec calme, lucidité et confiance.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Ce que c'est.** Passer à l'action avec calme, lucidité et confiance. C'est le pouvoir qui orchestre les autres : il décide, à chaque instant, de quoi la situation a besoin.
 
@@ -99,5 +83,7 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 - Quel Saboteur pourrait interférer, et quelle réponse je prépare ?
 
 *Voir la séance 7.*
+
+</details>
 
 <p style="font-size:12px;color:#9a8b7e;margin-top:32px">Illustrations : Positive Intelligence®.</p>
