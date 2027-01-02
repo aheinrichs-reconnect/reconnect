@@ -26,8 +26,8 @@ Les pensées stratégiques ne sont pas une pensée purement rationnelle, ni une 
 4. **Comprendre mes Saboteurs.** J'approfondis mes deux Saboteurs prioritaires.
 5. **Changer de regard : l'empathie.** Je découvre le Sage et je porte un regard plus juste sur moi et sur les autres.
 6. **Explorer et innover.** J'apprends à accepter ou à transformer une situation, avec curiosité et créativité.
-7. **Passer à l'action.** Je clarifie le prochain pas utile et j'anticipe mes Saboteurs.
-8. **Performer avec intention.** Je choisis ma direction et j'installe une pratique durable.
+7. **Choisir ma direction et passer à l'action.** Je reviens à ce qui compte vraiment, puis je clarifie le prochain pas utile.
+8. **Performer avec intention.** Je fais la synthèse, je mesure le chemin parcouru et j'installe une pratique durable.
 
 Après la séance 8, un **bilan final** vous permet de faire le point en autonomie et de choisir la suite.
 

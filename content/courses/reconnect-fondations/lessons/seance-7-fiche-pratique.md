@@ -8,7 +8,14 @@ Des premiers pas, petits et suffisants, pour avancer de façon durable.
 
 Quelle est la situation, le défi ou l'objectif sur lequel je souhaite passer à l'action ?
 
-#### 2. Qu'est-ce qui me freine ?
+#### 2. Ce qui compte vraiment
+
+Avant d'agir, je prends un peu de hauteur (Navigation) :
+
+- Qu'est-ce qui est vraiment important pour moi dans cette situation ?
+- Si je regarde ce choix avec dix années de recul, de quoi aimerais-je être fier ou fière ?
+
+#### 3. Qu'est-ce qui me freine ?
 
 Quels Saboteurs risquent d'interférer avec mon passage à l'action ?
 
@@ -23,7 +30,7 @@ Quels Saboteurs risquent d'interférer avec mon passage à l'action ?
 - ☐ L'Agité
 - ☐ L'Hyper-rationnel
 
-#### 3. Je me recentre
+#### 4. Je me recentre
 
 Avant d'agir, je prends quelques instants pour reprendre le contrôle de mon attention :
 
@@ -32,7 +39,7 @@ Avant d'agir, je prends quelques instants pour reprendre le contrôle de mon att
 - ☐ Je pense à une personne, un lieu ou un moment qui me donne de l'énergie
 - ☐ J'adopte une posture d'énergie et de confiance
 
-#### 4. Le pouvoir dont j'ai besoin
+#### 5. Le pouvoir dont j'ai besoin
 
 Choisissez le pouvoir le plus utile ici, parmi les cinq. Un ou deux suffisent souvent. Si le prochain pas est déjà clair, passez directement à l'action.
 
@@ -44,13 +51,13 @@ Choisissez le pouvoir le plus utile ici, parmi les cinq. Un ou deux suffisent so
 
 Ce que ce pouvoir me fait voir :
 
-#### 5. Je prépare mon action
+#### 6. Je prépare mon action
 
 - **Mon premier pas** (petit et suffisant) :
 - **Pourquoi est-il suffisant ?**
 - Ma formule : *« Quand je remarque… je peux choisir… »*
 
-#### 6. Mon plan d'action
+#### 7. Mon plan d'action
 
 | Étape | Action concrète | Quand ? |
 |---|---|---|
@@ -58,12 +65,12 @@ Ce que ce pouvoir me fait voir :
 | 2 | … | … |
 | 3 | … | … |
 
-#### 7. Mon engagement
+#### 8. Mon engagement
 
 - ☐ Je passe à l'action et je remarque mes progrès, même petits.
 - Ma récompense après ce premier pas :
 
-#### 8. Mon bilan en fin de semaine
+#### 9. Mon bilan en fin de semaine
 
 - Qu'est-ce que j'ai appris ?
 - Qu'est-ce qui a bien fonctionné ?

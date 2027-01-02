@@ -13,8 +13,8 @@ Cette séance est consacrée au premier pouvoir. Les autres viendront dans les s
 | **Empathie** | De quelle compréhension ai-je besoin, pour moi ou pour l'autre ? | 5 |
 | **Exploration** | Qu'est-ce que je ne vois pas encore ? | 6 |
 | **Innovation** | Quelle autre idée est possible ? | 6 |
+| **Navigation** | Qu'est-ce qui compte vraiment ici ? | 7 |
 | **Activation** | Quel est le prochain pas utile ? | 7 |
-| **Navigation** | Qu'est-ce qui compte vraiment ici ? | 8 |
 
 #### 2. L'empathie envers moi-même
 

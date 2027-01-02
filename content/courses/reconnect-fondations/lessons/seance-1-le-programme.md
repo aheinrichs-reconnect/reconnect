@@ -24,8 +24,8 @@ Pour apprendre, nous suivons un ordre un peu différent : vous découvrez d'abor
 4. **Comprendre mes Saboteurs.** J'approfondis mes deux Saboteurs prioritaires.
 5. **Changer de regard : l'empathie.** Le Sage et ses cinq pouvoirs, en commençant par l'empathie.
 6. **Explorer et innover.** Accepter ou transformer une situation, avec curiosité et créativité.
-7. **Passer à l'action.** Le pouvoir d'Activation et le prochain pas utile.
-8. **Performer avec intention.** Le pouvoir de Navigation et une pratique durable.
+7. **Choisir ma direction et passer à l'action.** Les pouvoirs de Navigation et d'Activation.
+8. **Performer avec intention.** La synthèse du parcours et une pratique durable.
 
 Après la séance 8, un bilan final vous permet de célébrer le chemin parcouru et de choisir la suite.
 

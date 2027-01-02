@@ -6,7 +6,7 @@ Le col n'est pas une ligne d'arrivée : c'est une étape, d'où l'on voit plus l
 
 1. **Identifier vos Saboteurs.** Vous repérez plus facilement le Juge et vos deux Saboteurs prioritaires, et leur impact.
 2. **Reprendre le contrôle.** Vous avez développé votre Self-Command avec les Reps, et votre capacité à créer de l'espace avant de répondre.
-3. **Choisir des pensées stratégiques.** Vous avez expérimenté les cinq pouvoirs du Sage : Empathie, Exploration, Innovation, Activation et Navigation.
+3. **Choisir des pensées stratégiques.** Vous avez expérimenté les cinq pouvoirs du Sage : Empathie, Exploration, Innovation, Navigation et Activation.
 4. **Créer du mouvement.** Vous identifiez plus facilement le prochain pas utile.
 
 #### Ce qui s'ouvre à vous

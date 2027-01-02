@@ -4,7 +4,7 @@ Vous avez atteint le col. Un nouveau panorama s'ouvre : prenez le temps de regar
 
 1. **Identifier** : vous avez appris à reconnaître votre Juge et vos Saboteurs, et leur impact.
 2. **Reconnecter** : vous avez développé votre Self-Command et votre capacité à reprendre le contrôle de votre attention.
-3. **Choisir** : vous avez expérimenté les 5 pouvoirs (Empathie, Exploration, Innovation, Activation et Navigation) pour choisir des réponses stratégiques.
+3. **Choisir** : vous avez expérimenté les 5 pouvoirs (Empathie, Exploration, Innovation, Navigation et Activation) pour choisir des réponses stratégiques.
 4. **Avancer** : vous passez plus facilement à l'action, avec clarté et confiance.
 
 #### 2. Ce que j'observe aujourd'hui

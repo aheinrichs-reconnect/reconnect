@@ -18,11 +18,11 @@ Avant de refermer ce parcours, rassemblons ce que vous emportez avec vous. Ce so
 
 **3. Pensées stratégiques : choisir**
 
-- Les cinq pouvoirs du Sage, à mobiliser selon la situation : Empathie, Exploration, Innovation, Activation, Navigation.
+- Les cinq pouvoirs du Sage, à mobiliser selon la situation : Empathie, Exploration, Innovation, Navigation, Activation.
 - Mes réponses alternatives préparées pour mes deux Saboteurs.
 - Accepter, transformer, ou différer et demander du soutien.
-- La question d'Activation : *de quoi cette situation a-t-elle besoin maintenant ?*
 - La question de Navigation : *qu'est-ce qui est vraiment important ?*
+- La question d'Activation : *de quoi cette situation a-t-elle besoin maintenant ?*
 
 **Au quotidien**
 

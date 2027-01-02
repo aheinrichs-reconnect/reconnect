@@ -1,4 +1,22 @@
-> **Objectif de la séance.** Clarifier le prochain pas utile dans une situation, le rendre accessible, et anticiper l'interférence de mes Saboteurs.
+> **Objectif de la séance.** Revenir à ce qui compte vraiment avec la Navigation, puis passer à l'action avec l'Activation : clarifier le prochain pas utile, le rendre accessible et anticiper l'interférence de mes Saboteurs.
+
+#### Comprendre : le pouvoir de Navigation
+
+> « Qu'est-ce qui est vraiment important ? »
+
+Le pouvoir de **Navigation** m'aide à prendre du recul pour voir l'essentiel, rester aligné avec mes valeurs et choisir une direction qui a du sens à long terme.
+
+Au quotidien, l'**urgent** prend souvent la place de l'**important**. Les e-mails, les demandes, les imprévus remplissent la journée, et ce qui compte vraiment attend. La Navigation fait le lien entre nos choix présents, nos valeurs et leurs conséquences à long terme.
+
+#### Expérimenter : consulter mon moi plus sage
+
+<figure class="schema" style="margin:32px 0;overflow-x:auto"><svg viewBox="0 0 760 330" width="100%" role="img" aria-label="Consulter mon moi plus sage" style="font-family:inherit;display:block;min-width:600px;background:#f7f3ee;border-radius:16px"><text x="380" y="40" font-size="15" fill="#976A4E" font-weight="600" text-anchor="middle"><tspan x="380" dy="0.0">CONSULTER MON MOI PLUS SAGE</tspan></text><text x="380" y="62" font-size="13" fill="#6b5a4d" font-weight="400" text-anchor="middle"><tspan x="380" dy="0.0">Un exercice de Navigation</tspan></text><circle cx="110" cy="140" r="34" fill="#fff" stroke="#976A4E" stroke-width="1.5"/><g transform="translate(74.3,104.3) scale(2.975)" fill="none" stroke="#976A4E" stroke-width="0.59" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></g><text x="110" y="200" font-size="14.5" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="110" dy="0.0">Moi aujourd'hui</tspan></text><text x="110" y="220" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="110" dy="0.0">une décision à prendre</tspan></text><circle cx="650" cy="140" r="34" fill="#fff" stroke="#6e8d82" stroke-width="1.5"/><g transform="translate(614.3,104.3) scale(2.975)" fill="none" stroke="#6e8d82" stroke-width="0.59" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-4 0-8-2-9-6 3 0 5 1 6 2M12 20c4 0 8-2 9-6-3 0-5 1-6 2M12 20c-2-2-4-5-4-9 2 1 3 2 4 4M12 20c2-2 4-5 4-9-2 1-3 2-4 4M12 15c-1-3-1-7 0-11 1 4 1 8 0 11z"/></g><text x="650" y="200" font-size="14.5" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="650" dy="0.0">Moi dans 10 ans</tspan></text><text x="650" y="220" font-size="12.5" fill="#4a3b30" font-weight="400" text-anchor="middle"><tspan x="650" dy="0.0">plus âgé(e), plus sage</tspan></text><path d="M160 125 C 300 85, 460 85, 600 125" fill="none" stroke="#6e8d82" stroke-width="2"/><line x1="590" y1="120" x2="602" y2="126" stroke="#6e8d82" stroke-width="2" stroke-linecap="round"/><path d="M593.0 125.9L602 126L596.5 118.9" fill="none" stroke="#6e8d82" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M600 165 C 460 225, 300 225, 160 165" fill="none" stroke="#F7B736" stroke-width="2"/><line x1="170" y1="170" x2="158" y2="164" stroke="#F7B736" stroke-width="2" stroke-linecap="round"/><path d="M167.0 164.1L158 164L163.5 171.1" fill="none" stroke="#F7B736" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="380" y="88" font-size="13.5" fill="#6e8d82" font-weight="500" text-anchor="middle" font-style="italic"><tspan x="380" dy="0.0">Je lui décris la situation</tspan></text><text x="380" y="222" font-size="13.5" fill="#976A4E" font-weight="500" text-anchor="middle" font-style="italic"><tspan x="380" dy="0.0">Il me dit ce qui compte vraiment</tspan></text><rect x="130" y="255" width="500" height="50" rx="14" fill="#fff" stroke="#F7B736" stroke-width="1.5"/><text x="380" y="286" font-size="14.5" fill="#1c1108" font-weight="600" text-anchor="middle"><tspan x="380" dy="0.0">« Qu'est-ce qui est vraiment important maintenant ? »</tspan></text></svg></figure>
+
+Imaginez-vous dans dix ans, avec plus d'expérience et de recul. Que vous conseillerait cette personne sur la décision que vous avez à prendre ?
+
+Si vous préférez ne pas visualiser, posez-vous simplement cette question : **« Si je regarde cette décision avec dix années de recul, de quoi aimerais-je pouvoir être fier ou fière ? »** Vous pouvez choisir une autre distance dans le temps si elle vous parle davantage.
+
+Une fois la direction claire, reste à avancer : c'est le rôle de l'Activation.
 
 #### Comprendre : le pouvoir d'Activation
 
@@ -40,13 +58,13 @@ Un manager reçoit un e-mail sec à propos d'un retard de projet. Sa réaction h
 Après avoir agi, faites un court retour, sans jugement : ce qui s'est passé, ce qui a aidé, et la prochaine adaptation.
 
 :::pratique
-**Réflexe prioritaire :** posez-vous régulièrement la question « De quoi ai-je besoin maintenant pour répondre utilement ? », puis mettez en œuvre un premier pas concret.
+**Réflexe prioritaire :** revenez d'abord à ce qui compte vraiment pour vous, puis posez-vous régulièrement la question « De quoi ai-je besoin maintenant pour répondre utilement ? », puis mettez en œuvre un premier pas concret.
 
 **À garder en tête :** choisir le pouvoir du Sage le plus utile, selon la situation.
 :::
 
 #### Ma fiche pratique
 
-Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez le pouvoir le plus utile parmi les cinq, définirez un premier pas petit et suffisant et ferez votre bilan en fin de semaine.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y clarifierez ce qui compte vraiment pour vous, choisirez le pouvoir le plus utile parmi les cinq, définirez un premier pas petit et suffisant et ferez votre bilan en fin de semaine.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-7-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>
