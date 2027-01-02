@@ -4,7 +4,7 @@
 
 Dans le modèle de Positive Intelligence, le **Juge** est le principal Saboteur. C'est une voix intérieure qui cherche ce qui ne va pas et qui nous fait nous sentir mal à ce sujet. Il ne résume pas à lui seul toutes nos émotions difficiles, qui sont humaines et signalent parfois un besoin réel. Mais il amplifie beaucoup d'entre elles.
 
-Le Juge peut partir d'un constat juste… ou se tromper. Dans les deux cas, **il ajoute du jugement et une émotion négative au constat**.
+Le Juge peut partir d'un constat juste… ou se tromper. Dans les deux cas, **il ajoute du jugement et une émotion négative au constat**. Le Sage, lui, fait un constat juste, puis choisit : **accepter ce qui est** et retrouver la paix, ou **agir** pour créer un résultat positif. Nous approfondirons ce choix en séance 6.
 
 Prenons un exemple. Vous avez oublié de rappeler un client. Le constat est simple : « Je n'ai pas rappelé ce client. » Le Juge, lui, ajoute : « Tu es vraiment désorganisé(e), tu n'y arriveras jamais. »
 

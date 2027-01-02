@@ -12,11 +12,12 @@ Décrivez brièvement la situation ou le défi sur lequel vous souhaitez travail
 
 Aujourd'hui, face à cette situation, je choisis de :
 
-- ☐ **Accepter** ce qui ne dépend pas de moi, pour ne pas y perdre mon énergie
-- ☐ **Transformer** ce sur quoi j'ai une prise
-- ☐ **Différer** et demander du soutien, parce que je n'ai pas encore les moyens d'agir seul(e)
+- ☐ **Accepter** : je lâche le ressenti négatif et je choisis la paix face à ce qui est. Ce n'est ni de la résignation ni du déni, et je pourrai transformer plus tard.
+- ☐ **Transformer** : je cherche un cadeau dans cette situation (étape 5).
 
-Pourquoi ce choix ?
+Si c'est encore trop lourd pour l'un ou l'autre, je prends le temps et je demande du soutien.
+
+Si j'accepte : je contracte mon corps quelques secondes, je relâche, et je me dis « Je choisis d'accepter. »
 
 #### 3. J'explore la situation
 
@@ -39,11 +40,11 @@ Puis faites le tri :
 
 Lors de votre dernier désaccord professionnel, cherchiez-vous avant tout à avoir raison ou à mieux comprendre la situation ?
 
-#### 5. Ce que cette situation peut m'apporter
+#### 5. Le cadeau que je peux en tirer
 
-- **Un apprentissage** : qu'est-ce que je peux apprendre de cette expérience ?
-- **Une force** : quelle qualité puis-je développer ?
-- **Une action** : quelle action pourrait créer un bénéfice à long terme ?
+- **Connaissance** : quelle connaissance puis-je tirer de cette expérience, qui me sera utile plus tard ?
+- **Force** : quelle force de caractère, si je l'avais pleinement, ferait que cette situation ne me contrarierait plus ?
+- **Action** : quelle action, inspirée par cette situation, pourrait créer un bénéfice important avec le temps ?
 
 #### 6. J'innove des solutions
 
@@ -60,7 +61,7 @@ Générez un maximum d'idées, sans les juger dans un premier temps. Posez-vous 
 9.
 10.
 
-**Rappels utiles :** générer avant d'évaluer ; chaque idée contient au moins un petit quelque chose d'utile ; ne pas trop réfléchir, noter la première idée qui vient ; « Ce que j'aime dans cette idée, c'est… et cela m'inspire une autre idée… »
+**Rappels utiles :** générer avant d'évaluer ; chaque idée est utile à au moins 10 % ; ne pas trop réfléchir, noter la première idée qui vient ; « Ce que j'aime dans cette idée, c'est… et cela m'inspire une autre idée… »
 
 #### 7. Je choisis et j'agis
 

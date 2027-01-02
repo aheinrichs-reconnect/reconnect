@@ -20,7 +20,9 @@ Une fois la direction claire, reste à avancer : c'est le rôle de l'Activation.
 
 #### Comprendre : le pouvoir d'Activation
 
-Le pouvoir d'**Activation** m'aide à passer à l'action avec calme, lucidité et confiance. Agir en mode Sage est très différent d'agir en mode Saboteur : le Saboteur pousse à agir dans la précipitation ou sous la pression, ou au contraire fait remettre à plus tard. Le Sage agit parce que c'est utile, avec une énergie plus calme et plus durable.
+Le pouvoir d'**Activation** m'aide à passer à l'action avec calme, lucidité et confiance. Agir en mode Sage est très différent d'agir en mode Saboteur : le Saboteur pousse à agir dans la précipitation ou sous la pression, ou au contraire fait remettre à plus tard. Le Sage agit parce que c'est utile, avec une énergie plus calme et plus durable. Si une action paraît difficile, c'est souvent le signe que les Saboteurs interfèrent : on la découpe en petits pas, et on se concentre sur le prochain.
+
+L'Activation est le pouvoir qui orchestre les autres : elle décide, à chaque instant, de quoi vous avez besoin.
 
 > **La question centrale : de quoi cette situation a-t-elle besoin maintenant ?**
 

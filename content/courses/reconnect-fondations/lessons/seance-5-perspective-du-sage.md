@@ -16,6 +16,8 @@ Le Sage dispose de cinq pouvoirs, que nous allons découvrir d'ici la fin du par
 
 Ces pouvoirs peuvent être mobilisés dans n'importe quel ordre, selon ce dont la situation a besoin. Un ou deux suffisent souvent. Cette séance est consacrée au premier : **l'empathie**.
 
+Dans Positive Intelligence, l'essence de l'empathie est l'amour, au sens large : un éventail de ressentis qui va de l'**appréciation** à la **gratitude**, la **compassion**, l'**empathie** et l'**amour**. Vous pouvez commencer par les plus accessibles.
+
 Quand vous êtes du côté du Sage, vous le sentez : curiosité, compassion, créativité, joie, ou une concentration calme et lucide.
 
 #### L'empathie envers soi
@@ -55,8 +57,9 @@ L'empathie change la qualité de la relation : l'autre se sent compris, et la co
 #### Expérimenter : un regard plus juste (au choix)
 
 1. Commencez par une courte Rep : quelques respirations, ou le contact de vos pieds au sol.
-2. Évoquez librement un souvenir accessible d'appréciation, de gratitude, de tendresse ou de compassion. Il peut être très simple.
-3. Observez la qualité du regard que vous portez, sur vous et, si possible, sur une autre personne.
+2. Évoquez une image qui vous inspire spontanément de la tendresse : une photo de vous enfant, une personne ou un animal que vous aimez, ou simplement un souvenir d'appréciation ou de gratitude.
+3. Laissez ce ressenti grandir quelques secondes, puis tournez-le vers vous-même.
+4. Observez la qualité du regard que vous portez, sur vous et, si possible, sur une autre personne.
 
 Si vous préférez ne pas visualiser, vous pouvez faire cet exercice par écrit ou en silence. Il n'y a aucune émotion particulière à ressentir, ni aucun souvenir à partager.
 
