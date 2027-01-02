@@ -196,6 +196,12 @@
           "title": "Reprise de contrôle",
           "type": "text",
           "optional": true
+        },
+        {
+          "slug": "annexe-la-science",
+          "title": "La science derrière le programme",
+          "type": "text",
+          "optional": true
         }
       ]
     }
