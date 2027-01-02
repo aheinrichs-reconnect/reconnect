@@ -13,7 +13,7 @@ Avant de refermer ce parcours, rassemblons ce que vous emportez avec vous. Ce so
 
 **2. Reprise de contrôle : reconnecter**
 
-- Les **RECONNECT Reps** : une dizaine de secondes d'attention portée à une sensation physique, plusieurs fois par jour, associées à mes routines.
+- Les **RECONNECT Reps** : une dizaine de secondes d'attention portée à une sensation physique, plusieurs fois par jour, associés à mes routines.
 - Mes outils complémentaires pour récupérer : musique, nature, écriture…
 
 **3. Pensées stratégiques : choisir**
@@ -35,7 +35,7 @@ Prenez quelques minutes pour répondre :
 
 1. **Mes trois plus grandes prises de conscience** pendant ce parcours.
 2. **Mes deux Saboteurs principaux**, et la réponse que j'ai trouvée pour chacun.
-3. **Ma Rep préférée**, et le moment de la journée où je la pratique.
+3. **Mon Rep préféré**, et le moment de la journée où je la pratique.
 4. **Le pouvoir du Sage** qui m'a le plus aidé(e), et celui que je veux encore développer.
 5. **Ma phrase alliée**, celle que je garde avec moi.
 

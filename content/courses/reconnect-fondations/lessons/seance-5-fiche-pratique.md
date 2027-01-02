@@ -40,7 +40,7 @@ Chaque jour, un petit geste d'appréciation, de gratitude ou de compassion, enve
 - Mon geste choisi :
 - Quand je vais le faire :
 
-#### 6. Mes Reps préférées
+#### 6. Mes Reps préférés
 
 Pour revenir à moi avant de choisir l'empathie, je m'appuie sur : ☐ la respiration ☐ le toucher ☐ la vue ☐ l'ouïe ☐ autre : …
 

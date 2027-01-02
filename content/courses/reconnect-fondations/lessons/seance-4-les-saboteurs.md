@@ -71,7 +71,7 @@ Voici quelques questions RECONNECT pour amorcer une réponse plus stratégique. 
 Le geste de la semaine suit les trois étapes du RECONNECT OS :
 
 1. **Je repère l'automatisme.** « Tiens… c'est mon Contrôleur. »
-2. **J'apprécie ce repérage**, même discrètement. Une Rep peut m'aider à tout moment.
+2. **J'apprécie ce repérage**, même discrètement. Un Rep peut m'aider à tout moment.
 3. **J'amorce ma réponse alternative** : ma question ou mon micro-geste préparé.
 
 :::pratique

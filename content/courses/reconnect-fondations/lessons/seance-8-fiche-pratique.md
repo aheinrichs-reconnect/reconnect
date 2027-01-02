@@ -61,7 +61,7 @@ Imaginez-vous dans 10 ans, plus âgé(e), plus sage et épanoui(e). Que vous dir
 
 Quelles habitudes je garde pour continuer à pratiquer ?
 
-- ☐ Pratiquer mes Reps chaque jour, reliées à un moment de ma routine
+- ☐ Pratiquer mes Reps chaque jour, reliés à un moment de ma routine
 - ☐ Repérer mes Saboteurs et les nommer
 - ☐ Utiliser les 5 pouvoirs selon les situations
 - ☐ Remarquer et apprécier mes progrès, même petits

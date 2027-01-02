@@ -79,7 +79,7 @@ Le Juge se présente souvent comme la voix de la raison, de l'exigence ou de la 
 
 #### Expérimenter : observer le Juge
 
-Repensez à une situation ordinaire de ces derniers jours, sans choisir un moment pénible. Observez les paroles intérieures qui reviennent : que vous dit votre Juge ? Remarquez aussi les signaux dans votre corps : tension, chaleur, respiration. Puis, si vous le souhaitez, revenez au présent avec une Rep.
+Repensez à une situation ordinaire de ces derniers jours, sans choisir un moment pénible. Observez les paroles intérieures qui reviennent : que vous dit votre Juge ? Remarquez aussi les signaux dans votre corps : tension, chaleur, respiration. Puis, si vous le souhaitez, revenez au présent avec un Rep.
 
 #### RECONNECT en action : mon geste de la semaine
 
@@ -91,7 +91,7 @@ Repensez à une situation ordinaire de ces derniers jours, sans choisir un momen
 
 **3. Je choisis ma réponse.** *« Je reconnais que ce réflexe a pu chercher à me protéger. Aujourd'hui, je peux prendre du recul et choisir ma réponse. »*
 
-Une Rep peut vous aider avant, pendant ou après, mais elle n'est pas obligatoire à chaque fois. Dans Positive Intelligence, repérer et apprécier sont déjà des gestes du Sage (Sage Steps).
+Un Rep peut vous aider avant, pendant ou après, mais il n'est pas obligatoire à chaque fois. Dans Positive Intelligence, repérer et apprécier sont déjà des gestes du Sage (Sage Steps).
 
 :::pratique
 **Réflexe prioritaire : repérer le Juge** dans les situations réelles, et apprécier chaque prise de conscience.

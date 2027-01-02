@@ -12,7 +12,7 @@ Les Saboteurs reviendront parfois. C'est normal : ils ne disparaissent pas. La d
 
 Pour garder l'élan :
 
-- continuez vos Reps, quelques secondes à la fois, associées à vos routines ;
+- continuez vos Reps, quelques secondes à la fois, associés à vos routines ;
 - appliquez le RECONNECT OS dans vos situations du quotidien : identifier, reconnecter, choisir ;
 - revenez à vos fiches et à votre Progress Check quand vous en avez besoin ;
 - partagez votre pratique avec une personne de confiance.

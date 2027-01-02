@@ -27,9 +27,9 @@ Pendant l'exploration guidée, ou seul(e) dans la semaine, testez chaque exercic
 
 Aucun matériel n'est nécessaire : vos sens suffisent.
 
-#### 2. Celle qui m'a le plus aidé(e)
+#### 2. Celui qui m'a le plus aidé(e)
 
-- La Rep qui m'a fait le plus de bien aujourd'hui :
+- Le Rep qui m'a fait le plus de bien aujourd'hui :
 - Pourquoi ? Qu'est-ce que j'ai ressenti ?
 
 #### 3. Ma pratique cette semaine
@@ -37,7 +37,7 @@ Aucun matériel n'est nécessaire : vos sens suffisent.
 Plutôt que d'attendre un moment difficile, reliez votre Rep à un moment de la journée qui revient tous les jours.
 
 - **Mon déclencheur quotidien** (le café du matin, ouvrir mon ordinateur, me laver les mains, avant une réunion…) :
-- **La Rep que je choisis** :
+- **Le Rep que je choisis** :
 - **Combien de temps** (de 10 secondes à une minute) :
 - **Ce que j'observe** quand je la pratique : dans mon corps, dans mes pensées, dans ma manière de réagir ensuite.
 

@@ -8,7 +8,7 @@ Reprendre le contrôle, c'est orienter volontairement son attention, même quand
 
 ### 1. Les Reps
 
-Une **Rep** consiste à porter toute son attention, une dizaine de secondes, sur une sensation physique. Ce sont les petites répétitions régulières qui créent la force.
+Un **Rep** consiste à porter toute son attention, une dizaine de secondes, sur une sensation physique. Ce sont les petites répétitions régulières qui créent la force.
 
 - **Le souffle** : l'air qui entre et qui sort, sans chercher à le modifier.
 - **Le toucher** : vos doigts qui se frottent, la texture d'un objet, vos pieds sur le sol, votre corps sur la chaise.
@@ -16,16 +16,16 @@ Une **Rep** consiste à porter toute son attention, une dizaine de secondes, sur
 - **Le regard** : les couleurs, les formes, la lumière, comme si vous les voyiez pour la première fois.
 - **Les sensations corporelles** : les épaules, la mâchoire, le ventre.
 
-Associez une Rep à une habitude qui existe déjà (le café du matin, ouvrir votre ordinateur, avant une réunion), et pratiquez aussi quand tout va bien.
+Associez un Rep à une habitude qui existe déjà (le café du matin, ouvrir votre ordinateur, avant une réunion), et pratiquez aussi quand tout va bien.
 
 ### 2. La respiration
 
 La respiration est toujours disponible. Deux manières simples de l'utiliser :
 
-- **Observer** : suivre trois respirations, sans rien changer, en sentant l'air entrer et sortir. C'est une Rep.
+- **Observer** : suivre trois respirations, sans rien changer, en sentant l'air entrer et sortir. C'est un Rep.
 - **Ralentir** : allonger un peu l'expiration, par exemple inspirer sur 4 temps et expirer sur 6, pendant une minute.
 
-Si un exercice de respiration vous met mal à l'aise, revenez simplement à une autre Rep, comme sentir vos pieds au sol.
+Si un exercice de respiration vous met mal à l'aise, revenez simplement à un autre Rep, comme sentir vos pieds au sol.
 
 ### 3. Autres pistes
 

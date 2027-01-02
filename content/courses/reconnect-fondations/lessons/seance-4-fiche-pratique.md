@@ -64,7 +64,7 @@ Choisissez les deux Saboteurs qui pèsent le plus en ce moment et complétez :
 #### 5. Mon geste de la semaine, en 3 étapes
 
 1. **Je repère** : « Tiens, c'est mon Saboteur. » Pas besoin de savoir lequel.
-2. **J'apprécie ce repérage** pendant quelques secondes, même discrètement. Une Rep peut m'aider à tout moment.
+2. **J'apprécie ce repérage** pendant quelques secondes, même discrètement. Un Rep peut m'aider à tout moment.
 3. **J'amorce ma réponse alternative** : la réponse alternative ou le micro-geste préparé à l'étape 4.
 
 #### 6. Ma phrase alliée

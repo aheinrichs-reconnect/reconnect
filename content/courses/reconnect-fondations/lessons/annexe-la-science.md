@@ -48,7 +48,7 @@ Positive Intelligence parle de « cerveau de survie » pour le premier et de « 
 
 ### 4. Pourquoi les Reps fonctionnent
 
-Une **Rep** est un exercice de quelques secondes qui ramène l'attention sur une sensation physique. C'est la brique de base de la pleine conscience et de la méditation d'attention focalisée. Positive Intelligence s'appuie donc sur la recherche consacrée à ces pratiques. Quelques résultats cités dans le livre blanc :
+Un **Rep** est un exercice de quelques secondes qui ramène l'attention sur une sensation physique. C'est la brique de base de la pleine conscience et de la méditation d'attention focalisée. Positive Intelligence s'appuie donc sur la recherche consacrée à ces pratiques. Quelques résultats cités dans le livre blanc :
 
 - **Le cerveau se recâble avec l'expérience.** Selon la formule du neuroscientifique Donald Hebb, les neurones qui s'activent ensemble se connectent davantage. Ce que nous répétons devient plus facile.
 - **Moins de vagabondage, plus de maîtrise de l'attention.** Chez des méditants expérimentés, les chercheurs observent une activité plus faible du mode par défaut et une meilleure communication entre les zones de l'attention (Brewer et al., 2011).
@@ -57,7 +57,7 @@ Une **Rep** est un exercice de quelques secondes qui ramène l'attention sur une
 
 <figure class="schema" style="margin:28px auto;max-width:480px" aria-label="Connexions positives et négatives"><svg viewBox="0 0 600 410" width="100%" role="img" aria-label="Connexions positives et négatives" style="font-family:inherit;display:block;background:#f7f3ee;border-radius:16px"><image href="/courses/reconnect-fondations/images/pq/science-neurones.png" x="170" y="24" width="259" height="360"/><text x="366.8" y="154.8" font-size="15" fill="#6e8d82" font-weight="700" text-anchor="middle">Positif</text><text x="235.6" y="331.6" font-size="15" fill="#C4704A" font-weight="700" text-anchor="middle">Négatif</text><text x="300" y="400" font-size="14" fill="#976A4E" font-weight="600" text-anchor="middle">Ce que l'on répète se renforce</text></svg></figure>
 
-C'est exactement la logique du parcours : des Reps courtes, souvent, y compris quand tout va bien. Comme pour la musculation, la force construite jour après jour reste disponible les jours où l'on s'entraîne moins.
+C'est exactement la logique du parcours : des Reps courts, souvent, y compris quand tout va bien. Comme pour la musculation, la force construite jour après jour reste disponible les jours où l'on s'entraîne moins.
 
 ### 5. S'entraîner aussi par l'observation et la visualisation
 

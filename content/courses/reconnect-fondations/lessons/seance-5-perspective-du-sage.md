@@ -56,7 +56,7 @@ L'empathie change la qualité de la relation : l'autre se sent compris, et la co
 
 #### Expérimenter : un regard plus juste (au choix)
 
-1. Commencez par une courte Rep : quelques respirations, ou le contact de vos pieds au sol.
+1. Commencez par un court Rep : quelques respirations, ou le contact de vos pieds au sol.
 2. Évoquez une image qui vous inspire spontanément de la tendresse : une photo de vous enfant, une personne ou un animal que vous aimez, ou simplement un souvenir d'appréciation ou de gratitude.
 3. Laissez ce ressenti grandir quelques secondes, puis tournez-le vers vous-même.
 4. Observez la qualité du regard que vous portez, sur vous et, si possible, sur une autre personne.
