@@ -78,4 +78,6 @@ Ce que ce pouvoir me fait voir :
 
 ---
 
-Vous préférez écrire à la main ? Vous pouvez télécharger [la fiche illustrée d'origine (PDF)](/courses/reconnect-fondations/pdfs/seance-7-fiche-pratique.pdf). Sa mise en page sera mise à jour prochainement : en cas de différence, suivez les questions de cette page.
+Vous préférez écrire à la main ?
+
+<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-7-fiche-pratique.pdf" download>Télécharger la fiche de travail (PDF)</a></p>
