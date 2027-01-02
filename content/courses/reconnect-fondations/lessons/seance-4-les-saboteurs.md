@@ -82,7 +82,7 @@ Le geste de la semaine suit les trois étapes du RECONNECT OS :
 
 #### Mi-parcours : mon Progress Check
 
-À la fin de cette séance ou au début de la suivante, remplissez à nouveau le Progress Check, avec les mêmes quatre questions. Regardez ce qui aide, ce qui reste difficile, et ce que vous aimeriez ajuster.
+À la fin de cette séance ou au début de la suivante, remplissez la colonne Mi-parcours du Progress Check, avec les mêmes quatre questions. Regardez ce qui aide, ce qui reste difficile, et ce que vous aimeriez ajuster.
 
 <p><a class="secondary-link" href="/courses/reconnect-fondations/pdfs/progress-check.pdf" download>Télécharger le Progress Check (PDF)</a></p>
 

@@ -32,16 +32,16 @@ Et à l'inverse : **quand sont-elles un peu moins présentes ?**
 
 #### 5. Mon Progress Check de départ
 
-Notez de 1 à 10 où vous en êtes aujourd'hui (1 = pas du tout actuellement, 10 = très facilement ou régulièrement). Appuyez-vous sur des situations récentes. Vous pouvez aussi répondre « non évalué ».
+Notez chaque indicateur de 1 à 10 (1 = pas du tout actuellement, 10 = très facilement ou régulièrement), en pensant à des situations récentes. Mettez « – » si vous ne pouvez pas l'évaluer. Aujourd'hui, remplissez la colonne **Début**.
 
-| Indicateur | Début |
-|---|---|
-| **Repérage** : je reconnais quand mon Juge ou mes Saboteurs influencent ma manière de réagir. | … / 10 |
-| **Reprise de contrôle** : je parviens à réorienter mon attention et à prendre du recul lorsque c'est nécessaire. | … / 10 |
-| **Pensées stratégiques** : je mobilise des réponses constructives, adaptées à la situation, plutôt que de suivre automatiquement mes réactions. | … / 10 |
-| **Alignement** : mes choix et priorités reflètent ce qui compte réellement pour moi. | … / 10 |
+| Indicateur | Début | Mi-parcours | Fin |
+|---|---|---|---|
+| **1. Repérage** : je reconnais quand mon Juge ou mes Saboteurs influencent ma manière de réagir. | … | … | … |
+| **2. Reprise de contrôle** : je parviens à réorienter mon attention et à prendre du recul lorsque c'est nécessaire. | … | … | … |
+| **3. Pensées stratégiques** : je mobilise des réponses constructives, adaptées à la situation. | … | … | … |
+| **4. Alignement** : mes choix et priorités reflètent ce qui compte réellement pour moi. | … | … | … |
 
-Vous reprendrez exactement les mêmes questions à mi-parcours et à la fin.
+Vous remplirez la colonne **Mi-parcours** en séance 4 et la colonne **Fin** en séance 8.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/progress-check.pdf" download>Télécharger le Progress Check (PDF)</a></p>
 

@@ -19,7 +19,7 @@ Prenez une feuille ou votre carnet, et répondez librement :
 
 #### Le Progress Check
 
-Le **RECONNECT Progress Check** vous aide à observer votre progression. Vous le remplirez trois fois, avec les mêmes quatre questions : au début (dans la fiche pratique de la séance 1), à mi-parcours (séance 4 ou 5) et à la fin (séance 8). Il ne s'agit ni d'une note de performance, ni d'un test psychologique : c'est un repère personnel, pour vous et pour nos échanges en coaching.
+Le **RECONNECT Progress Check** vous aide à observer votre progression. Il tient en un seul tableau : quatre indicateurs, notés de 1 à 10 (ou « – » si vous ne pouvez pas évaluer), à trois moments : au début (fiche de la séance 1), à mi-parcours (séance 4) et à la fin (séance 8). Après la formation, vous pourrez continuer votre Progress Check chaque mois dans l'app RECONNECT. Il ne s'agit ni d'une note de performance, ni d'un test psychologique : c'est un repère personnel, pour vous et pour nos échanges en coaching.
 
 Vos réponses vous appartiennent : gardez la fiche pour vous, et partagez-la en coaching seulement si vous le souhaitez.
 

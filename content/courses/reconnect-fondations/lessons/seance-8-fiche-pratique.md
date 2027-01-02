@@ -2,14 +2,16 @@ Clarifier ce qui compte vraiment et préparer la suite, au quotidien.
 
 #### 1. Mon Progress Check final
 
-Reprenez les quatre questions, exactement comme au début et à mi-parcours (1 à 10, ou « non évalué ») :
+Reprenez les mêmes quatre questions. Recopiez vos notes du début et de mi-parcours, puis remplissez la colonne **Fin** (de 1 à 10, ou « – » si vous ne pouvez pas évaluer).
 
 | Indicateur | Début | Mi-parcours | Fin |
 |---|---|---|---|
-| **Repérage** : je reconnais quand mon Juge ou mes Saboteurs influencent ma manière de réagir. | … | … | … |
-| **Reprise de contrôle** : je parviens à réorienter mon attention et à prendre du recul lorsque c'est nécessaire. | … | … | … |
-| **Pensées stratégiques** : je mobilise des réponses constructives, adaptées à la situation. | … | … | … |
-| **Alignement** : mes choix et priorités reflètent ce qui compte réellement pour moi. | … | … | … |
+| **1. Repérage** : je reconnais quand mon Juge ou mes Saboteurs influencent ma manière de réagir. | … | … | … |
+| **2. Reprise de contrôle** : je parviens à réorienter mon attention et à prendre du recul lorsque c'est nécessaire. | … | … | … |
+| **3. Pensées stratégiques** : je mobilise des réponses constructives, adaptées à la situation. | … | … | … |
+| **4. Alignement** : mes choix et priorités reflètent ce qui compte réellement pour moi. | … | … | … |
+
+Il est normal que certains indicateurs progressent peu, ou varient selon les situations. Après la formation, vous pourrez continuer votre Progress Check chaque mois dans l'app RECONNECT.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/progress-check.pdf" download>Télécharger le Progress Check (PDF)</a></p>
 

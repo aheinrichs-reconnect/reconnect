@@ -75,14 +75,16 @@ Ma phrase personnelle :
 
 #### 7. Mon Progress Check de mi-parcours
 
-Reprenez les quatre questions, exactement comme au début (1 à 10, ou « non évalué ») :
+Reprenez les mêmes quatre questions. Recopiez vos notes du début, puis remplissez la colonne **Mi-parcours** (de 1 à 10, ou « – » si vous ne pouvez pas évaluer).
 
-| Indicateur | Début | Mi-parcours |
-|---|---|---|
-| **Repérage** | … | … |
-| **Reprise de contrôle** | … | … |
-| **Pensées stratégiques** | … | … |
-| **Alignement** | … | … |
+| Indicateur | Début | Mi-parcours | Fin |
+|---|---|---|---|
+| **1. Repérage** : je reconnais quand mon Juge ou mes Saboteurs influencent ma manière de réagir. | … | … | … |
+| **2. Reprise de contrôle** : je parviens à réorienter mon attention et à prendre du recul lorsque c'est nécessaire. | … | … | … |
+| **3. Pensées stratégiques** : je mobilise des réponses constructives, adaptées à la situation. | … | … | … |
+| **4. Alignement** : mes choix et priorités reflètent ce qui compte réellement pour moi. | … | … | … |
+
+Il est normal que certains indicateurs progressent peu, ou varient selon les situations.
 
 - Qu'est-ce qui m'aide le plus jusqu'ici ?
 - Qu'est-ce qui reste difficile ?

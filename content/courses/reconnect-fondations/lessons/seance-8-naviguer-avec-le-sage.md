@@ -26,7 +26,7 @@ Vous disposez maintenant de l'ensemble du système : **identifier** vos automati
 
 #### Expérimenter : mon Progress Check final
 
-Reprenez le Progress Check, avec exactement les mêmes quatre questions qu'au départ et à mi-parcours. Comparez vos trois mesures, puis documentez un ou deux exemples réels de changement. Il est normal que certains indicateurs progressent peu, ou varient selon les situations.
+Reprenez le Progress Check, avec exactement les mêmes quatre questions qu'au départ et à mi-parcours. Comparez vos trois mesures, puis documentez un ou deux exemples réels de changement. Il est normal que certains indicateurs progressent peu, ou varient selon les situations. Après la formation, vous pourrez continuer votre Progress Check chaque mois dans l'app RECONNECT.
 
 - Une situation récente où j'ai remarqué un automatisme plus rapidement.
 - Une réponse différente que j'ai expérimentée.
