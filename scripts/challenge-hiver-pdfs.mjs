@@ -25,9 +25,13 @@ const rows = (labels, cols, h) => labels.map((l) => `<tr style="height:${h}mm"><
 const box = (t) => `<div class="box"><p>${t}</p></div>`;
 const themes = ["Énergie au fil de la journée", "Présence : quand suis-je vraiment là ?", "Relation aux repas", "Mouvement ordinaire", "Récupération et réveils", "Autonomie : sais-je quoi faire quand ça se dérègle ?"];
 
+// Le cercle de la vie est repris tel quel de la leçon « Mon point de départ ».
+const cercle = fs.readFileSync(path.join(out, "..", "lessons", "mon-point-de-depart.md"), "utf8").match(/<svg[\s\S]*?<\/svg>/)[0];
+
 const docs = {
   "carnet-de-route": page("Mon carnet de route", "30 jours, à partir d'un lundi. Pour vous seul(e) : ni score, ni poids, ni information médicale.", `
 <h2>Mon point de départ</h2>${themes.map((t) => q(t)).join("")}
+<div class="pb"><h2 style="margin-top:0">Mon cercle de la vie</h2><p>Une première couleur aujourd'hui, une autre au jour 29. Laissez vides les domaines qui ne vous parlent pas.</p>${cercle}<div style="height:5mm"></div>${q("Ce qui me surprend")}</div>
 <div class="pb"><h2 style="margin-top:0">Mon intention</h2>${q("Pendant ces 30 jours, j'aimerais…")}${q("Je lirai ma leçon…", 1)}${q("Les jours où tout déborde, je ferai seulement…", 1)}
 <h2>Ce qui me fait déjà du bien, et que je garde</h2>${'<div class="line"></div>'.repeat(3)}
 <h2>Ce qui ne changera pas pendant ces 30 jours</h2>${'<div class="line"></div>'.repeat(3)}

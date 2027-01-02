@@ -21,6 +21,8 @@ Reprenez [votre point de départ](/cours/challenge-hiver/mon-point-de-depart). R
 | Ma **récupération**, mes réveils | | |
 | Mon sentiment d'**autonomie** : est-ce que je sais quoi faire quand ça se dérègle ? | | |
 
+Si vous aviez rempli le **cercle de la vie**, reprenez-le et posez de nouveaux points dans une autre couleur. La forme a le droit de ne pas avoir changé.
+
 Pas de poids, pas de mensurations, pas de « toxines » à mesurer.
 
 **Version minimale :** « Ce mois-ci, j'ai appris que… »
