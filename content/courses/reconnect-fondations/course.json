@@ -169,6 +169,35 @@
           "type": "text"
         }
       ]
+    },
+    {
+      "title": "Annexe",
+      "lessons": [
+        {
+          "slug": "annexe-le-juge",
+          "title": "Le Juge",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "annexe-les-saboteurs",
+          "title": "Les Saboteurs",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "annexe-les-5-super-pouvoirs",
+          "title": "Les 5 super-pouvoirs du Sage",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "slug": "annexe-reprise-de-controle",
+          "title": "Reprise de contrôle",
+          "type": "text",
+          "optional": true
+        }
+      ]
     }
   ]
 }
