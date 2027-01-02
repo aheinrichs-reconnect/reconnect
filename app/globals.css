@@ -299,6 +299,7 @@ p.status-badge { margin: 16px 0 0; padding: 6px 12px; font-size: 11px; }
 .form textarea:focus { outline: 2px solid var(--or); outline-offset: 1px; }
 .interest-dialog .card-actions { margin-top: 8px; }
 .interest-dialog .card-actions .cta { margin-top: 0; }
+.delete-dialog .cta { background: var(--terracotta); color: #fff; box-shadow: none; }
 .request-message { white-space: pre-wrap; }
 
 /* Pied de page : personne connectée */
