@@ -83,4 +83,3 @@ La prochaine séance prolongera ce travail : apprendre à changer de regard sur 
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y travaillerez l'empathie envers vous-même et envers les autres, la question du Bouddha d'or et votre geste de la semaine.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-5-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

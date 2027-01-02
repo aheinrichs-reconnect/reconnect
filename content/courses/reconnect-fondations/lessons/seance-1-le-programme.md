@@ -58,6 +58,4 @@ Cette semaine, il ne s'agit pas encore de changer quoi que ce soit. Il s'agit d'
 
 Votre fiche pratique se trouve dans la leçon suivante, directement à l'écran. Vous y noterez votre **situation cible**, ce qui occupe votre esprit, ce qui vous aide déjà et votre **Progress Check de départ**. Gardez vos réponses dans un carnet ou un document personnel.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-1-programme.pdf" download>Télécharger la fiche du programme (PDF)</a></p>
-
 <p><a class="secondary-link" href="/courses/reconnect-fondations/pdfs/progress-check.pdf" download>Télécharger le Progress Check (PDF)</a></p>

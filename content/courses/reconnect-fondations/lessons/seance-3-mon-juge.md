@@ -103,4 +103,3 @@ Une Rep peut vous aider avant, pendant ou après, mais elle n'est pas obligatoir
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y noterez des exemples pour chacune des trois formes du Juge, distinguerez **les faits de ce qu'a ajouté votre Juge** et répondrez à la question de l'histoire du fermier.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-3-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

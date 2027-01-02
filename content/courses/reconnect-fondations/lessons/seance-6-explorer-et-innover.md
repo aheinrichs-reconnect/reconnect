@@ -112,4 +112,3 @@ Dans une situation réelle, prenez quelques secondes de recul (une Rep si besoin
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez d'**accepter, transformer ou différer**, trierez **ce que vous savez, supposez et devez vérifier**, puis générerez des idées avant de choisir une action.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-6-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

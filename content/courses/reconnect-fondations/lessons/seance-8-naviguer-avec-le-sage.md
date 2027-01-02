@@ -50,4 +50,3 @@ Après la séance 8, prévoyez une période d'intégration d'environ six semaine
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y remplirez votre **Progress Check final**, comparerez avec votre point de départ, choisirez un domaine prioritaire et préparerez vos six prochaines semaines.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-8-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

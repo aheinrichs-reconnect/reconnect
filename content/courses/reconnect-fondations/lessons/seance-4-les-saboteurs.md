@@ -89,4 +89,3 @@ Le geste de la semaine suit les trois étapes du RECONNECT OS :
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y noterez vos signaux, les Saboteurs que vous reconnaissez, vos **deux Saboteurs prioritaires** en six points et votre **Progress Check de mi-parcours**.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-4-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

@@ -66,4 +66,3 @@ Quand la pression monte, une seule Rep peut suffire à créer un peu d'espace av
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y testerez les différentes Reps, les distinguerez des **outils complémentaires**, puis choisirez votre **déclencheur quotidien**, votre **Rep** et **ce que vous observez**.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-2-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

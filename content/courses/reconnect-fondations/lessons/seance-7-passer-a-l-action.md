@@ -69,4 +69,3 @@ Après avoir agi, faites un court retour, sans jugement : ce qui s'est passé, c
 
 Votre fiche pratique se trouve dans la leçon suivante. Vous y clarifierez ce qui compte vraiment pour vous, choisirez le pouvoir le plus utile parmi les cinq, définirez un premier pas petit et suffisant et ferez votre bilan en fin de semaine.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-7-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>
