@@ -20,16 +20,13 @@ Vous avez atteint le col. Un nouveau panorama s'ouvre : prenez le temps de regar
 - Qu'est-ce qui me motive le plus pour la suite ?
 - Quelle version de moi ai-je envie d'incarner dans les prochains mois ?
 
-#### 4. Pistes pour la suite
+#### 4. La suite qui me correspond
 
-Plusieurs chemins sont possibles :
+À la fin du programme, trois suites sont possibles. Laquelle me tente, et pourquoi ?
 
-- **Approfondir la pratique** : intégrer plus profondément les outils RECONNECT dans mon quotidien et renforcer mes nouveaux réflexes.
-- **Explorer un nouveau chapitre** : clarifier et préparer une transition (professionnelle, personnelle, retraite, retour après une absence…).
-- **Travailler en collectif** : partager et pratiquer avec une équipe ou un groupe de pairs.
-- **Vivre une expérience** : rando-coaching, journée au vert ou retraite pour prendre de la hauteur.
-
-Les approfondissements possibles après Fondation sont présentés dans la leçon *Bilan final : le chemin parcouru*.
+- ☐ **M'arrêter là** et continuer seul(e) avec mon plan d'intégration
+- ☐ **Prendre des séances Integrate** pour ancrer mes nouveaux réflexes
+- ☐ **Choisir une application** pour appliquer le mode Sage à un domaine précis
 
 #### 5. Mes prochains pas
 

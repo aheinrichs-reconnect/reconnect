@@ -19,7 +19,7 @@ Pour garder l'élan :
 
 #### Et après ?
 
-RECONNECT Fondation est un socle. Si vous souhaitez aller plus loin, avec les applications REFOCUS, REBUILD ou RECHARGE, RECONNECT Mastery, un accompagnement individuel ou une expérience en collectif ou en pleine nature, parlons-en ensemble.
+RECONNECT Fondation est un socle. Vous pouvez vous arrêter là et continuer à pratiquer seul(e), prendre des séances Integrate ou choisir une application pour appliquer le mode Sage à un domaine précis. Parlons-en ensemble.
 
 > S'adapter. Collaborer. Performer. Durablement, sans s'épuiser.
 

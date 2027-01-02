@@ -39,26 +39,15 @@ Reprenez votre phrase d'intention et votre Progress Check de départ.
 - **Un rythme de pratique réaliste** : les Reps et le réflexe RECONNECT en action que vous gardez.
 - **Un soutien** : une personne de confiance, un groupe, ou un accompagnement.
 
-#### Pistes pour la suite
+#### Et après Fondation ?
 
-Plusieurs suites sont possibles, selon vos besoins :
+À la fin du programme, trois suites sont possibles, selon vos besoins :
 
-- **Approfondir la pratique** : intégrer plus profondément les outils RECONNECT dans votre quotidien.
-- **Aller plus loin avec les applications RECONNECT**, disponibles après Fondation : **REFOCUS** (valeurs, forces, direction), **REBUILD** (adaptation et transitions), **RECHARGE** (ressources et énergie durable).
-- **Travailler en collectif** : partager et mettre en pratique avec une équipe ou un groupe de pairs.
-- **Vivre une expérience** : rando-coaching, journée au vert ou retraite immersive (Villars, Bintan…) pour prendre de la hauteur.
+- **Vous arrêter là** et continuer seul(e) avec votre plan d'intégration, vos Reps et le réflexe RECONNECT en action.
+- **Prendre des séances Integrate**, pour continuer à ancrer vos nouveaux réflexes dans vos situations réelles.
+- **Choisir une application** : appliquer le mode Sage, le mode RECONNECT, à un domaine précis de votre vie ou de votre travail.
 
-#### RECONNECT Mastery : le prochain niveau
-
-Pour aller plus loin :
-
-- 12 séances de coaching personnalisées (rythme adapté) ;
-- intégration des applications Refocus, Rebuild et Recharge ;
-- fast-coaching illimité entre les séances ;
-- accès prolongé à l'App RECONNECT-PQ ;
-- outils avancés et exercices approfondis ;
-- un accompagnement sur mesure pour vos défis actuels ;
-- un soutien continu pour maintenir votre élan sur le long terme.
+Nous en parlerons ensemble lors de votre dernière séance.
 
 > La fin de ce parcours n'est pas une fin, mais le début d'une nouvelle étape.
 
