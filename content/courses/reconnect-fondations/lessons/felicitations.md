@@ -1,6 +1,6 @@
 **Félicitations !** Vous avez parcouru les 8 séances de RECONNECT Fondation.
 
-![](/courses/reconnect-fondations/images/sommet.jpg)
+![](/courses/reconnect-fondations/images/fondation-sommet.jpg)
 
 Vous avez appris à reconnaître vos réactions automatiques, à reprendre le contrôle de votre attention et à mobiliser des pensées plus stratégiques pour choisir vos réponses. Séance après séance, vous avez commencé à construire de nouveaux réflexes.
 
