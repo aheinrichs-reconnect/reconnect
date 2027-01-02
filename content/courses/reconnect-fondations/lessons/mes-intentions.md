@@ -2,7 +2,7 @@ Avant de commencer, prenez quelques minutes pour poser vos intentions. Une inten
 
 #### Pourquoi poser une intention ?
 
-Quand le brouillard revient, et il reviendra, il est facile d'oublier ce qui compte. Une intention claire vous aide à :
+Quand les Saboteurs reprennent la main, et ils le feront, il est facile d'oublier ce qui compte. Une intention claire vous aide à :
 
 - garder le cap lorsque la motivation baisse ;
 - remarquer vos progrès, même les plus petits ;

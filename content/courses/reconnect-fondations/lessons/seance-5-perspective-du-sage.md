@@ -4,7 +4,9 @@ La perspective du Sage est une façon de voir la réalité qui **transforme chaq
 
 Elle nous permet de ne plus réagir automatiquement avec nos Saboteurs, mais de **choisir une réponse alignée** avec nos valeurs et notre objectif.
 
-Ce n'est pas de la pensée positive forcée. Le Sage ne nie pas la difficulté : il la regarde en face, avec calme, puis se demande ce qu'il peut en faire.
+Ce n'est pas de la pensée positive forcée. Le Sage ne nie pas la difficulté : il la regarde en face, avec calme, puis se demande ce qu'il peut en faire. C'est exactement cela, une **pensée stratégique** : une pensée choisie parce qu'elle vous aide à avancer.
+
+Le Sage a ses propres émotions : la curiosité, la compassion, la créativité, la joie et une concentration calme et lucide. Quand vous les ressentez, c'est que vous êtes du côté du Sage.
 
 > **Idée clé.** Face à chaque défi, je peux me poser deux questions puissantes :
 >
@@ -35,6 +37,7 @@ Ces pouvoirs sont nos alliés pour adopter la perspective du Sage et choisir la 
 
 **1. Empathie.** Je me connecte profondément aux besoins et aux ressentis, les miens et ceux des autres.
 *Je me demande :* quelle est la chose la plus bienveillante et compatissante que je peux dire ou faire, pour moi ou pour les autres, dans cette situation ?
+*Technique PQ :* visualiser l'enfant. Imaginez-vous, ou l'autre personne, enfant : la bienveillance vient plus facilement.
 *Résultat :* plus de compréhension, de compassion et de connexion.
 
 **2. Exploration (curiosité).** J'explore sans juger pour comprendre tous les facteurs qui contribuent à la situation.

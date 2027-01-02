@@ -41,6 +41,10 @@ Votre corps et vos pensées vous envoient des signaux. Par exemple : tension dan
 
 Il y a souvent plusieurs Saboteurs en même temps. L'important est de remarquer que vous êtes en mode saboteur.
 
+**La règle des 10 secondes.** Une émotion désagréable est un signal utile : elle attire notre attention sur quelque chose. Si elle dure plus de quelques secondes et continue de tourner, ce n'est plus un signal : c'est un Saboteur qui a pris la main.
+
+**Les mensonges des Saboteurs.** Chaque Saboteur se justifie : « Sans moi, tu n'avancerais pas », « C'est pour ton bien », « Il faut bien que quelqu'un s'en occupe ». Ces justifications sont ce qui les rend si convaincants. Les repérer, c'est reprendre le pouvoir de choisir une pensée plus stratégique.
+
 #### Le geste en 3 étapes
 
 1. **Je repère.** « Tiens… c'est mon Saboteur. »

@@ -11,7 +11,7 @@ Avant de refermer ce parcours, rassemblons ce que vous emportez avec vous. Ce so
 - Mes outils préférés pour revenir au présent : respirer, sentir mes pieds, observer, écouter, toucher, la nature, la musique, l'écriture…
 - 10 secondes suffisent. Plusieurs fois par jour.
 
-**Pour reconnaître ce qui crée le brouillard**
+**Pour intercepter mes Saboteurs**
 
 - Mon Juge et ses 3 modes : je me juge, je juge les autres, je juge les circonstances.
 - Mes Saboteurs principaux, leurs voix et leurs signaux dans mon corps.
@@ -19,6 +19,7 @@ Avant de refermer ce parcours, rassemblons ce que vous emportez avec vous. Ce so
 
 **Pour activer le Sage**
 
+- Passer de la pensée automatique à la pensée stratégique : garder le constat, laisser tomber le jugement, choisir une pensée qui m'aide à avancer.
 - Les deux questions : *Qu'est-ce que ce problème peut m'offrir ? Quelle opportunité est cachée ici ?*
 - Les 5 pouvoirs : Empathie, Exploration, Innovation, Navigation, Activation.
 - La question d'Activation : *Qu'est-ce qui est nécessaire maintenant ?*

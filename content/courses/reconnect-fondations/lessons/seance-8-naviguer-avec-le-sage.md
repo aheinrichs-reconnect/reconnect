@@ -32,13 +32,13 @@ Une méthode simple, applicable à toutes les situations de la vie. Elle rassemb
 ![](/courses/reconnect-fondations/images/s8-os.jpg)
 
 **1. J'identifie le Juge et ses Saboteurs.**
-Je prends conscience de ce qui crée le brouillard. J'observe mes pensées, émotions et comportements automatiques. Je repère quel(s) saboteur(s) sont actifs.
+J'intercepte les pensées automatiques. J'observe mes pensées, émotions et comportements automatiques. Je repère quel(s) saboteur(s) sont actifs.
 
 **2. Je reprends le contrôle (Self-Command).**
 Je me recentre au présent. Je crée l'espace pour choisir ma réponse plutôt que réagir automatiquement. Je me reconnecte à mon calme et à ma clarté.
 
 **3. J'active les pouvoirs du Sage.**
-J'élargis ma perspective. Je génère de nouvelles possibilités. Je choisis la direction la plus alignée. Je passe à l'action avec confiance.
+Je choisis une pensée stratégique. J'élargis ma perspective. Je génère de nouvelles possibilités. Je choisis la direction la plus alignée. Je passe à l'action avec confiance.
 
 Les exercices (PQ Reps) soutiennent le Self-Command et renforcent mon accès au Sage.
 

@@ -1,6 +1,6 @@
 Bienvenue dans **RECONNECT Fondations**.
 
-Si vous êtes ici, c'est que vous avez décidé de prendre du temps pour vous. Peut-être que le quotidien vous semble chargé, que les pensées tournent en boucle ou que vous avez l'impression d'avancer dans le brouillard. C'est normal, et c'est un bon point de départ.
+Si vous êtes ici, c'est que vous avez décidé de prendre du temps pour vous. Peut-être que le quotidien vous semble chargé, que les pensées tournent en boucle ou que vous réagissez en pilote automatique. C'est normal : c'est ainsi que fonctionne notre cerveau. Et c'est un bon point de départ.
 
 ![](/courses/reconnect-fondations/images/cover.jpg)
 
@@ -8,11 +8,13 @@ Si vous êtes ici, c'est que vous avez décidé de prendre du temps pour vous. P
 
 Pendant 8 séances, nous allons avancer ensemble, une étape après l'autre :
 
-- **Observer** votre brouillard, sans jugement.
+- **Observer** vos pensées automatiques, sans jugement.
 - **Retrouver le calme** grâce à des outils simples qui vous ramènent au moment présent.
 - **Reconnaître votre Juge** et ses complices, les Saboteurs, ces voix intérieures qui créent du stress et des réactions automatiques.
 - **Activer le Sage**, la partie de vous qui voit plus clair, avec ses 5 pouvoirs : Empathie, Exploration, Innovation, Navigation et Activation.
-- **Passer à l'action** avec clarté et confiance, dans votre vie personnelle comme professionnelle.
+- **Choisir des pensées stratégiques**, celles qui servent vraiment vos objectifs, et passer à l'action avec clarté et confiance, dans votre vie personnelle comme professionnelle.
+
+Ce programme s'appuie sur **Positive Intelligence (PQ)**, une méthode développée par Shirzad Chamine à partir des neurosciences et de la psychologie positive, qui entraîne trois muscles mentaux : intercepter ses Saboteurs, le contrôle de soi et le Sage.
 
 #### Comment utiliser ce cours
 

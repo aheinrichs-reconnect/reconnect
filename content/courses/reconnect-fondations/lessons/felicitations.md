@@ -2,13 +2,13 @@
 
 ![](/courses/reconnect-fondations/images/sommet.jpg)
 
-Vous êtes parti(e) du brouillard. Vous avez appris à retrouver le calme, à reconnaître votre Juge et ses Saboteurs, et à activer les pouvoirs de votre Sage. Séance après séance, vous avez construit de nouveaux réflexes.
+Vous avez appris à repérer vos pensées automatiques, à retrouver le calme, à reconnaître votre Juge et ses Saboteurs, et à activer les pouvoirs de votre Sage. Séance après séance, vous avez construit de nouveaux réflexes.
 
 Prenez un moment pour apprécier ce parcours. Chaque fiche remplie, chaque répétition, chaque fois que vous avez repéré un Saboteur et choisi une autre réponse : tout cela compte.
 
 #### Une fin qui est un début
 
-Le brouillard reviendra parfois. C'est normal. La différence, c'est qu'aujourd'hui vous savez le reconnaître, et vous avez des outils pour retrouver la clarté.
+Les Saboteurs reviendront parfois. C'est normal : ils ne disparaissent jamais complètement. La différence, c'est qu'aujourd'hui vous savez les reconnaître, et vous savez choisir une pensée plus stratégique.
 
 Pour garder l'élan :
 

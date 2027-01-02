@@ -4,9 +4,9 @@ Vous avez terminé les 8 séances. Il est temps d'envisager la suite de votre pa
 
 Vous avez déjà franchi une étape essentielle.
 
-1. **Sortir du brouillard.** Vous avez pris conscience de vos Saboteurs et de leur impact.
+1. **Intercepter vos Saboteurs.** Vous avez pris conscience de vos pensées automatiques et de leur impact.
 2. **Reprendre le contrôle.** Vous avez développé votre Self-Command et renforcé votre capacité à choisir votre réponse.
-3. **Activer le Sage.** Vous avez expérimenté les 5 super-pouvoirs : Empathie, Exploration, Innovation, Navigation et Activation.
+3. **Activer le Sage.** Vous avez expérimenté les 5 super-pouvoirs et appris à choisir des pensées stratégiques : Empathie, Exploration, Innovation, Navigation et Activation.
 4. **Créer du mouvement.** Vous passez plus facilement à l'action avec clarté et confiance.
 
 #### Ce qui s'ouvre à vous
