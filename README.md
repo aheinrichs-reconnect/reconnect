@@ -85,4 +85,4 @@ Prérequis : un hébergement Web Infomaniak avec Node.js ([guide Infomaniak](htt
 
 ## Administration
 
-`/admin` (réservé aux adresses de `ADMIN_EMAILS`) : inviter un élève par e-mail, voir sa dernière connexion, retirer son accès.
+`/admin` (réservé aux adresses de `ADMIN_EMAILS`) : inviter un élève par e-mail, voir sa dernière connexion, ouvrir ses formations, supprimer son compte (définitif, avec accès et progression ; impossible pour un compte admin).

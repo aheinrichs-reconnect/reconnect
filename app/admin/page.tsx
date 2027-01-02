@@ -1,7 +1,6 @@
 import { redirect } from "next/navigation";
-import { removeStudent } from "@/app/actions";
 import Header from "@/components/Header";
-import { isAdmin, requireUser } from "@/lib/auth";
+import { isAdmin, isAdminEmail, requireUser } from "@/lib/auth";
 import { getCourses } from "@/lib/courses";
 import { isDemoMode } from "@/lib/supabase/config";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
@@ -10,6 +9,7 @@ import StudentCoursesForm from "./StudentCoursesForm";
 import CourseStatusForm from "./CourseStatusForm";
 import TestEmailButton from "./TestEmailButton";
 import StudentNameForm from "./StudentNameForm";
+import DeleteStudentButton from "./DeleteStudentButton";
 import { COURSE_STATUSES, getCourseStatuses } from "@/lib/access";
 
 export const metadata = { title: "Élèves" };
@@ -132,7 +132,7 @@ export default async function AdminPage() {
                   <td>{new Date(s.created_at).toLocaleDateString("fr-CH")}</td>
                   <td>{s.last_sign_in_at ? new Date(s.last_sign_in_at).toLocaleDateString("fr-CH") : "Jamais"}</td>
                   <td>
-                    {s.id === user.id ? (
+                    {isAdminEmail(s.email) ? (
                       <span className="muted">Toutes (admin)</span>
                     ) : (
                       <StudentCoursesForm
@@ -144,11 +144,12 @@ export default async function AdminPage() {
                     )}
                   </td>
                   <td>
-                    {s.id !== user.id && (
-                      <form action={removeStudent}>
-                        <input type="hidden" name="id" value={s.id} />
-                        <button className="link-button danger" type="submit">Retirer l&apos;accès</button>
-                      </form>
+                    {!isAdminEmail(s.email) && (
+                      <DeleteStudentButton
+                        id={s.id}
+                        email={s.email ?? ""}
+                        name={[s.user_metadata?.first_name, s.user_metadata?.last_name].filter(Boolean).join(" ")}
+                      />
                     )}
                   </td>
                 </tr>

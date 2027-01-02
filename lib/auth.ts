@@ -32,7 +32,11 @@ export async function requireUser(): Promise<CurrentUser> {
 
 export function isAdmin(user: CurrentUser | null): boolean {
   if (!user) return false;
-  if (user.demo) return true;
+  return user.demo || isAdminEmail(user.email);
+}
+
+/** L'adresse fait-elle partie de ADMIN_EMAILS ? */
+export function isAdminEmail(email: string | undefined): boolean {
   // Tolère les saisies approximatives dans Vercel : "ADMIN_EMAILS=…", guillemets,
   // séparateurs virgule / point-virgule / espaces / retours à la ligne.
   const admins = (process.env.ADMIN_EMAILS ?? "")
@@ -40,5 +44,5 @@ export function isAdmin(user: CurrentUser | null): boolean {
     .split(/[\s,;]+/)
     .map((e) => e.replace(/["'`]/g, "").trim().toLowerCase())
     .filter((e) => e.includes("@"));
-  return admins.includes((user.email ?? "").trim().toLowerCase());
+  return admins.includes((email ?? "").trim().toLowerCase());
 }

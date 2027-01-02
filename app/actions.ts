@@ -3,7 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { canAccessCourse } from "@/lib/access";
-import { getCurrentUser, isAdmin } from "@/lib/auth";
+import { getCurrentUser, isAdmin, isAdminEmail } from "@/lib/auth";
 import { findLesson, getCourse, getCourses } from "@/lib/courses";
 import { missingMailConfig, notifyAdmin } from "@/lib/mail";
 import { isDemoMode } from "@/lib/supabase/config";
@@ -113,13 +113,23 @@ export async function inviteStudent(_: FormState, formData: FormData): Promise<F
   return { ok: `Invitation envoyée à ${email}.` };
 }
 
-export async function removeStudent(formData: FormData) {
+/** Supprime définitivement le compte d'un élève ; ses accès et sa progression partent avec (cascade SQL). */
+export async function removeStudent(_: FormState, formData: FormData): Promise<FormState> {
   const user = await getCurrentUser();
-  if (!isAdmin(user) || isDemoMode) return;
+  if (!isAdmin(user)) return { error: "Accès réservé." };
+  if (isDemoMode) return { error: "Mode démo : configurez Supabase." };
   const id = String(formData.get("id") ?? "");
-  if (!id || id === user?.id) return;
-  await createSupabaseAdmin().auth.admin.deleteUser(id);
+  if (!id) return { error: "Élève introuvable." };
+  const admin = createSupabaseAdmin();
+  const { data, error: getError } = await admin.auth.admin.getUserById(id);
+  if (getError) return { error: `Élève introuvable : ${getError.message}` };
+  if (id === user?.id || isAdminEmail(data.user?.email)) {
+    return { error: "Un compte administrateur ne peut pas être supprimé ici." };
+  }
+  const { error } = await admin.auth.admin.deleteUser(id);
+  if (error) return { error: `Suppression impossible (Supabase) : ${error.message}` };
   revalidatePath("/admin");
+  return { ok: "Élève supprimé." };
 }
 
 function validCourseSlugs(values: FormDataEntryValue[]): string[] {
