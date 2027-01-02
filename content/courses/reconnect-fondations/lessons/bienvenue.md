@@ -4,7 +4,7 @@ Vous avez choisi de prendre un temps de recul sur votre façon de fonctionner, e
 
 L'objectif n'est pas de ne plus jamais rencontrer de difficulté. C'est de développer progressivement de nouveaux réflexes pour vous adapter, collaborer et performer dans la durée, sans vous épuiser. Chaque séance associe compréhension, expérimentation et application dans votre quotidien. Nous avancerons ensemble, un pas à la fois.
 
-![](/courses/reconnect-fondations/images/fondation-chemin.jpg)
+![](/courses/reconnect-fondations/images/fondation-couverture.jpg)
 
 #### La méthode : le RECONNECT Operating System
 

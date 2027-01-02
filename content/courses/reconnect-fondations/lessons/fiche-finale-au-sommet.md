@@ -1,4 +1,4 @@
-Vous avez atteint le col. Un nouveau panorama s'ouvre : prenez le temps de regarder le chemin parcouru, puis d'envisager la suite.
+Vous arrivez au bout du parcours. Prenez le temps de regarder le chemin parcouru, puis d'envisager la suite.
 
 #### 1. Le chemin parcouru
 
@@ -9,9 +9,13 @@ Vous avez atteint le col. Un nouveau panorama s'ouvre : prenez le temps de regar
 
 #### 2. Ce que j'observe aujourd'hui
 
+Relisez votre phrase d'intention et votre situation de départ (« Mes intentions » et fiche de la séance 1).
+
 - Qu'est-ce qui a le plus changé pour moi ?
 - Quelles nouvelles qualités est-ce que je vois en moi ?
 - Quels bénéfices concrets dans ma vie personnelle ou professionnelle ?
+- Qu'est-ce qui reste difficile, et que je veux continuer à développer ?
+- Quelle nouvelle intention ai-je envie de poser maintenant ?
 
 #### 3. Ce qui compte vraiment pour la suite
 
@@ -36,7 +40,7 @@ Quelles sont mes 1 à 3 intentions concrètes pour la suite ?
 2.
 3.
 
-*Le col n'est pas une fin, mais le début d'un nouveau chemin.*
+*La fin de ce parcours n'est pas une fin, mais le début d'une nouvelle étape.*
 
 ---
 

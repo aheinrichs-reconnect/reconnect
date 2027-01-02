@@ -100,4 +100,4 @@ Avant tout, la **perspective du Sage** : toute situation peut être transformée
 
 *Voir la séance 7.*
 
-<p style="font-size:12px;color:#9a8b7e;margin-top:32px">Illustrations : Positive Intelligence®. Fiches adaptées de « Évaluation du Juge et des Saboteurs », Alexandre Heinrichs Coaching.</p>
+<p style="font-size:12px;color:#9a8b7e;margin-top:32px">Illustrations : Positive Intelligence®.</p>

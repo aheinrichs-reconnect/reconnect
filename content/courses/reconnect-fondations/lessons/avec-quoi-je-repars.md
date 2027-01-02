@@ -20,7 +20,7 @@ Avant de refermer ce parcours, rassemblons ce que vous emportez avec vous. Ce so
 
 - Les cinq pouvoirs du Sage, à mobiliser selon la situation : Empathie, Exploration, Innovation, Navigation, Activation.
 - Mes réponses alternatives préparées pour mes deux Saboteurs.
-- Accepter, transformer, ou différer et demander du soutien.
+- Accepter ou transformer, et prendre le temps de demander du soutien si c'est encore trop lourd.
 - La question de Navigation : *qu'est-ce qui est vraiment important ?*
 - La question d'Activation : *de quoi cette situation a-t-elle besoin maintenant ?*
 
@@ -37,15 +37,6 @@ Prenez quelques minutes pour répondre :
 2. **Mes deux Saboteurs principaux**, et la réponse que j'ai trouvée pour chacun.
 3. **Ma Rep préférée**, et le moment de la journée où je la pratique.
 4. **Le pouvoir du Sage** qui m'a le plus aidé(e), et celui que je veux encore développer.
-5. **Ce qui a changé** dans ma façon de réagir, dans mes relations, dans mon travail.
-6. **Ma phrase alliée**, celle que je garde avec moi.
-
-#### Relire mes intentions
-
-Reprenez la phrase d'intention que vous avez écrite au tout début du parcours. Relisez-la.
-
-- Qu'est-ce qui s'est réalisé ?
-- Qu'est-ce qui est encore en cours ?
-- Quelle nouvelle intention aimeriez-vous poser maintenant ?
+5. **Ma phrase alliée**, celle que je garde avec moi.
 
 > Plus de conscience, moins de réactions. Plus de choix, plus de liberté.

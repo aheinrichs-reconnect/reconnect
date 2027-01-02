@@ -8,7 +8,7 @@ Des questions plus ouvertes. Des idées plus nombreuses. Des choix plus alignés
 
 Décrivez brièvement la situation ou le défi sur lequel vous souhaitez travailler.
 
-#### 2. Accepter, transformer ou différer ?
+#### 2. Accepter ou transformer ?
 
 Aujourd'hui, face à cette situation, je choisis de :
 

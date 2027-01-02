@@ -19,7 +19,7 @@ Pour garder l'élan :
 
 #### Et après ?
 
-RECONNECT Fondation est un socle. Vous pouvez vous arrêter là et continuer à pratiquer seul(e), prendre des séances Integrate ou choisir une application pour appliquer le mode Sage à un domaine précis. Parlons-en ensemble.
+RECONNECT Fondation est un socle. Nous parlerons ensemble de la suite qui vous convient.
 
 > S'adapter. Collaborer. Performer. Durablement, sans s'épuiser.
 

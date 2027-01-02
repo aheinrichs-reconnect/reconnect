@@ -13,9 +13,8 @@ Reprenez les quatre questions, exactement comme au début et à mi-parcours (1 �
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/progress-check.pdf" download>Télécharger le Progress Check (PDF)</a></p>
 
-#### 2. Le chemin parcouru depuis mon point de départ
+#### 2. Un exemple de changement
 
-- Relisez votre situation cible de la séance 1. Qu'est-ce qui a changé ?
 - **Un exemple avant / après** : comment je réagissais, comment je réponds aujourd'hui.
 - Quels effets ai-je observés sur ma collaboration, mes décisions, mon énergie ou mes résultats ?
 - Qu'est-ce qui reste difficile ?

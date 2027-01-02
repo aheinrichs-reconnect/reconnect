@@ -105,7 +105,13 @@ export default async function LessonPage({ params }: { params: Params }) {
             )}
             <form action={complete}>
               <button className="cta" type="submit">
-                {next && !last ? "Terminer et continuer" : "Terminer la formation"}
+                {lesson.optional
+                  ? next
+                    ? "Annexe suivante"
+                    : "Retour au sommaire"
+                  : next && !last
+                    ? "Terminer et continuer"
+                    : "Terminer la formation"}
               </button>
             </form>
           </footer>

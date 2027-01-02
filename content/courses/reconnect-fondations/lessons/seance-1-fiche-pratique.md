@@ -32,7 +32,7 @@ Et à l'inverse : **quand sont-elles un peu moins présentes ?**
 
 #### 5. Mon Progress Check de départ
 
-Si vous ne l'avez pas encore fait, notez de 1 à 10 où vous en êtes aujourd'hui (1 = pas du tout actuellement, 10 = très facilement ou régulièrement). Appuyez-vous sur des situations récentes. Vous pouvez aussi répondre « non évalué ».
+Notez de 1 à 10 où vous en êtes aujourd'hui (1 = pas du tout actuellement, 10 = très facilement ou régulièrement). Appuyez-vous sur des situations récentes. Vous pouvez aussi répondre « non évalué ».
 
 | Indicateur | Début |
 |---|---|

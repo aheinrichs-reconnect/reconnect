@@ -18,7 +18,7 @@ Dans une situation réelle, le fil rouge est toujours le même : **identifier �
 
 #### Le parcours en 8 séances
 
-Pour apprendre, nous suivons un ordre un peu différent : vous découvrez d'abord un outil pour reprendre le contrôle de votre attention (séance 2), avant d'approfondir ce qui vous fait réagir (séances 3 et 4), puis les pouvoirs du Sage (séances 5 à 8).
+Pour apprendre, nous suivons un ordre un peu différent : vous découvrez d'abord un outil pour reprendre le contrôle de votre attention (séance 2), avant d'approfondir ce qui vous fait réagir (séances 3 et 4), puis les pouvoirs du Sage (séances 5 à 7), avant la synthèse en séance 8.
 
 1. **Mon point de départ.** J'observe mes réactions automatiques et je choisis la situation que je veux travailler.
 2. **Reprendre le contrôle de mon attention.** Self-Command et Reps.

@@ -43,13 +43,14 @@ Chaque Saboteur a aussi sa **promesse trompeuse** : « Sans moi, tu n'avancerais
 
 #### Expérimenter : mes deux Saboteurs prioritaires
 
-Choisissez les deux Saboteurs que vous reconnaissez le plus chez vous, par exemple avec le test des Saboteurs ou à partir de vos observations. Pour chacun, explorez cinq dimensions :
+Choisissez les deux Saboteurs que vous reconnaissez le plus chez vous, par exemple avec le test des Saboteurs ou à partir de vos observations. Pour chacun, explorez six points :
 
-1. **Signaux** : comment je le reconnais (pensées, émotions, comportements, sensations).
-2. **Force** : quelle qualité se cache derrière lui.
-3. **Promesse trompeuse** : ce qu'il me fait croire.
-4. **Réponse alternative** : la question ou la pensée qui m'aide à choisir autrement.
-5. **Micro-geste** : une action très concrète, faisable en quelques secondes.
+1. **Situation** : où et quand il apparaît.
+2. **Signaux** : comment je le reconnais (pensées, émotions, comportements, sensations).
+3. **Force** : quelle qualité se cache derrière lui.
+4. **Promesse trompeuse** : ce qu'il me fait croire.
+5. **Réponse alternative** : la question ou la pensée qui m'aide à choisir autrement.
+6. **Micro-geste** : une action très concrète, faisable en quelques secondes.
 
 #### Des réponses alternatives, à personnaliser
 

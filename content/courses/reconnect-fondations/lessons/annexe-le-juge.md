@@ -29,7 +29,7 @@ Le Juge est le Saboteur universel : tout le monde en a un. Il cherche ce qui ne 
 
 **Justifications (les mensonges du Saboteur)**
 
-- « Si je ne te pousse pas, tu deviendras paresseux et complaisant. »
+- « Si je ne te pousse pas, tu deviendras paresseux et négligent. »
 - « Si je ne te punis pas pour tes erreurs, tu n'en tireras pas de leçons et tu les répéteras. »
 - « Si je ne t'effraie pas à l'idée de mauvais résultats, tu ne feras pas d'efforts pour les éviter. »
 - « Si je ne juge pas les autres, tu perdras ton objectivité et tu ne protégeras pas tes intérêts. »

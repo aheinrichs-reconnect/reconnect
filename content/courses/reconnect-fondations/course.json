@@ -3,7 +3,7 @@
   "title": "RECONNECT Fondation",
   "subtitle": "8 séances pour reconnaître vos automatismes, reprendre le contrôle et choisir des réponses stratégiques",
   "description": "Identifier vos Saboteurs, reprendre le contrôle de votre attention et mobiliser les pouvoirs du Sage pour vous adapter, collaborer et performer durablement, sans vous épuiser.",
-  "cover": "/courses/reconnect-fondations/images/fondation-chemin.jpg",
+  "cover": "/courses/reconnect-fondations/images/fondation-couverture.jpg",
   "chapters": [
     {
       "title": "Bienvenue",
@@ -100,7 +100,7 @@
       "lessons": [
         {
           "slug": "seance-6-explorer-et-innover",
-          "title": "Explorer de nouvelles perspectives et innover des solutions",
+          "title": "Explorer et innover",
           "type": "text"
         },
         {
@@ -115,7 +115,7 @@
       "lessons": [
         {
           "slug": "seance-7-passer-a-l-action",
-          "title": "Naviguer et passer à l'action avec le Sage",
+          "title": "Choisir ma direction et passer à l'action",
           "type": "text"
         },
         {

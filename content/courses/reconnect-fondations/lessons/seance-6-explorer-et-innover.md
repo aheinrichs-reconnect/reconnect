@@ -116,5 +116,5 @@ Dans une situation réelle, prenez quelques secondes de recul (une Rep si besoin
 
 #### Ma fiche pratique
 
-Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez d'**accepter, transformer ou différer**, trierez **ce que vous savez, supposez et devez vérifier**, puis générerez des idées avant de choisir une action.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez d'**accepter ou transformer**, trierez **ce que vous savez, supposez et devez vérifier**, puis générerez des idées avant de choisir une action.
 

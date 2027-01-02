@@ -35,6 +35,7 @@ export async function completeLesson(courseSlug: string, lessonSlug: string) {
     revalidatePath(`/cours/${courseSlug}`, "layout");
   }
 
+  if (found.lesson.optional) redirect(found.next ? `/cours/${courseSlug}/${found.next.slug}` : `/cours/${courseSlug}`);
   redirect(found.next && !found.last ? `/cours/${courseSlug}/${found.next.slug}` : `/cours/${courseSlug}?termine=1`);
 }
 
