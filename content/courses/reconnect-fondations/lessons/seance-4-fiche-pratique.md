@@ -41,7 +41,7 @@ Cochez ceux que vous reconnaissez dans vos réactions, sans vous y enfermer.
 - ☐ **Le Contrôleur** : besoin anxieux de contrôler les situations et de plier les autres à sa volonté.
 - ☐ **L'Hyper-performant** : dépend de la réussite pour s'accepter et se sentir apprécié.
 - ☐ **L'Hyper-vigilant** : vigilance permanente, voit le danger partout.
-- ☐ **Le Plaisant** : plaire, aider, sauver les autres pour se faire accepter.
+- ☐ **Le Complaisant** : plaire, aider, sauver les autres pour se faire accepter.
 - ☐ **La Victime** : met l'accent sur les sentiments douloureux pour obtenir de l'attention.
 - ☐ **L'Évitant** : remet à plus tard ou évite les tâches difficiles et les conflits.
 - ☐ **L'Agité** : jamais au repos, toujours en quête de l'activité suivante.

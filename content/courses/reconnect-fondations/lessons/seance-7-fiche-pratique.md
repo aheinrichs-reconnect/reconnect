@@ -25,7 +25,7 @@ Quels Saboteurs risquent d'interférer avec mon passage à l'action ?
 - ☐ L'Hyper-performant
 - ☐ L'Hyper-vigilant
 - ☐ La Victime
-- ☐ Le Plaisant
+- ☐ Le Complaisant
 - ☐ L'Évitant
 - ☐ L'Agité
 - ☐ L'Hyper-rationnel
