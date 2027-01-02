@@ -6,13 +6,13 @@ Prenez un quart d'heure au calme. Notez vos réponses dans un carnet ou un docum
 - Comment est-ce que je réagis aujourd'hui dans cette situation ?
 - Qu'est-ce que j'aimerais faire à la place ? Décrivez un comportement que l'on pourrait observer, par exemple « je prends une respiration avant de répondre ».
 
-#### 2. Mon brouillard aujourd'hui
+#### 2. Mon état d'esprit aujourd'hui
 
-- À quoi ressemble mon brouillard aujourd'hui ? Pensées qui tournent, fatigue, agitation, doute…
+- Comment est-ce que je me sens en ce moment ? Pensées qui tournent, fatigue, agitation, doute…
 - Qu'est-ce qui occupe le plus mon esprit en ce moment ?
 - Qu'est-ce qui m'inquiète ou me fait peur ?
 
-#### 3. Quand est-il le plus présent ?
+#### 3. Quand ces pensées et cette pression sont-elles le plus présentes ?
 
 Cochez ce qui vous correspond :
 
@@ -23,7 +23,7 @@ Cochez ce qui vous correspond :
 - ☐ Le week-end
 - ☐ Autre : dans quelles situations ?
 
-Et à l'inverse : **quand est-il un peu moins présent ?**
+Et à l'inverse : **quand sont-elles un peu moins présentes ?**
 
 #### 4. Ce qui m'aide déjà
 

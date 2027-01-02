@@ -2,7 +2,7 @@
 
 #### Comprendre : réagir ou répondre ?
 
-Nous traversons tous des périodes où tout semble flou : trop de pensées, trop de pression, de la fatigue, des doutes. C'est ce que nous appelons **le brouillard**. Il n'est pas un échec : c'est un état passager, qui fait partie du chemin.
+Nous traversons tous des périodes où tout semble flou : trop de pensées, trop de pression, de la fatigue, des doutes. Ce n'est pas un échec : c'est un état passager, qui fait partie du chemin.
 
 Dans ces moments, nous fonctionnons souvent en **pilote automatique**. Un e-mail sec, une remarque, un imprévu, et la réaction part avant même que nous l'ayons choisie : se défendre, tout contrôler, éviter, s'agacer. Une réaction n'est pas toujours une réponse choisie.
 
@@ -47,7 +47,7 @@ Cette semaine, il ne s'agit pas encore de changer quoi que ce soit. Il s'agit d'
 
 #### Ce parcours, c'est le vôtre
 
-- **Le brouillard est normal.** Il fait partie du chemin.
+- **Les moments flous sont normaux.** Ils font partie du chemin.
 - **Chaque pas compte.** Même les plus petits.
 - **La clarté revient toujours.** Vous avez en vous tout ce qu'il faut pour avancer.
 - **Vous n'êtes pas seul(e).** Je suis là pour vous accompagner.
