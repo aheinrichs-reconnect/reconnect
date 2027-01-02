@@ -26,6 +26,14 @@ Quand lirez-vous la leçon du jour ? Avec le café, dans le train, après le rep
 
 C'est votre filet pour les jours difficiles. Un geste de moins d'une minute, qui dit : « je suis encore là ». Écouter trois sons. Se lever et s'étirer. Boire un verre d'eau à la fenêtre.
 
+#### 5. Ce que je souhaite préserver
+
+Une intention dit où vous allez. Dites aussi ce que vous ne voulez pas sacrifier en chemin :
+
+- Qu'est-ce que je souhaite préserver dans ma vie personnelle ?
+- Quelles limites m'aideront à rester aligné(e) avec ce qui compte ?
+- Qu'est-ce qui m'indiquera que j'en fais trop ?
+
 #### Votre phrase
 
 Complétez, puis relisez-la à voix haute :

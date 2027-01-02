@@ -21,7 +21,7 @@ Reprenez [votre point de départ](/cours/challenge-hiver/mon-point-de-depart). R
 | Ma **récupération**, mes réveils | | |
 | Mon sentiment d'**autonomie** : est-ce que je sais quoi faire quand ça se dérègle ? | | |
 
-Si vous aviez rempli le **cercle de la vie**, reprenez-le et posez de nouveaux points dans une autre couleur. La forme a le droit de ne pas avoir changé.
+Si vous aviez rempli le **cercle de la vie**, reprenez-le et posez de nouveaux points dans une autre couleur. Le domaine auquel vous vouliez accorder plus d'attention a-t-il bougé ? La forme a le droit de ne pas avoir changé.
 
 Pas de poids, pas de mensurations, pas de « toxines » à mesurer.
 
@@ -38,6 +38,14 @@ Si vous vous sentez mieux, il n'est pas facile de savoir à quoi cela tient : un
 
 Si quelque chose vous inquiète dans vos réponses, parlez-en à un professionnel de santé.
 
+#### Continuer, arrêter, commencer
+
+Relisez vos réponses, puis notez une seule chose par colonne. Elles vous serviront demain, pour votre plan.
+
+| Continuer | Arrêter | Commencer |
+|---|---|---|
+| Qu'est-ce qui fonctionne déjà bien pour moi ? | Qu'est-ce qui ne me sert plus ? | Qu'est-ce que j'aimerais introduire ? |
+
 #### Question de réflexion
 
-De quoi suis-je content(e), même si cela paraît petit ?
+De quoi suis-je fier ou fière ce mois-ci, que personne d'autre n'a forcément remarqué ?

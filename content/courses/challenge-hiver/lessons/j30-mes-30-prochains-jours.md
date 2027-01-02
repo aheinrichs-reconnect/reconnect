@@ -21,6 +21,17 @@ Le [carnet de route (PDF)](/cours/challenge-hiver/fichiers/carnet-de-route.pdf) 
 
 **Version minimale :** une habitude, un déclencheur.
 
+#### Mon système de soutien
+
+Vous n'avez pas à compter uniquement sur votre motivation ou votre discipline. Qu'est-ce qui peut porter votre plan avec vous ?
+
+- **Les personnes** : qui peut m'encourager, m'inspirer ou me soutenir ?
+- **Les apprentissages** : qu'est-ce que j'aimerais mieux connaître ou savoir faire ?
+- **Mon environnement** : que puis-je simplifier ou déléguer pour libérer du temps ?
+- **Mes habitudes** : quelle petite pratique régulière soutient les autres ?
+
+Une seule réponse suffit pour commencer.
+
 #### Vous reprendrez
 
 Vous allez oublier. Vous allez avoir une semaine impossible. Tout le monde en a. Ce que vous avez exercé pendant 30 jours, ce n'est pas la perfection. C'est **le retour** : remarquer que l'on est parti, et revenir, sans se faire la morale.
