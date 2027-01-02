@@ -46,9 +46,13 @@ Deux formes de pratique se complètent tout au long du parcours :
 
 #### Comment utiliser ce cours
 
-Chaque séance suit la même structure : l'objectif, l'essentiel à comprendre, une courte expérience, le réflexe RECONNECT en action, votre pratique de la semaine et la fiche pratique à télécharger. Vous n'avez pas besoin de tout maîtriser avant de pratiquer : on apprend aussi en expérimentant.
+Chaque séance suit la même structure : l'objectif, l'essentiel à comprendre, une courte expérience, le réflexe RECONNECT en action, votre pratique de la semaine et la fiche pratique, à remplir à l'écran ou à imprimer. Vous n'avez pas besoin de tout maîtriser avant de pratiquer : on apprend aussi en expérimentant.
 
 Avancez à votre rythme. Il n'y a pas de bonne ou de mauvaise réponse, seulement votre expérience.
+
+Vous aimez écrire à la main ? Le **carnet de travail** réunit le Progress Check et toutes les fiches du parcours, à imprimer en une fois.
+
+<p><a class="cta" href="/courses/reconnect-fondations/pdfs/carnet-de-travail.pdf" download>Télécharger le carnet de travail (PDF)</a></p>
 
 *RECONNECT s'appuie notamment sur les principes de Positive Intelligence®, développés par Shirzad Chamine, et sur l'approche de coaching d'Alexandre Heinrichs. Le coaching n'est pas un traitement médical ou psychothérapeutique : si vous traversez des difficultés qui dépassent ce cadre, n'hésitez pas à rechercher un soutien adapté.*
 

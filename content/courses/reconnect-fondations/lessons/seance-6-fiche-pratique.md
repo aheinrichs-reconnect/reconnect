@@ -43,8 +43,8 @@ Lors de votre dernier désaccord professionnel, cherchiez-vous avant tout à avo
 #### 5. Le cadeau que je peux en tirer
 
 - **Connaissance** : quelle connaissance puis-je tirer de cette expérience, qui me sera utile plus tard ?
-- **Force** : quelle force de caractère, si je l'avais pleinement, ferait que cette situation ne me contrarierait plus ?
-- **Action** : quelle action, inspirée par cette situation, pourrait créer un bénéfice important avec le temps ?
+- **Force** : quelle force de caractère, si je l'avais pleinement, ferait que cette situation ne me contrarierait plus ? Quel muscle mental cette situation me fait-elle travailler ?
+- **Inspiration** : quelle action, inspirée par cette situation, pourrait créer un bénéfice important avec le temps ?
 
 #### 6. J'innove des solutions
 
