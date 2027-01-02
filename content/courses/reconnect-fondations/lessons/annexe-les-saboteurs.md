@@ -1,18 +1,6 @@
-Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun est une stratégie apprise, souvent pour nous protéger. Ce ne sont ni des identités ni des diagnostics : la plupart des gens en reconnaissent plusieurs en eux.
+Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun est une stratégie apprise, souvent pour nous protéger. Ce ne sont ni des identités ni des diagnostics : la plupart des gens en reconnaissent plusieurs en eux. Cliquez sur un Saboteur pour ouvrir sa fiche.
 
-1. L'Agité
-2. Le Complaisant
-3. Le Contrôleur
-4. L'Évitant
-5. L'Hyper-performant
-6. L'Hyper-rationnel
-7. L'Hyper-vigilant
-8. Le Pointilleux
-9. La Victime
-
-### L'Agité
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-agite.png" alt="L'Agité" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-agite.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">L'Agité</strong><br><span style="font-size:14px;color:#4a3b30">Constamment à la recherche de plus de stimulation dans l'activité suivante, ou constamment occupé.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -51,11 +39,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> énergie, dynamisme.</p><p><strong>Une question pour répondre autrement :</strong> « Puis-je revenir à ce que j'ai choisi d'accomplir maintenant ? »</p></div>
 
----
+</details>
 
-### Le Complaisant
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-plaisant.png" alt="Le Complaisant" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-plaisant.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">Le Complaisant</strong><br><span style="font-size:14px;color:#4a3b30">Cherche indirectement l'acceptation et l'affection des autres en les aidant, en leur faisant plaisir, en les sauvant ou en les flattant.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -95,11 +81,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> attention aux autres.</p><p><strong>Une question pour répondre autrement :</strong> « Puis-je exprimer un besoin ou une limite avec respect ? »</p></div>
 
----
+</details>
 
-### Le Contrôleur
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-controleur.png" alt="Le Contrôleur" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-controleur.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">Le Contrôleur</strong><br><span style="font-size:14px;color:#4a3b30">Besoin anxieux de prendre les choses en main, de contrôler les situations et de plier les actions des autres à sa volonté.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -142,11 +126,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> sens de l'organisation.</p><p><strong>Une question pour répondre autrement :</strong> « Puis-je clarifier l'objectif tout en laissant de l'autonomie sur la manière de l'atteindre ? »</p></div>
 
----
+</details>
 
-### L'Évitant
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-evitant.png" alt="L'Évitant" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-evitant.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">L'Évitant</strong><br><span style="font-size:14px;color:#4a3b30">Concentration extrême sur le positif et l'agréable.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -193,11 +175,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> recherche d'harmonie.</p><p><strong>Une question pour répondre autrement :</strong> « Quel petit pas accessible puis-je entreprendre sur ce sujet ? »</p></div>
 
----
+</details>
 
-### L'Hyper-performant
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-performant.png" alt="L'Hyper-performant" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-performant.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">L'Hyper-performant</strong><br><span style="font-size:14px;color:#4a3b30">Fait dépendre le respect et la valeur de soi d'une performance et de réussites constantes.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -241,11 +221,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> ambition.</p><p><strong>Une question pour répondre autrement :</strong> « Quel résultat crée vraiment de la valeur, et quel niveau d'effort est suffisant ? »</p></div>
 
----
+</details>
 
-### L'Hyper-rationnel
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-rationnel.png" alt="L'Hyper-rationnel" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-rationnel.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">L'Hyper-rationnel</strong><br><span style="font-size:14px;color:#4a3b30">Concentration intense et exclusive sur le traitement rationnel de tout, y compris des relations.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -287,11 +265,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> logique, analyse.</p><p><strong>Une question pour répondre autrement :</strong> « Quelles informations utiles me donnent mes émotions et celles des autres ? »</p></div>
 
----
+</details>
 
-### L'Hyper-vigilant
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-vigilant.png" alt="L'Hyper-vigilant" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-hyper-vigilant.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">L'Hyper-vigilant</strong><br><span style="font-size:14px;color:#4a3b30">Anxiété intense et continue face aux dangers et forte concentration sur ce qui pourrait mal tourner.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -329,11 +305,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> prudence.</p><p><strong>Une question pour répondre autrement :</strong> « Qu'est-ce qui est un fait, qu'est-ce qui est un scénario, et quelle précaution est réellement utile ? »</p></div>
 
----
+</details>
 
-### Le Pointilleux
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-pointilleux.png" alt="Le Pointilleux" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-pointilleux.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">Le Pointilleux</strong><br><span style="font-size:14px;color:#4a3b30">Perfectionnisme et besoin d'ordre et d'organisation poussés trop loin.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -376,11 +350,9 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> rigueur, qualité.</p><p><strong>Une question pour répondre autrement :</strong> « Quel niveau de qualité répond véritablement au besoin ? »</p></div>
 
----
+</details>
 
-### La Victime
-
-<figure class="illustration" style="margin:20px auto 8px;max-width:190px;text-align:center"><img src="/courses/reconnect-fondations/images/pq/saboteur-victime.png" alt="La Victime" style="width:100%;display:block"></figure>
+<details style="background:#fff;border:1px solid #ede6df;border-radius:14px;margin:12px 0;padding:0 20px"><summary style="display:flex;align-items:center;gap:16px;cursor:pointer;padding:12px 0;list-style:none"><img src="/courses/reconnect-fondations/images/pq/saboteur-victime.png" alt="" style="width:64px;height:64px;object-fit:contain;background:#f7f3ee;border-radius:10px;padding:6px"><span style="flex:1"><strong style="font-size:18px;color:#976A4E">La Victime</strong><br><span style="font-size:14px;color:#4a3b30">Émotionnelle et changeante, pour obtenir de l'attention et de l'affection.</span></span><span style="color:#976A4E;font-size:20px" aria-hidden="true">+</span></summary>
 
 **Description**
 
@@ -419,5 +391,7 @@ Les neuf Saboteurs complices du Juge, classés par ordre alphabétique. Chacun e
 - Les autres se sentent frustrés, impuissants ou coupables de ne pouvoir apporter qu'un soulagement passager.
 
 <div style="border-left:3px solid #6e8d82;background:#fff;border-radius:0 12px 12px 0;padding:14px 20px;margin:20px 0"><p><strong>La force qu'il cache :</strong> sensibilité.</p><p><strong>Une question pour répondre autrement :</strong> « Puis-je reconnaître ma difficulté sans qu'elle définisse toute mon expérience ? De quel soutien ai-je besoin ? »</p></div>
+
+</details>
 
 <p style="font-size:12px;color:#9a8b7e;margin-top:32px">Illustrations : Positive Intelligence®. Fiches adaptées de « Évaluation du Juge et des Saboteurs », Alexandre Heinrichs Coaching.</p>

@@ -36,7 +36,6 @@ D'autres pratiques peuvent vous aider à récupérer ou à vous recentrer. Elles
 - **Les sons binauraux** : des musiques à écouter au casque, conçues pour accompagner la détente ou la concentration. Les effets varient beaucoup selon les personnes.
 - **Le journaling** : écrire quelques lignes pour poser ses pensées, par exemple « Qu'est-ce qui m'occupe l'esprit ? De quoi ai-je besoin ? ».
 - **La musique** : un morceau qui apaise ou qui redonne de l'énergie.
-- **Une odeur** : un café, l'air frais, une odeur que vous aimez.
 
 
 
