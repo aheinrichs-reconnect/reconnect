@@ -87,6 +87,6 @@ Le geste de la semaine suit les trois étapes du RECONNECT OS :
 
 #### Ma fiche pratique
 
-Dans la fiche pratique, notez vos observations de la semaine, vos signaux et l'intensité ressentie, et entourez les Saboteurs que vous reconnaissez. Pour vos deux Saboteurs prioritaires, complétez : **situation, signal, force, promesse trompeuse, réponse stratégique, micro-geste.**
+Votre fiche pratique se trouve dans la leçon suivante. Vous y noterez vos signaux, les Saboteurs que vous reconnaissez, vos **deux Saboteurs prioritaires** en six points et votre **Progress Check de mi-parcours**.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-4-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

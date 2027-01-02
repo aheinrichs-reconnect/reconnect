@@ -47,6 +47,6 @@ Après avoir agi, faites un court retour, sans jugement : ce qui s'est passé, c
 
 #### Ma fiche pratique
 
-Dans la fiche pratique, choisissez une situation ou un objectif, repérez les Saboteurs qui risquent de vous freiner, définissez un premier pas accessible et utile, préparez-vous, puis construisez votre plan d'action. Dans le bloc des super-pouvoirs, vous n'êtes pas limité(e) à l'Exploration et à l'Innovation : choisissez le pouvoir le plus utile parmi les cinq, ou passez directement à l'action si le prochain pas est déjà clair. Faites le bilan en fin de semaine.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez le pouvoir le plus utile parmi les cinq, définirez un premier pas petit et suffisant et ferez votre bilan en fin de semaine.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-7-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

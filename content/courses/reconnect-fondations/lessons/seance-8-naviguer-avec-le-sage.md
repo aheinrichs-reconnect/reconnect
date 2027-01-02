@@ -60,6 +60,6 @@ Après la séance 8, prévoyez une période d'intégration d'environ six semaine
 
 #### Ma fiche pratique
 
-Dans la fiche pratique *Ma boussole pour avancer avec le Sage*, faites votre bilan, choisissez un domaine de vie prioritaire, écoutez votre moi plus sage, clarifiez votre direction et définissez votre plan d'application. Ajoutez le lien avec votre point de départ, un exemple avant / après, la routine que vous gardez, un obstacle anticipé et un soutien concret.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y remplirez votre **Progress Check final**, comparerez avec votre point de départ, choisirez un domaine prioritaire et préparerez vos six prochaines semaines.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-8-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

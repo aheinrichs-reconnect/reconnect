@@ -99,6 +99,6 @@ Une Rep peut vous aider avant, pendant ou après, mais elle n'est pas obligatoir
 
 #### Ma fiche pratique
 
-Dans la fiche pratique, notez cette semaine des exemples concrets pour chacune des trois formes, ce que vous avez ressenti et l'intensité de chaque apparition du Juge. Pour une ou deux situations, distinguez : **Quels étaient les faits ? Qu'a ajouté mon Juge ? Comment ai-je reconnu ce moment ?** Vous pouvez aussi noter votre réponse à la question de l'histoire du fermier.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y noterez des exemples pour chacune des trois formes du Juge, distinguerez **les faits de ce qu'a ajouté votre Juge** et répondrez à la question de l'histoire du fermier.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-3-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

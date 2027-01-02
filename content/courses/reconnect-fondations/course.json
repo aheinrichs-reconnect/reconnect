@@ -30,12 +30,8 @@
         },
         {
           "slug": "seance-1-fiche-pratique",
-          "title": "Fiche pratique - Observer mon brouillard",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-1-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-1-fiche-pratique/page-1.jpg"
-          ]
+          "title": "Fiche pratique - Mon point de départ",
+          "type": "text"
         }
       ]
     },
@@ -49,12 +45,8 @@
         },
         {
           "slug": "seance-2-fiche-pratique",
-          "title": "Fiche pratique - Retrouver le calme",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-2-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-2-fiche-pratique/page-1.jpg"
-          ]
+          "title": "Fiche pratique - Reprendre le contrôle de mon attention",
+          "type": "text"
         }
       ]
     },
@@ -69,11 +61,7 @@
         {
           "slug": "seance-3-fiche-pratique",
           "title": "Fiche pratique - À la rencontre de mon Juge",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-3-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-3-fiche-pratique/page-1.jpg"
-          ]
+          "type": "text"
         }
       ]
     },
@@ -87,12 +75,8 @@
         },
         {
           "slug": "seance-4-fiche-pratique",
-          "title": "Fiche pratique - Les Saboteurs",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-4-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-4-fiche-pratique/page-1.jpg"
-          ]
+          "title": "Fiche pratique - Comprendre mes Saboteurs",
+          "type": "text"
         }
       ]
     },
@@ -106,12 +90,8 @@
         },
         {
           "slug": "seance-5-fiche-pratique",
-          "title": "Fiche pratique - La perspective du Sage",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-5-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-5-fiche-pratique/page-1.jpg"
-          ]
+          "title": "Fiche pratique - Changer de regard : l'empathie",
+          "type": "text"
         }
       ]
     },
@@ -126,11 +106,7 @@
         {
           "slug": "seance-6-fiche-pratique",
           "title": "Fiche pratique - Explorer et innover",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-6-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-6-fiche-pratique/page-1.jpg"
-          ]
+          "type": "text"
         }
       ]
     },
@@ -145,11 +121,7 @@
         {
           "slug": "seance-7-fiche-pratique",
           "title": "Fiche pratique - Passer à l'action",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-7-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-7-fiche-pratique/page-1.jpg"
-          ]
+          "type": "text"
         }
       ]
     },
@@ -164,11 +136,7 @@
         {
           "slug": "seance-8-fiche-pratique",
           "title": "Fiche pratique - Ma boussole",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/seance-8-fiche-pratique.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/seance-8-fiche-pratique/page-1.jpg"
-          ]
+          "type": "text"
         }
       ]
     },
@@ -182,12 +150,8 @@
         },
         {
           "slug": "fiche-finale-au-sommet",
-          "title": "Fiche finale",
-          "type": "pdf",
-          "pdf": "/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf",
-          "preview": [
-            "/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet/page-1.jpg"
-          ]
+          "title": "Fiche finale - Le chemin parcouru",
+          "type": "text"
         }
       ]
     },

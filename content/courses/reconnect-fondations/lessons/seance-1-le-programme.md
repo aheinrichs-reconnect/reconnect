@@ -54,7 +54,7 @@ Cette semaine, il ne s'agit pas encore de changer quoi que ce soit. Il s'agit d'
 
 #### Ma fiche pratique
 
-Téléchargez la fiche pratique de la séance 1, *Observer mon brouillard. Préparer mon chemin.* Vous y noterez ce qui occupe votre esprit, ce qui vous fait peur, les moments où le brouillard est le plus présent, ce qui vous aide et ce que vous aimeriez retrouver. Complétez-la avec votre **situation cible** et votre **Progress Check de départ**, si vous ne l'avez pas encore rempli.
+Votre fiche pratique se trouve dans la leçon suivante, directement à l'écran. Vous y noterez votre **situation cible**, ce qui occupe votre esprit, ce qui vous aide déjà et votre **Progress Check de départ**. Gardez vos réponses dans un carnet ou un document personnel.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-1-programme.pdf" download>Télécharger la fiche du programme (PDF)</a></p>
 

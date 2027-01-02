@@ -78,13 +78,6 @@ La prochaine séance prolongera ce travail : apprendre à changer de regard sur 
 
 #### Ma fiche pratique
 
-En attendant la nouvelle version de la fiche, répondez à ces questions dans votre carnet ou au dos de la fiche actuelle :
-
-1. Une situation où je me suis jugé(e) parce que mon résultat n'était pas à la hauteur.
-2. Qu'est-ce qui relevait de mon comportement ou de mon résultat, et qu'est-ce qui touchait à ma valeur ?
-3. Quel regard constructif porterais-je sur un collègue dans cette situation ?
-4. Comment puis-je m'adresser à moi-même avec cette même exigence bienveillante ?
-5. Une situation où je pourrais montrer plus d'empathie à une autre personne, sans renoncer à mes limites.
-6. Mon micro-geste d'appréciation, de gratitude ou de compassion cette semaine.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y travaillerez l'empathie envers vous-même et envers les autres, la question du Bouddha d'or et votre geste de la semaine.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-5-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

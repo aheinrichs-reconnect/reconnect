@@ -105,6 +105,6 @@ Dans une situation réelle, prenez quelques secondes de recul (une Rep si besoin
 
 #### Ma fiche pratique
 
-Dans la fiche pratique, choisissez une situation actuelle, explorez-la avec les questions de curiosité, cherchez ce qu'elle peut vous apporter, générez des idées, puis choisissez une action réaliste. Ajoutez deux éléments : **ce que je sais / ce que je suppose / ce que je dois vérifier**, et votre choix du jour : **accepter, transformer ou différer et demander du soutien**.
+Votre fiche pratique se trouve dans la leçon suivante. Vous y choisirez d'**accepter, transformer ou différer**, trierez **ce que vous savez, supposez et devez vérifier**, puis générerez des idées avant de choisir une action.
 
 <p><a class="cta" href="/courses/reconnect-fondations/pdfs/seance-6-fiche-theorique.pdf" download>Télécharger la fiche théorique (PDF)</a></p>

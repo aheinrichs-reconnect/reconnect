@@ -64,6 +64,5 @@ Pour aller plus loin :
 
 #### Ma fiche finale
 
-Notez vos 1 à 3 intentions concrètes pour la suite dans la fiche finale.
+Faites votre bilan et notez vos 1 à 3 intentions concrètes pour la suite dans la leçon *Fiche finale*, juste après.
 
-<p><a class="cta" href="/courses/reconnect-fondations/pdfs/fiche-finale-au-sommet.pdf" download>Télécharger la fiche finale (PDF)</a></p>
